@@ -1,0 +1,4 @@
+module: lb-res50
+pins:
+- {name: A}
+- {name: B}

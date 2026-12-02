@@ -1,0 +1,13 @@
+ifc: ifc_1cbd146494f7eec32c42e9a4432d4ce272af254f
+subckt: L0_RISCA
+form: mixed
+process: tsmc28
+files:
+  netlist: [L0_RISCA.scs]
+uses:
+  L1_IO_ring: ckt_6235a661e202ef6b5196cce96de580244824c616
+  L1_RISCA_core_V1: ckt_94b7c72eb8d2057c77e1c9bb8b83ee047736486f
+  L1_clk_buffer: ckt_6b51ce1834884bc031d875f816d55ce4e37f8b61
+  LB_RES50: ckt_bcf6dda9da161f058e142cccfa34c25d2d139234
+  V1_decap: ckt_056d86adef3b9e393fec2e122e293ce0cdc31de8
+  V1_decap_notap: ckt_1accf8e118244b79eb022f5297ddbe083df37cfb

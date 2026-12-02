@@ -1,0 +1,8 @@
+module: lb-trangate
+pins:
+- {name: A}
+- {name: B}
+- {name: GND}
+- {name: "N"}
+- {name: P}
+- {name: VDD}

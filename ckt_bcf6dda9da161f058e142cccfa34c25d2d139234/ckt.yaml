@@ -1,0 +1,6 @@
+ifc: ifc_e43ed2d436187651d3db880d3c7e4cce7cf68fc9
+subckt: LB_RES50
+form: passive
+process: tsmc28
+files:
+  netlist: [LB_RES50.scs]

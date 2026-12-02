@@ -1,0 +1,8 @@
+toa: 1
+type: tbn
+title: Noise, kickback, delay and supply charge of a clocked comparator by PSS and PNOISE
+description: "The test RISCA_JL:_tb_L3_comparator_V1:1 of the Maestro view RISCA_JL/_tb_L3_comparator_V1/maestro_adexl, exported by toa-virtuoso: stimuli, loads, analyses and outputs."
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_c9da56cc6ed07c7fce239cee7d09fc9c696d43b5

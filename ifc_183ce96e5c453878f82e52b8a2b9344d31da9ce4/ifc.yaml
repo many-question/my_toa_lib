@@ -1,0 +1,7 @@
+module: l1-clk-buffer
+pins:
+- {name: CKVDD}
+- {name: CKVSS}
+- {name: CLK}
+- {name: CLKINN}
+- {name: CLKINP}

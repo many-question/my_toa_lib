@@ -1,0 +1,6 @@
+ifc: ifc_1f9aa2827f8f21b0879ef2db87d1d5c7971c8e7e
+subckt: LB_crossbar_cell
+form: mixed
+process: tsmc28
+files:
+  netlist: [LB_crossbar_cell.scs]

@@ -1,0 +1,20 @@
+module: l3-logic-v2
+pins:
+- {name: CMPCK}
+- {name: CMPN}
+- {name: CMPP}
+- {name: CNT}
+- {name: DCLK}
+- {name: DLSBN, width: 6}
+- {name: DLSBP, width: 6}
+- {name: DMSBN, width: 5}
+- {name: DMSBP, width: 5}
+- {name: DOUT}
+- {name: GND}
+- {name: RDYL}
+- {name: RDYM}
+- {name: RST}
+- {name: STLSB}
+- {name: STMSB}
+- {name: STUNE, width: 4}
+- {name: VDD}

@@ -1,0 +1,8 @@
+ifc: ifc_f2bfcb6e03c718ce0575cc1fca6e6a78c6c214f6
+subckt: L3_DAC_swi_V2
+form: mixed
+process: tsmc28
+files:
+  netlist: [L3_DAC_swi_V2.scs]
+uses:
+  LB_bs_gen_V3: ckt_9912d61bb2a1545a30072cbeb02aac142a3b6966

@@ -1,0 +1,7 @@
+module: lb-bs-gen-v3
+pins:
+- {name: CLK}
+- {name: CLKBS}
+- {name: VDD}
+- {name: VIN}
+- {name: VSS}

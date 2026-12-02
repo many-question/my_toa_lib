@@ -1,0 +1,6 @@
+ifc: ifc_4a7f871bfde97e6177dba173abd84efec7f749da
+subckt: L2_frame_gen_V1
+form: mixed
+process: tsmc28
+files:
+  netlist: [L2_frame_gen_V1.scs]

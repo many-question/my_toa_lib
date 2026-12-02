@@ -1,0 +1,8 @@
+toa: 1
+type: ckt
+title: LB_DAC_cunit from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/LB_DAC_cunit (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_1fe1abb6c45bef6b308a1913309235d31d01f6d8

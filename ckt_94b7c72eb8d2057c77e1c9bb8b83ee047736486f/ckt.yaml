@@ -1,0 +1,10 @@
+ifc: ifc_c9fdcbc1f963ed1be362117580fd97749544ce26
+subckt: L1_RISCA_core_V1
+form: mixed
+process: tsmc28
+files:
+  netlist: [L1_RISCA_core_V1.scs]
+uses:
+  L2_Ib_mirror: ckt_de93f5ec0a66b8caf52e274bed2b4633a4f4255b
+  L2_frame_gen_V1: ckt_eae42761779b4cdb204dac10a04645569cb5dcf9
+  L2_single_ch_V2: ckt_745c9dc056911f0c14705a2fcc41e894a1ceaa35

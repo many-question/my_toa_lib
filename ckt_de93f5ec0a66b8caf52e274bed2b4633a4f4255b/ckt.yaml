@@ -1,0 +1,6 @@
+ifc: ifc_e58facd4ade008e3cb2f4ade022a77a8f37200e9
+subckt: L2_Ib_mirror
+form: transistor
+process: tsmc28
+files:
+  netlist: [L2_Ib_mirror.scs]

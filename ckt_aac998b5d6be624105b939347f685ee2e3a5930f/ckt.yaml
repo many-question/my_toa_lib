@@ -1,0 +1,6 @@
+ifc: ifc_3fd182b6ff4e2d10e6bac4f5f8815fa6f733d69b
+subckt: LB_vcmbooster
+form: mixed
+process: tsmc28
+files:
+  netlist: [LB_vcmbooster.scs]

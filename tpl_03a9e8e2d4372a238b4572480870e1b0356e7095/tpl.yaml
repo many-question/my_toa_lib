@@ -1,0 +1,31 @@
+configs:
+  tb_L3_comparator_V1_1:
+    tbn: tbn_a8143f6c2c2fb6526674d197306524084c7db3d2
+    dut: ckt_39f7adb4a88bc288c8cd6e4e17331a4ed9460e54
+    probes: {latch_p: LP, latch_n: LM}
+    requirements:
+      vnoise: {max: 0.0005}
+      kickback: {max: 0.03}
+      tdel: {max: 7.0e-11}
+  VCM_0:
+    parameters: {VCM: 0.3}
+  VCM_1:
+    parameters: {VCM: 0.35}
+  VCM_2:
+    parameters: {VCM: 0.4}
+  VCM_3:
+    parameters: {VCM: 0.45}
+  VCM_4:
+    parameters: {VCM: 0.5}
+  VCM_5:
+    parameters: {VCM: 0.55}
+  VCM_6:
+    parameters: {VCM: 0.6}
+  VCM_7:
+    parameters: {VCM: 0.65}
+  VCM_8:
+    parameters: {VCM: 0.7}
+  nom:
+    models: [{file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: pre_simu}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: LocalMCOnly_MOS_MOSCAP}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: TT_RES_BIP_DIO_DISRES}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: TT_MOM}]
+tests:
+- [tb_L3_comparator_V1_1, [VCM_0, VCM_1, VCM_2, VCM_3, VCM_4, VCM_5, VCM_6, VCM_7, VCM_8], nom]

@@ -1,0 +1,7 @@
+ifc: ifc_9a2c1e1240164e9ddb74a47037f94ec80884a7f2
+subckt: L3_CDAC_V1
+form: composition
+files:
+  netlist: [L3_CDAC_V1.scs]
+uses:
+  LB_DAC_cunit: ckt_790d0f58062b24e1e216fa884da6df405eb15aab

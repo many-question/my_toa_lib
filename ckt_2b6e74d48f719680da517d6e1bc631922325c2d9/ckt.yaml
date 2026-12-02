@@ -1,0 +1,6 @@
+ifc: ifc_58aeb503f5624b1f038691b7ff25639113104a0c
+subckt: LB_inv_trim
+form: transistor
+process: tsmc28
+files:
+  netlist: [LB_inv_trim.scs]

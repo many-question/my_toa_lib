@@ -1,0 +1,8 @@
+module: lb-vcmbooster
+pins:
+- {name: AVDD}
+- {name: AVSS}
+- {name: CLK}
+- {name: SAM}
+- {name: TUNE, width: 4}
+- {name: VBTSTP}

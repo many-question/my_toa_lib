@@ -1,0 +1,8 @@
+ifc: ifc_261ffa7e9494766d1d7996475bb989f60d5f7519
+subckt: L3_clk_mux_V1
+form: mixed
+process: tsmc28
+files:
+  netlist: [L3_clk_mux_V1.scs]
+uses:
+  LB_crossbar_cell: ckt_c093e11705ed8a3b9e5768c3d111a72cde3d661c

@@ -1,0 +1,5 @@
+{"toa": "source/2"}
+{"object": "ckt_0e8b83ed363db5e5799cb0734fd2df11c5358394", "label": "l3-cdac-v1/l3-cdac-v1.g1", "dependencies": ["ifc_9a2c1e1240164e9ddb74a47037f94ec80884a7f2", "ckt_790d0f58062b24e1e216fa884da6df405eb15aab"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_0e8b83ed363db5e5799cb0734fd2df11c5358394"}]}
+{"object": "ifc_9a2c1e1240164e9ddb74a47037f94ec80884a7f2", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_9a2c1e1240164e9ddb74a47037f94ec80884a7f2"}]}
+{"object": "ckt_790d0f58062b24e1e216fa884da6df405eb15aab", "dependencies": ["ifc_1fe1abb6c45bef6b308a1913309235d31d01f6d8"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_790d0f58062b24e1e216fa884da6df405eb15aab"}]}
+{"object": "ifc_1fe1abb6c45bef6b308a1913309235d31d01f6d8", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_1fe1abb6c45bef6b308a1913309235d31d01f6d8"}]}

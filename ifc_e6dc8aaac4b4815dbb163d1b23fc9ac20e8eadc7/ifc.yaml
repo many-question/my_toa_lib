@@ -1,0 +1,8 @@
+module: lb-rdac
+pins:
+- {name: DIN, width: 4}
+- {name: EN}
+- {name: GND}
+- {name: VDD}
+- {name: VOUTN}
+- {name: VOUTP}

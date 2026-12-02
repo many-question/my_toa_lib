@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: LB_RDAC from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/LB_RDAC (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_e6dc8aaac4b4815dbb163d1b23fc9ac20e8eadc7
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}

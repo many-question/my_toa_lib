@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: L3_data_bus
+description: Interface of the Virtuoso cell RISCA_JL/L3_data_bus.
+license: CC-BY-4.0

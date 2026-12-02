@@ -1,0 +1,6 @@
+ifc: ifc_fad421a0a2b177e48e246d03b9545dcd0bc905a8
+subckt: LB_sandwitch_cap
+form: ideal
+process: tsmc28
+files:
+  netlist: [LB_sandwitch_cap.scs]

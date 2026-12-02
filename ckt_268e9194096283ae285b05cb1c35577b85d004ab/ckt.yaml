@@ -1,0 +1,6 @@
+ifc: ifc_c0653e834ab82a255661432f6d291ab7b87c9bd9
+subckt: L3_conf_V1
+form: gates
+process: tsmc28
+files:
+  netlist: [L3_conf_V1.scs]

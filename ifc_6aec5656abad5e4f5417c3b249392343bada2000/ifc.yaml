@@ -1,0 +1,11 @@
+module: l3-comparator-v1
+pins:
+- {name: CLK}
+- {name: DCMPN}
+- {name: DCMPP}
+- {name: GND}
+- {name: VDD}
+- {name: VINN}
+- {name: VINP}
+- {name: VOSN}
+- {name: VOSP}

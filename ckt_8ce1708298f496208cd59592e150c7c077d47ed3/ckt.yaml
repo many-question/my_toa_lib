@@ -1,0 +1,6 @@
+ifc: ifc_6aec5656abad5e4f5417c3b249392343bada2000
+subckt: L3_comparator_V1
+form: transistor
+process: tsmc28
+files:
+  netlist: [L3_comparator_V1.scs]

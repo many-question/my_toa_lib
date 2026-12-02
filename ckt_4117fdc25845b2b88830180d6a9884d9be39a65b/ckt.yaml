@@ -1,0 +1,8 @@
+ifc: ifc_7ef6acecb9bbbcc6e39912ed25ccd02abdaf5ac5
+subckt: L3_res_rx_V2
+form: mixed
+process: tsmc28
+files:
+  netlist: [L3_res_rx_V2.scs]
+uses:
+  LB_trangate: ckt_a1214451d9522de5597ced2ed4f74ebe365e350a

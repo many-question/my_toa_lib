@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: LB_logicseg_X2 from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/LB_logicseg_X2 (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_d7bd3884ec00c51f762536854d8f85491a9e15e9
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}

@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: V1_decap from decap
+description: Schematic of the Virtuoso cell decap/V1_decap (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_beb149f0d5621eae938a95ba4fb1a7fdc04e0026
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}

@@ -1,0 +1,6 @@
+ifc: ifc_beb149f0d5621eae938a95ba4fb1a7fdc04e0026
+subckt: V1_decap
+form: passive
+process: tsmc28
+files:
+  netlist: [V1_decap.scs]

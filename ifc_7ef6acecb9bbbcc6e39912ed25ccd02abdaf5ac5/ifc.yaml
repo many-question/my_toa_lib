@@ -1,0 +1,15 @@
+module: l3-res-rx-v2
+pins:
+- {name: BUS, width: 2}
+- {name: EN}
+- {name: GNDAMP}
+- {name: GNDSWI}
+- {name: HBW}
+- {name: IIN}
+- {name: MR, width: 2}
+- {name: RTUNE, width: 4}
+- {name: VB}
+- {name: VCM}
+- {name: VDDAMP}
+- {name: VDDSWI}
+- {name: VOUT}

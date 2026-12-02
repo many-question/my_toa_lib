@@ -1,0 +1,4 @@
+module: lb-dac-cunit
+pins:
+- {name: BOT}
+- {name: TOP}

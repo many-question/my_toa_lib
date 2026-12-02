@@ -1,0 +1,6 @@
+ifc: ifc_183ce96e5c453878f82e52b8a2b9344d31da9ce4
+subckt: L1_clk_buffer
+form: transistor
+process: tsmc28
+files:
+  netlist: [L1_clk_buffer.scs]

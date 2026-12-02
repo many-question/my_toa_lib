@@ -1,0 +1,6 @@
+ifc: ifc_ffec71fa1befbee7895aaafb81baaca97e73bf31
+subckt: LB_bs_gen_V3
+form: transistor
+process: tsmc28
+files:
+  netlist: [LB_bs_gen_V3.scs]

@@ -1,0 +1,13 @@
+module: l3-data-bus
+pins:
+- {name: BUSIN, width: 16}
+- {name: BUSOUT, width: 16}
+- {name: CLK}
+- {name: DIN}
+- {name: GND}
+- {name: UPDATE}
+- {name: VDD}
+- {name: ADDR, width: 3}
+- {name: RDY, width: 2}
+- {name: UDI}
+- {name: UDO}

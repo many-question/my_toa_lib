@@ -1,0 +1,21 @@
+ifc: ifc_8a716d61ced105591f8cdc0b7cf5867fae433726
+subckt: L2_single_ch_V2
+form: mixed
+process: tsmc28
+files:
+  netlist: [L2_single_ch_V2.scs]
+uses:
+  L3_CDAC_V1: ckt_0e8b83ed363db5e5799cb0734fd2df11c5358394
+  L3_DAC_swi_V2: ckt_ccad852286372031cce0bd1476d3c8ea91d0a038
+  L3_bridge_cap_V2: ckt_27954ad155144b083e1d5a631698fa2a765c8363
+  L3_clk_mux_V1: ckt_c418909dbdce8ed19b3165985934f2af81221f20
+  L3_comparator_V1: ckt_8ce1708298f496208cd59592e150c7c077d47ed3
+  L3_conf_V1: ckt_268e9194096283ae285b05cb1c35577b85d004ab
+  L3_data_bus: ckt_a8f66ebb59e1fe4096652109b616032b2a72a4fb
+  L3_gm_cell_V1: ckt_d35150c8a7f56a918f497a8066a91aceea708ac8
+  L3_input_MUX_V1: ckt_a841c4157a8f4cac95402ecc0aa63fc1f844a7b9
+  L3_logic_V2: ckt_684b7784bc2fe6e3176d00073aa646bf61658d5e
+  L3_res_rx_V2: ckt_4117fdc25845b2b88830180d6a9884d9be39a65b
+  LB_RDAC: ckt_b6b02c9fb7f31060221bb22b2595c312dcd402bd
+  LB_vcmbooster: ckt_aac998b5d6be624105b939347f685ee2e3a5930f
+  LB_vcmbooster_LV: ckt_9f407950e7312c9b0bceb2970d3d18e7e3c3f81b

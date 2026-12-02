@@ -1,0 +1,11 @@
+toa: 1
+type: tpl
+title: Tests of l3-comparator-v2 from the Maestro view RISCA_JL/_tb_L3_comparator_V1/maestro_adexl_mc
+description: The tests, corners and sweeps of the Maestro view RISCA_JL/_tb_L3_comparator_V1/maestro_adexl_mc, exported by toa-virtuoso.
+license: CC-BY-4.0
+dependencies:
+  toa:
+  - tbn_a07617dbe9035683d9862527d7206705c1fe567a
+  - ckt_39f7adb4a88bc288c8cd6e4e17331a4ed9460e54
+  file:
+  - {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, sha256: "0861d3d08ec8a7884bc1f7c45f72bc9ab3df7c860ff8098f76abf1185fd97b96"}

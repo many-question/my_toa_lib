@@ -1,0 +1,4 @@
+module: v1-decap-notap
+pins:
+- {name: GND}
+- {name: VDD}

@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "ckt_42e852cc25c2299bc658b3a77a79319bf1275a61", "label": "lb-logicseg-x2/lb-logicseg-x2.g1", "dependencies": ["ifc_d7bd3884ec00c51f762536854d8f85491a9e15e9"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_42e852cc25c2299bc658b3a77a79319bf1275a61"}]}
+{"object": "ifc_d7bd3884ec00c51f762536854d8f85491a9e15e9", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_d7bd3884ec00c51f762536854d8f85491a9e15e9"}]}

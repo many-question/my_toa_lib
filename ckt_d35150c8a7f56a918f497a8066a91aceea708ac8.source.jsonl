@@ -1,0 +1,5 @@
+{"toa": "source/2"}
+{"object": "ckt_d35150c8a7f56a918f497a8066a91aceea708ac8", "label": "l3-gm-cell-v1/l3-gm-cell-v1.g1", "dependencies": ["ifc_251ffe64192760e06b3d13bcf9f0741406514d5a", "ckt_a1214451d9522de5597ced2ed4f74ebe365e350a"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_d35150c8a7f56a918f497a8066a91aceea708ac8"}]}
+{"object": "ifc_251ffe64192760e06b3d13bcf9f0741406514d5a", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_251ffe64192760e06b3d13bcf9f0741406514d5a"}]}
+{"object": "ckt_a1214451d9522de5597ced2ed4f74ebe365e350a", "dependencies": ["ifc_f90bfeb90fb0dddc0b411ee69917b579b36eb43f"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_a1214451d9522de5597ced2ed4f74ebe365e350a"}]}
+{"object": "ifc_f90bfeb90fb0dddc0b411ee69917b579b36eb43f", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_f90bfeb90fb0dddc0b411ee69917b579b36eb43f"}]}

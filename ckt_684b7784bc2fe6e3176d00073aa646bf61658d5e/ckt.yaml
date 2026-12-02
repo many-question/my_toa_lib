@@ -1,0 +1,10 @@
+ifc: ifc_497705fd86b532fbea438491fe6a8e11c555122f
+subckt: L3_logic_V2
+form: gates
+process: tsmc28
+files:
+  netlist: [L3_logic_V2.scs]
+uses:
+  LB_inv_trim: ckt_2b6e74d48f719680da517d6e1bc631922325c2d9
+  LB_logicseg_X1: ckt_69a3826f60cd92064274812d99567b429b9c9e44
+  LB_logicseg_X2: ckt_42e852cc25c2299bc658b3a77a79319bf1275a61

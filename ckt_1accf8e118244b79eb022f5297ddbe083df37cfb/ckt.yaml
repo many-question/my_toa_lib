@@ -1,0 +1,6 @@
+ifc: ifc_ebad64e57607f8a2d266a0c4b589bb7ee9ad423c
+subckt: V1_decap_notap
+form: passive
+process: tsmc28
+files:
+  netlist: [V1_decap_notap.scs]

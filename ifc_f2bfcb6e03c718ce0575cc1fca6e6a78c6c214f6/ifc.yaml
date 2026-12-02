@@ -1,0 +1,16 @@
+module: l3-dac-swi-v2
+pins:
+- {name: DLSB, width: 6}
+- {name: DMSB, width: 5}
+- {name: GNDANA}
+- {name: GNDDIG}
+- {name: GNDSAM}
+- {name: SH}
+- {name: VDDANA}
+- {name: VDDDIG}
+- {name: VDDSAM}
+- {name: VIN}
+- {name: VLSB, width: 6}
+- {name: VMSB, width: 5}
+- {name: VREFN}
+- {name: VREFP}

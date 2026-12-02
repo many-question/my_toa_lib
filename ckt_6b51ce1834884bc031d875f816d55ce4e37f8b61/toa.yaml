@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: L1_clk_buffer from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/L1_clk_buffer (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_183ce96e5c453878f82e52b8a2b9344d31da9ce4
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}

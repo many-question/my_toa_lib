@@ -1,0 +1,13 @@
+module: l2-frame-gen-v1
+pins:
+- {name: CLKSH}
+- {name: CLKDT}
+- {name: FRAME, width: 16}
+- {name: SDO}
+- {name: GND}
+- {name: VDD}
+- {name: RST}
+- {name: SCK}
+- {name: SDI}
+- {name: REPET, width: 17}
+- {name: CLKIN}

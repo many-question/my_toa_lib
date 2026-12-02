@@ -1,0 +1,8 @@
+module: lb-inv-trim
+pins:
+- {name: A}
+- {name: GND}
+- {name: SN, width: 2}
+- {name: SP, width: 2}
+- {name: VDD}
+- {name: "Y"}

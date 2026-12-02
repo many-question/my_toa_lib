@@ -1,0 +1,6 @@
+module: l3-cdac-v1
+pins:
+- {name: COM}
+- {name: LSB, width: 6}
+- {name: MSB, width: 5}
+- {name: VREFN}

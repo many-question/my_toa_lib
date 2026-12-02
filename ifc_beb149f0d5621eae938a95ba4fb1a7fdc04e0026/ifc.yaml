@@ -1,0 +1,4 @@
+module: v1-decap
+pins:
+- {name: GND}
+- {name: VDD}

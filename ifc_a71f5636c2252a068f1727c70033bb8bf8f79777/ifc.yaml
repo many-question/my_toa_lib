@@ -1,0 +1,6 @@
+module: lb-vcmbooster-lv
+pins:
+- {name: AVDD}
+- {name: AVSS}
+- {name: CLK}
+- {name: VBTSTP}

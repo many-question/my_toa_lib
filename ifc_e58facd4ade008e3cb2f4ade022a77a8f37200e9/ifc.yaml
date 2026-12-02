@@ -1,0 +1,6 @@
+module: l2-ib-mirror
+pins:
+- {name: GND}
+- {name: IIN}
+- {name: IOUT, width: 6}
+- {name: VDCAP}

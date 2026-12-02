@@ -1,0 +1,6 @@
+ifc: ifc_1e90bf56aacdb4ab3bbde2ad4718bddba63c3953
+subckt: L3_data_bus
+form: gates
+process: tsmc28
+files:
+  netlist: [L3_data_bus.scs]

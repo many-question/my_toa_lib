@@ -1,0 +1,6 @@
+ifc: ifc_1fe1abb6c45bef6b308a1913309235d31d01f6d8
+subckt: LB_DAC_cunit
+form: ideal
+process: tsmc28
+files:
+  netlist: [LB_DAC_cunit.scs]

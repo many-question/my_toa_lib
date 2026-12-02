@@ -1,0 +1,9 @@
+ifc: ifc_86744961975ed4c74e9ccba9d4cb578d44aaeb22
+subckt: L3_bridge_cap_V2
+form: gates
+process: tsmc28
+files:
+  netlist: [L3_bridge_cap_V2.scs]
+uses:
+  LB_sandwitch_cap: ckt_3f919b28973fe9839b92fc131e9d4d897aee321b
+  LB_trangate: ckt_a1214451d9522de5597ced2ed4f74ebe365e350a

@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: L3_res_rx_V2 from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/L3_res_rx_V2 (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_7ef6acecb9bbbcc6e39912ed25ccd02abdaf5ac5
+  - ckt_a1214451d9522de5597ced2ed4f74ebe365e350a
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}

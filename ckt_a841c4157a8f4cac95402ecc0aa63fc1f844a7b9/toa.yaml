@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: L3_input_MUX_V1 from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/L3_input_MUX_V1 (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_52fc593527c6fa4326390e8dcdf8efa5b451c2c2
+  - ckt_b2e45ac42fbb0ffe4a659df5b3f601064af0d6ff
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}

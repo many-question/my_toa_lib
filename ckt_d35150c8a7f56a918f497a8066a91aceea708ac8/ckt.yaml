@@ -1,0 +1,8 @@
+ifc: ifc_251ffe64192760e06b3d13bcf9f0741406514d5a
+subckt: L3_gm_cell_V1
+form: mixed
+process: tsmc28
+files:
+  netlist: [L3_gm_cell_V1.scs]
+uses:
+  LB_trangate: ckt_a1214451d9522de5597ced2ed4f74ebe365e350a

@@ -1,0 +1,6 @@
+ifc: ifc_a71f5636c2252a068f1727c70033bb8bf8f79777
+subckt: LB_vcmbooster_LV
+form: transistor
+process: tsmc28
+files:
+  netlist: [LB_vcmbooster_LV.scs]

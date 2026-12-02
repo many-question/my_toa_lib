@@ -1,0 +1,9 @@
+toa: 1
+type: ckt
+title: L3_CDAC_V1 from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/L3_CDAC_V1 (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_9a2c1e1240164e9ddb74a47037f94ec80884a7f2
+  - ckt_790d0f58062b24e1e216fa884da6df405eb15aab

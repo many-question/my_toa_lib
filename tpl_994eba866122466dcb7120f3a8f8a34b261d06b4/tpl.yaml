@@ -1,0 +1,11 @@
+configs:
+  tb_L3_comparator_V1_1:
+    tbn: tbn_a07617dbe9035683d9862527d7206705c1fe567a
+    dut: ckt_39f7adb4a88bc288c8cd6e4e17331a4ed9460e54
+  nom:
+    models: [{file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: pre_simu}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: LocalMCOnly_MOS_MOSCAP}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: TT_RES_BIP_DIO_DISRES}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: TT_MOM}]
+  mc:
+    statistics: {method: mismatch, sampling: lds, points: 200, seed: 12345}
+tests:
+- [tb_L3_comparator_V1_1, nom]
+- [tb_L3_comparator_V1_1, nom, mc]

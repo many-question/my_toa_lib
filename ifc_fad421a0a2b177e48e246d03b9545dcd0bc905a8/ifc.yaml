@@ -1,0 +1,4 @@
+module: lb-sandwitch-cap
+pins:
+- {name: BOT}
+- {name: TOP}

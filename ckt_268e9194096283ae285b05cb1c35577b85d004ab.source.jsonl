@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "ckt_268e9194096283ae285b05cb1c35577b85d004ab", "label": "l3-conf-v1/l3-conf-v1.g1", "dependencies": ["ifc_c0653e834ab82a255661432f6d291ab7b87c9bd9"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_268e9194096283ae285b05cb1c35577b85d004ab"}]}
+{"object": "ifc_c0653e834ab82a255661432f6d291ab7b87c9bd9", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_c0653e834ab82a255661432f6d291ab7b87c9bd9"}]}

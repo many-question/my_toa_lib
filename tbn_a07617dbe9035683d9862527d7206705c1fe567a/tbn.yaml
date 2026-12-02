@@ -1,0 +1,17 @@
+ifc: ifc_c9da56cc6ed07c7fce239cee7d09fc9c696d43b5
+socket: L3_comparator_V2
+files:
+  netlist: [tb.scs]
+simulators:
+- {name: spectre, version: "21.1.0.509.isr12", flags: ["+escchars", "+aps"]}
+analyze: {entry: analyze/main.py, python: ">=3.6", results: psfascii}
+metrics:
+- {id: decision, unit: "1", better: none, tolerance: {abs: 0.25}, description: "The decision at 200 ps, 1 when DCMPP is above 0.45 V, averaged over the two noise runs (0, 0.5 or 1)."}
+- {id: vout, unit: V, better: none, tolerance: {abs: 0.001}, description: "DCMPP at 200 ps, averaged over the two noise runs."}
+- {id: tdel, unit: s, better: lower, tolerance: {abs: 1.0e-12}, description: "Delay, the first time DCMPP + DCMPN rises through 0.45 V, averaged over the two noise runs."}
+parameters:
+  VCM: {unit: V, description: Input common-mode voltage, default: 0.55}
+  VDD: {unit: V, description: Supply voltage, default: 0.9}
+  Vin: {unit: V, description: Differential input voltage, default: 0}
+options:
+  temp: {description: Temperature in degrees Celsius, default: 27}

@@ -1,0 +1,6 @@
+ifc: ifc_f90bfeb90fb0dddc0b411ee69917b579b36eb43f
+subckt: LB_trangate
+form: transistor
+process: tsmc28
+files:
+  netlist: [LB_trangate.scs]

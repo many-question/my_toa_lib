@@ -1,0 +1,6 @@
+ifc: ifc_e6dc8aaac4b4815dbb163d1b23fc9ac20e8eadc7
+subckt: LB_RDAC
+form: mixed
+process: tsmc28
+files:
+  netlist: [LB_RDAC.scs]

@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: LB_crossbar_cell from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/LB_crossbar_cell (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_1f9aa2827f8f21b0879ef2db87d1d5c7971c8e7e
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}

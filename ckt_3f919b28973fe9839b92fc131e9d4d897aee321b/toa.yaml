@@ -1,0 +1,8 @@
+toa: 1
+type: ckt
+title: LB_sandwitch_cap from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/LB_sandwitch_cap (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_fad421a0a2b177e48e246d03b9545dcd0bc905a8

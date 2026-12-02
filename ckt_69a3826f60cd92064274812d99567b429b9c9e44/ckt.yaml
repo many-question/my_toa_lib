@@ -1,0 +1,6 @@
+ifc: ifc_7a8e0eff8385853cb2d1cf06278ce190287209fe
+subckt: LB_logicseg_X1
+form: gates
+process: tsmc28
+files:
+  netlist: [LB_logicseg_X1.scs]

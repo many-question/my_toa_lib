@@ -1,0 +1,8 @@
+ifc: ifc_52fc593527c6fa4326390e8dcdf8efa5b451c2c2
+subckt: L3_input_MUX_V1
+form: mixed
+process: tsmc28
+files:
+  netlist: [L3_input_MUX_V1.scs]
+uses:
+  LB_bs_gen_V2: ckt_b2e45ac42fbb0ffe4a659df5b3f601064af0d6ff

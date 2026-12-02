@@ -1,0 +1,24 @@
+toa: 1
+type: ckt
+title: L2_single_ch_V2 from RISCA_JL
+description: Schematic of the Virtuoso cell RISCA_JL/L2_single_ch_V2 (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_8a716d61ced105591f8cdc0b7cf5867fae433726
+  - ckt_0e8b83ed363db5e5799cb0734fd2df11c5358394
+  - ckt_ccad852286372031cce0bd1476d3c8ea91d0a038
+  - ckt_27954ad155144b083e1d5a631698fa2a765c8363
+  - ckt_c418909dbdce8ed19b3165985934f2af81221f20
+  - ckt_8ce1708298f496208cd59592e150c7c077d47ed3
+  - ckt_268e9194096283ae285b05cb1c35577b85d004ab
+  - ckt_a8f66ebb59e1fe4096652109b616032b2a72a4fb
+  - ckt_d35150c8a7f56a918f497a8066a91aceea708ac8
+  - ckt_a841c4157a8f4cac95402ecc0aa63fc1f844a7b9
+  - ckt_684b7784bc2fe6e3176d00073aa646bf61658d5e
+  - ckt_4117fdc25845b2b88830180d6a9884d9be39a65b
+  - ckt_b6b02c9fb7f31060221bb22b2595c312dcd402bd
+  - ckt_aac998b5d6be624105b939347f685ee2e3a5930f
+  - ckt_9f407950e7312c9b0bceb2970d3d18e7e3c3f81b
+  file:
+  - {file: risca-devices.scs, sha256: "8142f98014402cd579b330f4011768e58813796ae3d80a6a4bb07d539b2822b5"}
