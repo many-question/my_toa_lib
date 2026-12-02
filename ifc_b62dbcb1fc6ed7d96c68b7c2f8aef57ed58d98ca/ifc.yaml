@@ -1,0 +1,5 @@
+module: tx-bias-mid-v5-pdk110-5
+pins:
+- {name: vdd}
+- {name: vss}
+- {name: vmid}

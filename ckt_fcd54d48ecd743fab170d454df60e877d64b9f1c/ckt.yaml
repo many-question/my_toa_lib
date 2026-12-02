@@ -1,0 +1,9 @@
+ifc: ifc_19024d6d6d9de375121deaf98ebcaac807a00f8a
+subckt: tx_dff_r0_pdk110_58
+form: composition
+files:
+  netlist: ["58_tx_dff_r0.scs"]
+uses:
+  pll_inv_pdk110_59: ckt_48dd15d5ab01dc2b5cdfccd8bf275542dc103db5
+  pll_inv_pdk110_7: ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  tx_latch_r_pdk110_60: ckt_4878a912cc3e5793fe84442e9fdd6f7837e96724

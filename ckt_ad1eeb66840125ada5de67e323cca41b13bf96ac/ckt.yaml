@@ -1,0 +1,8 @@
+ifc: ifc_10519c4748bcd39ca4ef2dea3995e731962d9dc6
+subckt: tx_xor_pdk110_66
+form: composition
+files:
+  netlist: ["66_tx_xor.scs"]
+uses:
+  pll_inv_pdk110_48: ckt_c29d974deaf0ae3f9cb220bb26d6f3bc8e566878
+  tx_mux_pdk110_64: ckt_c97d1b89fb825343bcb823e2aa0aa89d4db1fe5d

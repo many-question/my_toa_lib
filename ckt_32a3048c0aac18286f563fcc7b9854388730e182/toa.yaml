@@ -1,0 +1,8 @@
+toa: 1
+type: ckt
+title: tx_inductor_pi_pdk110_3 from pll
+description: Netlist of the subcircuit tx_inductor_pi_pdk110_3 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_df925031f1c8a2db49954c845ddcf6597822dae5

@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "ckt_cec51f3da3fe804b608744e6a5309aa0f6f046cb", "label": "nor-fast-v14-pdk110-32/nor-fast-v14-pdk110-32.g1", "dependencies": ["ifc_5ea852f1c1ab35afe68344c53139474bca5a3f1d"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_cec51f3da3fe804b608744e6a5309aa0f6f046cb"}]}
+{"object": "ifc_5ea852f1c1ab35afe68344c53139474bca5a3f1d", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_5ea852f1c1ab35afe68344c53139474bca5a3f1d"}]}

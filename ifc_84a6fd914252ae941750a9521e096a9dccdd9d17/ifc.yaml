@@ -1,0 +1,11 @@
+module: lc-core-physical-v14-pdk110-2
+pins:
+- {name: vp}
+- {name: vn}
+- {name: b3}
+- {name: b4}
+- {name: b5}
+- {name: b6}
+- {name: b7}
+- {name: vdd}
+- {name: vss}

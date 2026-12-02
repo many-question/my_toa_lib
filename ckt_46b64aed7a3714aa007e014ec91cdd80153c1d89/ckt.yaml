@@ -1,0 +1,6 @@
+ifc: ifc_a5db0d8d4130371cd890232f1b5244f151fa2d7f
+subckt: pll_nand2_pdk110_15
+form: transistor
+process: tsmc180
+files:
+  netlist: ["15_pll_nand2.scs"]

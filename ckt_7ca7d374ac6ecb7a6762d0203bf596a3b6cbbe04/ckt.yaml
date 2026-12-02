@@ -1,0 +1,9 @@
+ifc: ifc_58c5379489ef0f1015be03a99a16d428b6116194
+subckt: tx_loop_filter_v5_pdk110_17
+form: ideal
+process: tsmc180
+files:
+  netlist: ["17_tx_loop_filter_v5.scs"]
+uses:
+  pll_inv_pdk110_7: ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  pll_tg_pdk110_18: ckt_ac54b94742578844fa693547ef0e335b6060e095

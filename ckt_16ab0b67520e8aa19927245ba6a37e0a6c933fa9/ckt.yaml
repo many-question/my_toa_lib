@@ -1,0 +1,6 @@
+ifc: ifc_92837b12e28d7c67466ff61358ba505b2b357b86
+subckt: pll_tspc_inv_pdk110_25
+form: transistor
+process: tsmc180
+files:
+  netlist: ["25_pll_tspc_inv.scs"]

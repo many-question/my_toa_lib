@@ -1,0 +1,12 @@
+toa: 1
+type: ckt
+title: ring_tail_singlephase_v14_pdk110_46 from pll
+description: Netlist of the subcircuit ring_tail_singlephase_v14_pdk110_46 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_a06f22234256c46c8e2f70b0ba787c57765c1997
+  - ckt_5beeefc89e865dd882e2bf9faa70f02a0a6bf6ee
+  - ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  - ckt_0bf139d70b366df56633e3e5bcfa8a31702319b4
+  - ckt_b4450cc7df48fd647557077bbb7f9338bf2ee77e

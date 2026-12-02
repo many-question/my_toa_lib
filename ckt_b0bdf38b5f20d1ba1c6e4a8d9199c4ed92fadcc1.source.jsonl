@@ -1,0 +1,5 @@
+{"toa": "source/2"}
+{"object": "ckt_b0bdf38b5f20d1ba1c6e4a8d9199c4ed92fadcc1", "label": "lc-core-physical-v14-pdk110-2/lc-core-physical-v14-pdk110-2.g1", "dependencies": ["ifc_84a6fd914252ae941750a9521e096a9dccdd9d17", "ckt_32a3048c0aac18286f563fcc7b9854388730e182"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_b0bdf38b5f20d1ba1c6e4a8d9199c4ed92fadcc1"}]}
+{"object": "ifc_84a6fd914252ae941750a9521e096a9dccdd9d17", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_84a6fd914252ae941750a9521e096a9dccdd9d17"}]}
+{"object": "ckt_32a3048c0aac18286f563fcc7b9854388730e182", "dependencies": ["ifc_df925031f1c8a2db49954c845ddcf6597822dae5"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_32a3048c0aac18286f563fcc7b9854388730e182"}]}
+{"object": "ifc_df925031f1c8a2db49954c845ddcf6597822dae5", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_df925031f1c8a2db49954c845ddcf6597822dae5"}]}

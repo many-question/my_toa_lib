@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_reference_buffer_pdk110_6
+description: Interface of the subcircuit tx_reference_buffer_pdk110_6 of pll.
+license: CC0-1.0

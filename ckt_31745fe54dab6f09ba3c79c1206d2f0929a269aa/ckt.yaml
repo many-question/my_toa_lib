@@ -1,0 +1,6 @@
+ifc: ifc_62849f85f6c849b84f663e189187d6a1d4729d6e
+subckt: ff_fbdelay50_v14_pdk110_22
+form: mixed
+process: tsmc180
+files:
+  netlist: ["22_ff_fbdelay50_v14.scs"]

@@ -1,0 +1,8 @@
+module: pll-latch-pdk110-72
+pins:
+- {name: d}
+- {name: gate}
+- {name: gateb}
+- {name: q}
+- {name: vdd}
+- {name: vss}

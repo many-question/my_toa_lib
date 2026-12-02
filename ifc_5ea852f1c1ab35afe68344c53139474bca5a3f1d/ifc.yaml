@@ -1,0 +1,7 @@
+module: nor-fast-v14-pdk110-32
+pins:
+- {name: a}
+- {name: b}
+- {name: out}
+- {name: vdd}
+- {name: vss}

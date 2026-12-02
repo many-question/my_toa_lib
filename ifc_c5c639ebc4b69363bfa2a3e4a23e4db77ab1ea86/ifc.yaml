@@ -1,0 +1,6 @@
+module: tx-reference-buffer-pdk110-6
+pins:
+- {name: inp}
+- {name: out}
+- {name: vdd}
+- {name: vss}

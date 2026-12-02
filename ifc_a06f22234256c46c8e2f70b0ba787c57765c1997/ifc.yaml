@@ -1,0 +1,12 @@
+module: ring-tail-singlephase-v14-pdk110-46
+pins:
+- {name: d}
+- {name: clk}
+- {name: clkb}
+- {name: load}
+- {name: loadb}
+- {name: init}
+- {name: selected}
+- {name: q}
+- {name: vdd}
+- {name: vss}

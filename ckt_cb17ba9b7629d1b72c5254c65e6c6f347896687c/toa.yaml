@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: tx_tff_pdk110_73 from pll
+description: Netlist of the subcircuit tx_tff_pdk110_73 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_88eb6a789b984c303c5c8fee2055415fd3bf53c7
+  - ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  - ckt_fcd54d48ecd743fab170d454df60e877d64b9f1c

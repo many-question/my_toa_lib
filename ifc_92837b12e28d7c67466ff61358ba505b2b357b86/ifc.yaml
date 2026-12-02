@@ -1,0 +1,7 @@
+module: pll-tspc-inv-pdk110-25
+pins:
+- {name: d}
+- {name: ck}
+- {name: qb}
+- {name: vdd}
+- {name: vss}

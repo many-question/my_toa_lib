@@ -1,0 +1,15 @@
+module: tx-pll-supervisor-capture-v14-pdk110-77
+pins:
+- {name: refclk}
+- {name: reset}
+- {name: cfg_ready}
+- {name: fll_enable}
+- {name: range_error}
+- {name: phase_good}
+- {name: frequency_good}
+- {name: pll_enable}
+- {name: qualified}
+- {name: restart}
+- {name: fault}
+- {name: vdd}
+- {name: vss}

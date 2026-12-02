@@ -1,0 +1,9 @@
+ifc: ifc_ab09d215dcbc90f590d9cc5895636ce0c94b5b87
+subckt: tx_sampler_pdk110_11
+form: ideal
+process: tsmc180
+files:
+  netlist: ["11_tx_sampler.scs"]
+uses:
+  pll_inv_pdk110_12: ckt_ec4a9f50d71a650fce8b0cfa8e4ee4bc188205a3
+  pll_tg_pdk110_13: ckt_bde4e12ffe2f73bfbb7f2f7da6ebfb4e6d19537a

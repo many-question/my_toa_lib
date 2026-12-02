@@ -1,0 +1,21 @@
+ifc: ifc_ed1c0d3bac44d6a422ce80fcc4eb10d978f3ec73
+subckt: pll_control_recenter109_v14_pdk110_56
+form: composition
+files:
+  netlist: ["56_pll_control_recenter109_v14.scs"]
+uses:
+  pll_inv_pdk110_27: ckt_bb4c6fbaf634df0821fca058d5a12b69c95abb1f
+  pll_inv_pdk110_36: ckt_3de9a2ff04c2cb3be01c39426633416ee49e36f1
+  pll_inv_pdk110_7: ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  pll_tg_pdk110_16: ckt_072ba80fd858f9e561bd81cd211b6a9ad7c05937
+  tx_cp_timing_pdk110_78: ckt_ffbc7eb91eeffab89befab744b59573739ab25b5
+  tx_dff_r0_pdk110_58: ckt_fcd54d48ecd743fab170d454df60e877d64b9f1c
+  tx_fll_counter_pdk110_71: ckt_a3a57cf3fd78e5ea200c1d78f2ba4e4248fd62a6
+  tx_fll_dac_pdk110_75: ckt_ff5b74feb127546caf4b15477763c9637daab07b
+  tx_fll_recenter109_v14_pdk110_69: ckt_0222c43fce687eadbdb762de0bdc9dda626a4195
+  tx_fll_snapshot_pdk110_74: ckt_a236458b0fa75030ce14d6e0cd2995ad203e9149
+  tx_frequency_watchdog_pdk110_80: ckt_de029085248acff047338d4554ecdfd37c62fa0b
+  tx_mux_pdk110_64: ckt_c97d1b89fb825343bcb823e2aa0aa89d4db1fe5d
+  tx_or_pdk110_67: ckt_11dc14e4d7fd088052e4df36c99bfd944e68631b
+  tx_pll_config_pdk110_57: ckt_7fa613b680d4c8243d428353cba68f4b1d664878
+  tx_pll_supervisor_capture_v14_pdk110_77: ckt_08b5565dac6a105a0da9308fd471cccfd8b90302

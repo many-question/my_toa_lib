@@ -1,0 +1,9 @@
+ifc: ifc_0552c85ef28ae736141c1048ce851943049a963c
+subckt: validity_physical_v14_pdk110_53
+form: mixed
+process: tsmc180
+files:
+  netlist: ["53_validity_physical_v14.scs"]
+uses:
+  cmp_physical_v14_pdk110_54: ckt_90063557d012b8b19709696472c528620f8e0bf1
+  tx_and_pdk110_47: ckt_b4450cc7df48fd647557077bbb7f9338bf2ee77e

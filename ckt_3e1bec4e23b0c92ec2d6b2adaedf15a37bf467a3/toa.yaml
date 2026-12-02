@@ -1,0 +1,31 @@
+toa: 1
+type: ckt
+title: bank_pulsetrip_v14_pdk110_21 from pll
+description: Netlist of the subcircuit bank_pulsetrip_v14_pdk110_21 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_47b2029f10a7d508c28c1226aaa8b7baeabab9ed
+  - ckt_6b84f885cc521bbde78c02be4911c7dd644e22c0
+  - ckt_31745fe54dab6f09ba3c79c1206d2f0929a269aa
+  - ckt_1c7893b2a25d7f3b873eca45e3453c1fa040cfb4
+  - ckt_998c1d858c95466275da685396c7fdab7f98fc4a
+  - ckt_93705fc5cac8a2ebe2ec9036f92c42dc520f5b8e
+  - ckt_bb4c6fbaf634df0821fca058d5a12b69c95abb1f
+  - ckt_bcb8efc6e55ff798746ca8ee1906283308878a53
+  - ckt_ad264df7cd9046f8120d36f2bac579606f9241b9
+  - ckt_3de9a2ff04c2cb3be01c39426633416ee49e36f1
+  - ckt_93f8db5134e2124cd71c2e4a687e7da4f85a8821
+  - ckt_d572494e164f4b5831668bab5b173cd4661e2fa1
+  - ckt_6c993b27b00d33fb11305fb7812eaf8156091eea
+  - ckt_d18ebcdea3c11e78bbb9de8f010e00ffd56886f1
+  - ckt_84d8a407935c77dceb0798183ba37d583b57bbe9
+  - ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  - ckt_46b64aed7a3714aa007e014ec91cdd80153c1d89
+  - ckt_072ba80fd858f9e561bd81cd211b6a9ad7c05937
+  - ckt_0bf139d70b366df56633e3e5bcfa8a31702319b4
+  - ckt_16ab0b67520e8aa19927245ba6a37e0a6c933fa9
+  - ckt_c2ae9aeb234ecb7d5d3cbc45621c49b1f432d8cf
+  - ckt_fdc0fcaad0f78009f1f6a6db719399c818796948
+  file:
+  - {file: pll-devices.scs, sha256: "915265c7dc9a48243a994bcf2bdbef1dd11bd28b0e7974c09eb53a4455b607c7"}

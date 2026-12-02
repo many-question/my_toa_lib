@@ -1,0 +1,19 @@
+toa: 1
+type: ckt
+title: pll_capture_rt4_r48_recenter109_v14_pdk110_0 from pll
+description: Netlist of the subcircuit pll_capture_rt4_r48_recenter109_v14_pdk110_0 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_ac6630ed1ea2fb282c925196d736f27ef151e656
+  - ckt_3e1bec4e23b0c92ec2d6b2adaedf15a37bf467a3
+  - ckt_d07e9c1025fecd7b24beb674b895ed3d412c2502
+  - ckt_7d50ecea58f627045b6b0ae1c476cb3991c6912e
+  - ckt_6088ecb48efb98b11e5e695c261af961858acdb3
+  - ckt_78e306024b34db760de3372953126defb61c90c9
+  - ckt_b5d508fa27097fe761aefcffa169842b3ab5a569
+  - ckt_e8f435c7155c82d4dbcc1b2c11acb0ea88de9fec
+  - ckt_7ca7d374ac6ecb7a6762d0203bf596a3b6cbbe04
+  - ckt_80f6cb361602661d77417b3204c8377924a7659f
+  - ckt_8945a444d3ee0457f30e732ffb2d5b44a1232d57
+  - ckt_2c25b2b180f1aeffca4a56d1b71600e613dcf281

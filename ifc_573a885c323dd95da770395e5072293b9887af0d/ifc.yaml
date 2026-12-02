@@ -1,0 +1,7 @@
+module: pll-nor2-pdk110-68
+pins:
+- {name: a}
+- {name: b}
+- {name: "y"}
+- {name: vdd}
+- {name: vss}

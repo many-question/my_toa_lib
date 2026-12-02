@@ -1,0 +1,6 @@
+ifc: ifc_b62dbcb1fc6ed7d96c68b7c2f8aef57ed58d98ca
+subckt: tx_bias_mid_v5_pdk110_5
+form: ideal
+process: tsmc180
+files:
+  netlist: ["05_tx_bias_mid_v5.scs"]

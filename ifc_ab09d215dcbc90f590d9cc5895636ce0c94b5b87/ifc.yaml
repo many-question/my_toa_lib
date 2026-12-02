@@ -1,0 +1,9 @@
+module: tx-sampler-pdk110-11
+pins:
+- {name: ref}
+- {name: vp}
+- {name: vn}
+- {name: hp}
+- {name: hn}
+- {name: vdd}
+- {name: vss}

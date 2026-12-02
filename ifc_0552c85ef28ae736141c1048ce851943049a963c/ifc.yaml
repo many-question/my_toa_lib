@@ -1,0 +1,9 @@
+module: validity-physical-v14-pdk110-53
+pins:
+- {name: rf}
+- {name: hp}
+- {name: hn}
+- {name: amp_good}
+- {name: phase_good}
+- {name: vdd}
+- {name: vss}

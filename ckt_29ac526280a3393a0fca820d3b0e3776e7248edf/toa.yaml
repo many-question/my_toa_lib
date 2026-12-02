@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: tx_cap_bank_switched_v4_pdk110_4 from pll
+description: Netlist of the subcircuit tx_cap_bank_switched_v4_pdk110_4 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_a277775d34f80784c60675883cec8e075da7058b
+  file:
+  - {file: pll-devices.scs, sha256: "915265c7dc9a48243a994bcf2bdbef1dd11bd28b0e7974c09eb53a4455b607c7"}

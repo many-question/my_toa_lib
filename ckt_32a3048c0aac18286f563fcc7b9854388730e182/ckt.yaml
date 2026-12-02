@@ -1,0 +1,6 @@
+ifc: ifc_df925031f1c8a2db49954c845ddcf6597822dae5
+subckt: tx_inductor_pi_pdk110_3
+form: ideal
+process: tsmc180
+files:
+  netlist: ["03_tx_inductor_pi.scs"]

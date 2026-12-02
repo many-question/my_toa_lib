@@ -1,0 +1,7 @@
+module: rtcomb-ff-v13-pdk110-50
+pins:
+- {name: d}
+- {name: ck}
+- {name: qb}
+- {name: vdd}
+- {name: vss}

@@ -1,0 +1,9 @@
+ifc: ifc_66571f6ebb2376189e44791a5039cac0f67e830d
+subckt: tx_fll_dac_pdk110_75
+form: mixed
+process: tsmc180
+files:
+  netlist: ["75_tx_fll_dac.scs"]
+uses:
+  pll_inv_pdk110_59: ckt_48dd15d5ab01dc2b5cdfccd8bf275542dc103db5
+  pll_inv_pdk110_76: ckt_bb3df53a3f77df93fbf478e8df278c503b1c4aee

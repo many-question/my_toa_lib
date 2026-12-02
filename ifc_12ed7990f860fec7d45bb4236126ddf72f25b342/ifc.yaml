@@ -1,0 +1,8 @@
+module: pll-tg-pdk110-18
+pins:
+- {name: a}
+- {name: b}
+- {name: "on"}
+- {name: "off"}
+- {name: vdd}
+- {name: vss}

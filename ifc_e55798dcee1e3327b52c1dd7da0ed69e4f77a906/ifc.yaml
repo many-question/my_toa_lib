@@ -1,0 +1,9 @@
+module: cp-physical-v14-pdk110-14
+pins:
+- {name: hp}
+- {name: hn}
+- {name: pulse}
+- {name: enable}
+- {name: out}
+- {name: vdd}
+- {name: vss}

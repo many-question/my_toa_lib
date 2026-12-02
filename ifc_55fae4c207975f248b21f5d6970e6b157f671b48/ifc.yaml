@@ -1,0 +1,8 @@
+module: tx-dff-r1-pdk110-70
+pins:
+- {name: d}
+- {name: clk}
+- {name: reset}
+- {name: q}
+- {name: vdd}
+- {name: vss}

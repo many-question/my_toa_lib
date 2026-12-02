@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: ff_fbdelay50_v14_pdk110_22 from pll
+description: Netlist of the subcircuit ff_fbdelay50_v14_pdk110_22 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_62849f85f6c849b84f663e189187d6a1d4729d6e
+  file:
+  - {file: pll-devices.scs, sha256: "915265c7dc9a48243a994bcf2bdbef1dd11bd28b0e7974c09eb53a4455b607c7"}

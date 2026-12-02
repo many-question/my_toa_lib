@@ -1,0 +1,12 @@
+toa: 1
+type: ckt
+title: validity_physical_v14_pdk110_53 from pll
+description: Netlist of the subcircuit validity_physical_v14_pdk110_53 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_0552c85ef28ae736141c1048ce851943049a963c
+  - ckt_90063557d012b8b19709696472c528620f8e0bf1
+  - ckt_b4450cc7df48fd647557077bbb7f9338bf2ee77e
+  file:
+  - {file: pll-devices.scs, sha256: "915265c7dc9a48243a994bcf2bdbef1dd11bd28b0e7974c09eb53a4455b607c7"}

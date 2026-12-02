@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_inductor_pi_pdk110_3
+description: Interface of the subcircuit tx_inductor_pi_pdk110_3 of pll.
+license: CC0-1.0

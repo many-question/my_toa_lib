@@ -1,0 +1,7 @@
+module: tx-xor-pdk110-66
+pins:
+- {name: a}
+- {name: b}
+- {name: "y"}
+- {name: vdd}
+- {name: vss}

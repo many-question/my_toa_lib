@@ -1,0 +1,8 @@
+ifc: ifc_84a6fd914252ae941750a9521e096a9dccdd9d17
+subckt: lc_core_physical_v14_pdk110_2
+form: mixed
+process: tsmc180
+files:
+  netlist: ["02_lc_core_physical_v14.scs"]
+uses:
+  tx_inductor_pi_pdk110_3: ckt_32a3048c0aac18286f563fcc7b9854388730e182

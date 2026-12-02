@@ -1,0 +1,8 @@
+ifc: ifc_ffb2f0781b2bf8d536d4d02d384f8186b8266933
+subckt: tx_fll_snapshot_pdk110_74
+form: composition
+files:
+  netlist: ["74_tx_fll_snapshot.scs"]
+uses:
+  pll_inv_pdk110_12: ckt_ec4a9f50d71a650fce8b0cfa8e4ee4bc188205a3
+  pll_latch_pdk110_72: ckt_adf0905d09af56bd10d709264be037a56706b949

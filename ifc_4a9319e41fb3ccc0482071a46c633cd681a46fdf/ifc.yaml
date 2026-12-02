@@ -1,0 +1,6 @@
+module: div3-fast-v14-pdk110-30
+pins:
+- {name: clk}
+- {name: out}
+- {name: vdd}
+- {name: vss}

@@ -1,0 +1,11 @@
+ifc: ifc_a06f22234256c46c8e2f70b0ba787c57765c1997
+subckt: ring_tail_singlephase_v14_pdk110_46
+form: ideal
+process: tsmc180
+files:
+  netlist: ["46_ring_tail_singlephase_v14.scs"]
+uses:
+  ff_singlephase_v14_pdk110_44: ckt_5beeefc89e865dd882e2bf9faa70f02a0a6bf6ee
+  pll_inv_pdk110_7: ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  pll_tg_pdk110_43: ckt_0bf139d70b366df56633e3e5bcfa8a31702319b4
+  tx_and_pdk110_47: ckt_b4450cc7df48fd647557077bbb7f9338bf2ee77e

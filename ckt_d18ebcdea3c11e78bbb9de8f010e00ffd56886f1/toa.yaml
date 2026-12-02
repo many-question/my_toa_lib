@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: pll_inv_pdk110_40 from pll
+description: Netlist of the subcircuit pll_inv_pdk110_40 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_92c5d393b66c54b3920ec873bcb0dbaf7790722f
+  file:
+  - {file: pll-devices.scs, sha256: "915265c7dc9a48243a994bcf2bdbef1dd11bd28b0e7974c09eb53a4455b607c7"}

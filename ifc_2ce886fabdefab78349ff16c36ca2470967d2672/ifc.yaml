@@ -1,0 +1,8 @@
+module: tx-cp-timing-pdk110-78
+pins:
+- {name: ref}
+- {name: enable}
+- {name: reset}
+- {name: pulse}
+- {name: vdd}
+- {name: vss}

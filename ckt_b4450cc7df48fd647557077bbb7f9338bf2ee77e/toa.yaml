@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: tx_and_pdk110_47 from pll
+description: Netlist of the subcircuit tx_and_pdk110_47 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_700db0a6c81ba920d7d97b71e67baec60fe92b01
+  - ckt_c29d974deaf0ae3f9cb220bb26d6f3bc8e566878
+  - ckt_46b64aed7a3714aa007e014ec91cdd80153c1d89

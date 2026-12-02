@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_frequency_watchdog_pdk110_80
+description: Interface of the subcircuit tx_frequency_watchdog_pdk110_80 of pll.
+license: CC0-1.0

@@ -1,0 +1,13 @@
+module: tx-cap-bank-switched-v4-pdk110-4
+pins:
+- {name: tank}
+- {name: b0}
+- {name: b1}
+- {name: b2}
+- {name: b3}
+- {name: b4}
+- {name: b5}
+- {name: b6}
+- {name: b7}
+- {name: vdd}
+- {name: vss}

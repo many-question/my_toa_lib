@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: ring_sync_singlephase_v14_pdk110_42 from pll
+description: Netlist of the subcircuit ring_sync_singlephase_v14_pdk110_42 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_8f1482f81ffc6ce3f38301bf45df31ee9568fa88
+  - ckt_5beeefc89e865dd882e2bf9faa70f02a0a6bf6ee
+  - ckt_0bf139d70b366df56633e3e5bcfa8a31702319b4

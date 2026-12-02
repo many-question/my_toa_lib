@@ -1,0 +1,6 @@
+ifc: ifc_5ea852f1c1ab35afe68344c53139474bca5a3f1d
+subckt: nor_fast_v14_pdk110_32
+form: transistor
+process: tsmc180
+files:
+  netlist: ["32_nor_fast_v14.scs"]

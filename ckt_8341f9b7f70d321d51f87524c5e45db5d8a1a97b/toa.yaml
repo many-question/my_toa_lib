@@ -1,0 +1,12 @@
+toa: 1
+type: ckt
+title: ring_inv_latch_v14_pdk110_34 from pll
+description: Netlist of the subcircuit ring_inv_latch_v14_pdk110_34 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_bb75aca48d417f7ab96daf3d12913636b7a04a75
+  - ckt_bb4c6fbaf634df0821fca058d5a12b69c95abb1f
+  - ckt_ad264df7cd9046f8120d36f2bac579606f9241b9
+  - ckt_072ba80fd858f9e561bd81cd211b6a9ad7c05937
+  - ckt_3ce648d8aa4c70e490e1aa862eb0fcc4ff3f4c72

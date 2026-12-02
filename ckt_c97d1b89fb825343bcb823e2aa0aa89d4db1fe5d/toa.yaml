@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: tx_mux_pdk110_64 from pll
+description: Netlist of the subcircuit tx_mux_pdk110_64 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_a3836db846f4ebc805a3aed53faf2bf501eb7c69
+  - ckt_c29d974deaf0ae3f9cb220bb26d6f3bc8e566878
+  - ckt_49e2dbd01c07aadd4a70d549ef85717f04e3babc

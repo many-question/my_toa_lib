@@ -1,0 +1,8 @@
+ifc: ifc_667b13651a12dc965865ae2222a48e3d154d6dc2
+subckt: rf_light24s12_v14_pdk110_19
+form: ideal
+process: tsmc180
+files:
+  netlist: ["19_rf_light24s12_v14.scs"]
+uses:
+  pll_inv_pdk110_20: ckt_4f53f0f387d2169489ff82f9080d0fb89b5d6536

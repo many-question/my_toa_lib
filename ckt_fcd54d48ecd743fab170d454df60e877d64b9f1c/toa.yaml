@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: tx_dff_r0_pdk110_58 from pll
+description: Netlist of the subcircuit tx_dff_r0_pdk110_58 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_19024d6d6d9de375121deaf98ebcaac807a00f8a
+  - ckt_48dd15d5ab01dc2b5cdfccd8bf275542dc103db5
+  - ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  - ckt_4878a912cc3e5793fe84442e9fdd6f7837e96724

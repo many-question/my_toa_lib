@@ -1,0 +1,13 @@
+toa: 1
+type: ckt
+title: div3_fast_v14_pdk110_30 from pll
+description: Netlist of the subcircuit div3_fast_v14_pdk110_30 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_4a9319e41fb3ccc0482071a46c633cd681a46fdf
+  - ckt_6a26a1e0e7197b349e1dff1e7bae899738c185ab
+  - ckt_cec51f3da3fe804b608744e6a5309aa0f6f046cb
+  - ckt_bb4c6fbaf634df0821fca058d5a12b69c95abb1f
+  - ckt_ad264df7cd9046f8120d36f2bac579606f9241b9
+  - ckt_daef417fc219b271cf935dcabbbabd6a4b2b8ac0

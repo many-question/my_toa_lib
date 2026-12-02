@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "ckt_ad264df7cd9046f8120d36f2bac579606f9241b9", "label": "pll-inv-pdk110-29/pll-inv-pdk110-29.g1", "dependencies": ["ifc_bf754851c5978310c0fd21318bbc2e28ebb2e82f"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_ad264df7cd9046f8120d36f2bac579606f9241b9"}]}
+{"object": "ifc_bf754851c5978310c0fd21318bbc2e28ebb2e82f", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_bf754851c5978310c0fd21318bbc2e28ebb2e82f"}]}

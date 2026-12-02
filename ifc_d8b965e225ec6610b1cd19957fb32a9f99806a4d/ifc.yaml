@@ -1,0 +1,8 @@
+module: ff-static-fast-v14-pdk110-33
+pins:
+- {name: d}
+- {name: clk}
+- {name: clkb}
+- {name: q}
+- {name: vdd}
+- {name: vss}

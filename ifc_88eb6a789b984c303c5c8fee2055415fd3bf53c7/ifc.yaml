@@ -1,0 +1,8 @@
+module: tx-tff-pdk110-73
+pins:
+- {name: clk}
+- {name: reset}
+- {name: q}
+- {name: qb}
+- {name: vdd}
+- {name: vss}

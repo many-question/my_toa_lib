@@ -1,0 +1,9 @@
+module: tx-latch-r-pdk110-60
+pins:
+- {name: d}
+- {name: gate}
+- {name: gateb}
+- {name: resetb}
+- {name: q}
+- {name: vdd}
+- {name: vss}

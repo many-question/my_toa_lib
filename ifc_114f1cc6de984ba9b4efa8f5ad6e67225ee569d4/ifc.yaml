@@ -1,0 +1,7 @@
+module: rt-noise-scale4-v14-pdk110-49
+pins:
+- {name: data}
+- {name: clk}
+- {name: out}
+- {name: vdd}
+- {name: vss}

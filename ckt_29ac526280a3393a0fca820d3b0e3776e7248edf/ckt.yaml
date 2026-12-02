@@ -1,0 +1,6 @@
+ifc: ifc_a277775d34f80784c60675883cec8e075da7058b
+subckt: tx_cap_bank_switched_v4_pdk110_4
+form: mixed
+process: tsmc180
+files:
+  netlist: ["04_tx_cap_bank_switched_v4.scs"]

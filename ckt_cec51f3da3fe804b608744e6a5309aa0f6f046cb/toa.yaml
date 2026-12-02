@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: nor_fast_v14_pdk110_32 from pll
+description: Netlist of the subcircuit nor_fast_v14_pdk110_32 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_5ea852f1c1ab35afe68344c53139474bca5a3f1d
+  file:
+  - {file: pll-devices.scs, sha256: "915265c7dc9a48243a994bcf2bdbef1dd11bd28b0e7974c09eb53a4455b607c7"}

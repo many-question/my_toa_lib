@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_fll_counter_pdk110_71
+description: Interface of the subcircuit tx_fll_counter_pdk110_71 of pll.
+license: CC0-1.0

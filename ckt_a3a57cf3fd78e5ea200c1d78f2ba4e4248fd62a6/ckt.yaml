@@ -1,0 +1,10 @@
+ifc: ifc_a4c6a67ecdc6ef5a7e3b5e805d58d1b5eea9345e
+subckt: tx_fll_counter_pdk110_71
+form: composition
+files:
+  netlist: ["71_tx_fll_counter.scs"]
+uses:
+  pll_inv_pdk110_59: ckt_48dd15d5ab01dc2b5cdfccd8bf275542dc103db5
+  pll_latch_pdk110_72: ckt_adf0905d09af56bd10d709264be037a56706b949
+  tx_and_pdk110_47: ckt_b4450cc7df48fd647557077bbb7f9338bf2ee77e
+  tx_tff_pdk110_73: ckt_cb17ba9b7629d1b72c5254c65e6c6f347896687c

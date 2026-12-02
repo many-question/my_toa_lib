@@ -1,0 +1,6 @@
+ifc: ifc_573a885c323dd95da770395e5072293b9887af0d
+subckt: pll_nor2_pdk110_68
+form: transistor
+process: tsmc180
+files:
+  netlist: ["68_pll_nor2.scs"]

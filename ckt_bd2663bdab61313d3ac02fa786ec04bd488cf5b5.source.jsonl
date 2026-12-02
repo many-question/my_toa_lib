@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "ckt_bd2663bdab61313d3ac02fa786ec04bd488cf5b5", "label": "pll-nor2-pdk110-68/pll-nor2-pdk110-68.g1", "dependencies": ["ifc_573a885c323dd95da770395e5072293b9887af0d"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_bd2663bdab61313d3ac02fa786ec04bd488cf5b5"}]}
+{"object": "ifc_573a885c323dd95da770395e5072293b9887af0d", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_573a885c323dd95da770395e5072293b9887af0d"}]}

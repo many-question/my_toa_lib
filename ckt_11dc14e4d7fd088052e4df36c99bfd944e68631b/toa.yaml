@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: tx_or_pdk110_67 from pll
+description: Netlist of the subcircuit tx_or_pdk110_67 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_3ac860268831a8085672a54a0af5d881ec3cf02a
+  - ckt_c29d974deaf0ae3f9cb220bb26d6f3bc8e566878
+  - ckt_bd2663bdab61313d3ac02fa786ec04bd488cf5b5

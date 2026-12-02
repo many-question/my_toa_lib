@@ -1,0 +1,10 @@
+ifc: ifc_88b3b53d5bf4049a34d583337e8ed50becca266d
+subckt: pll_latch_pdk110_72
+form: composition
+files:
+  netlist: ["72_pll_latch.scs"]
+uses:
+  pll_inv_pdk110_48: ckt_c29d974deaf0ae3f9cb220bb26d6f3bc8e566878
+  pll_inv_pdk110_62: ckt_7a2bb6a7a5eba87f95c9db07471f0e9d4df536ad
+  pll_tg_pdk110_61: ckt_c79ceaf0c8951b66a5a8a8c3361ae876cf20a450
+  pll_tg_pdk110_63: ckt_87416e90579348f7463d4b88e5e914a72511932d

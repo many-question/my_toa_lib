@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_dff_r1_pdk110_70
+description: Interface of the subcircuit tx_dff_r1_pdk110_70 of pll.
+license: CC0-1.0

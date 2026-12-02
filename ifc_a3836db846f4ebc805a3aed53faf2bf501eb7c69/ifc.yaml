@@ -1,0 +1,8 @@
+module: tx-mux-pdk110-64
+pins:
+- {name: a}
+- {name: b}
+- {name: s}
+- {name: "y"}
+- {name: vdd}
+- {name: vss}

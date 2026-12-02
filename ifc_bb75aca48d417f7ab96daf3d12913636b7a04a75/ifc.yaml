@@ -1,0 +1,8 @@
+module: ring-inv-latch-v14-pdk110-34
+pins:
+- {name: d}
+- {name: ck}
+- {name: ckb}
+- {name: qb}
+- {name: vdd}
+- {name: vss}

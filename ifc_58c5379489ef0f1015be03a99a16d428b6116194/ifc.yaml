@@ -1,0 +1,8 @@
+module: tx-loop-filter-v5-pdk110-17
+pins:
+- {name: ctrl}
+- {name: vc1}
+- {name: enable}
+- {name: preset}
+- {name: vdd}
+- {name: vss}

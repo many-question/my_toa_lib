@@ -1,0 +1,8 @@
+toa: 1
+type: ckt
+title: tx_bias_mid_v5_pdk110_5 from pll
+description: Netlist of the subcircuit tx_bias_mid_v5_pdk110_5 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_b62dbcb1fc6ed7d96c68b7c2f8aef57ed58d98ca

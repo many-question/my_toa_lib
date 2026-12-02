@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_pll_supervisor_capture_v14_pdk110_77
+description: Interface of the subcircuit tx_pll_supervisor_capture_v14_pdk110_77 of pll.
+license: CC0-1.0

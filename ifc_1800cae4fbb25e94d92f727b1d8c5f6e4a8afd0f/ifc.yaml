@@ -1,0 +1,6 @@
+module: pll-inv-pdk110-55
+pins:
+- {name: a}
+- {name: "y"}
+- {name: vdd}
+- {name: vss}

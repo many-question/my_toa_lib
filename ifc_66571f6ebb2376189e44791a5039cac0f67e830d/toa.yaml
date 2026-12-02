@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_fll_dac_pdk110_75
+description: Interface of the subcircuit tx_fll_dac_pdk110_75 of pll.
+license: CC0-1.0

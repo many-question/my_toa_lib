@@ -1,0 +1,11 @@
+ifc: ifc_4a9319e41fb3ccc0482071a46c633cd681a46fdf
+subckt: div3_fast_v14_pdk110_30
+form: composition
+files:
+  netlist: ["30_div3_fast_v14.scs"]
+uses:
+  ff_static_fast_v14_pdk110_33: ckt_6a26a1e0e7197b349e1dff1e7bae899738c185ab
+  nor_fast_v14_pdk110_32: ckt_cec51f3da3fe804b608744e6a5309aa0f6f046cb
+  pll_inv_pdk110_27: ckt_bb4c6fbaf634df0821fca058d5a12b69c95abb1f
+  pll_inv_pdk110_29: ckt_ad264df7cd9046f8120d36f2bac579606f9241b9
+  pll_inv_pdk110_31: ckt_daef417fc219b271cf935dcabbbabd6a4b2b8ac0

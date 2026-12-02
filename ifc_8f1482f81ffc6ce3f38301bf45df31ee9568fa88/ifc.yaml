@@ -1,0 +1,11 @@
+module: ring-sync-singlephase-v14-pdk110-42
+pins:
+- {name: d}
+- {name: clk}
+- {name: clkb}
+- {name: load}
+- {name: loadb}
+- {name: init}
+- {name: q}
+- {name: vdd}
+- {name: vss}

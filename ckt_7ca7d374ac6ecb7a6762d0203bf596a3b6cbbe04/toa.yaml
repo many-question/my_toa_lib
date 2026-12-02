@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: tx_loop_filter_v5_pdk110_17 from pll
+description: Netlist of the subcircuit tx_loop_filter_v5_pdk110_17 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_58c5379489ef0f1015be03a99a16d428b6116194
+  - ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  - ckt_ac54b94742578844fa693547ef0e335b6060e095

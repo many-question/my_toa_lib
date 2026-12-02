@@ -1,0 +1,5 @@
+module: tx-inductor-pi-pdk110-3
+pins:
+- {name: p}
+- {name: "n"}
+- {name: sub}

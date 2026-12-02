@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "ckt_29ac526280a3393a0fca820d3b0e3776e7248edf", "label": "tx-cap-bank-switched-v4-pdk110-4/tx-cap-bank-switched-v4-pdk110-4.g1", "dependencies": ["ifc_a277775d34f80784c60675883cec8e075da7058b"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_29ac526280a3393a0fca820d3b0e3776e7248edf"}]}
+{"object": "ifc_a277775d34f80784c60675883cec8e075da7058b", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_a277775d34f80784c60675883cec8e075da7058b"}]}

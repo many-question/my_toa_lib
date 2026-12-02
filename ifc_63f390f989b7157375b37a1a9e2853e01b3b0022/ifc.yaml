@@ -1,0 +1,8 @@
+module: ff-singlephase-v14-pdk110-44
+pins:
+- {name: d}
+- {name: clk}
+- {name: clkb}
+- {name: q}
+- {name: vdd}
+- {name: vss}

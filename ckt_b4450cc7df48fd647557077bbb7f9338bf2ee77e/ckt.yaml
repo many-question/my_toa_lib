@@ -1,0 +1,8 @@
+ifc: ifc_700db0a6c81ba920d7d97b71e67baec60fe92b01
+subckt: tx_and_pdk110_47
+form: composition
+files:
+  netlist: ["47_tx_and.scs"]
+uses:
+  pll_inv_pdk110_48: ckt_c29d974deaf0ae3f9cb220bb26d6f3bc8e566878
+  pll_nand2_pdk110_15: ckt_46b64aed7a3714aa007e014ec91cdd80153c1d89

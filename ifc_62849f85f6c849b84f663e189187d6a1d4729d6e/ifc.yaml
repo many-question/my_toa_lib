@@ -1,0 +1,7 @@
+module: ff-fbdelay50-v14-pdk110-22
+pins:
+- {name: d}
+- {name: ck}
+- {name: qb}
+- {name: vdd}
+- {name: vss}

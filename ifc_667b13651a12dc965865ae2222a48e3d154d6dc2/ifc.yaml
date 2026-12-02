@@ -1,0 +1,6 @@
+module: rf-light24s12-v14-pdk110-19
+pins:
+- {name: rf}
+- {name: clk}
+- {name: vdd}
+- {name: vss}

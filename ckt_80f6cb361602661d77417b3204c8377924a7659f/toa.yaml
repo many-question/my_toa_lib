@@ -1,0 +1,12 @@
+toa: 1
+type: ckt
+title: tx_reference_buffer_pdk110_6 from pll
+description: Netlist of the subcircuit tx_reference_buffer_pdk110_6 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_c5c639ebc4b69363bfa2a3e4a23e4db77ab1ea86
+  - ckt_e3a1d1cc07752d6369c14009b1d90e6b77caca89
+  - ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  - ckt_0553bf5f0b1d869ee44a4f7c5295f1f4b9e66fc9
+  - ckt_05edd06721733df614b1db33b888ee0ee9f1918c

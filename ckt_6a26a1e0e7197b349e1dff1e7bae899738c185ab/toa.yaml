@@ -1,0 +1,9 @@
+toa: 1
+type: ckt
+title: ff_static_fast_v14_pdk110_33 from pll
+description: Netlist of the subcircuit ff_static_fast_v14_pdk110_33 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_d8b965e225ec6610b1cd19957fb32a9f99806a4d
+  - ckt_8341f9b7f70d321d51f87524c5e45db5d8a1a97b

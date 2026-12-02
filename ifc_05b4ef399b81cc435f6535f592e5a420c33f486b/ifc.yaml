@@ -1,0 +1,7 @@
+module: cmp-physical-v14-pdk110-54
+pins:
+- {name: vp}
+- {name: vn}
+- {name: out}
+- {name: vdd}
+- {name: vss}

@@ -1,0 +1,9 @@
+toa: 1
+type: ckt
+title: rf_light24s12_v14_pdk110_19 from pll
+description: Netlist of the subcircuit rf_light24s12_v14_pdk110_19 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_667b13651a12dc965865ae2222a48e3d154d6dc2
+  - ckt_4f53f0f387d2169489ff82f9080d0fb89b5d6536

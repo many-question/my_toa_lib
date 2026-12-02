@@ -1,0 +1,6 @@
+ifc: ifc_802fa3d3875374eff828419b09d2fb6082c093ac
+subckt: pll_inv_pdk110_12
+form: transistor
+process: tsmc180
+files:
+  netlist: ["12_pll_inv.scs"]

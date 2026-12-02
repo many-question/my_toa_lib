@@ -1,0 +1,12 @@
+module: tx-fll-dac-pdk110-75
+pins:
+- {name: d0}
+- {name: d1}
+- {name: d2}
+- {name: d3}
+- {name: d4}
+- {name: d5}
+- {name: enable}
+- {name: out}
+- {name: vdd}
+- {name: vss}

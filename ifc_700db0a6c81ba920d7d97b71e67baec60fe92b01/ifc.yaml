@@ -1,0 +1,7 @@
+module: tx-and-pdk110-47
+pins:
+- {name: a}
+- {name: b}
+- {name: "y"}
+- {name: vdd}
+- {name: vss}

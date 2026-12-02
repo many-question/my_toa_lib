@@ -1,0 +1,15 @@
+toa: 1
+type: ckt
+title: tx_frequency_watchdog_pdk110_80 from pll
+description: Netlist of the subcircuit tx_frequency_watchdog_pdk110_80 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_ad2fa62e8b77d8e590d671dc4096713b88a5f9e7
+  - ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  - ckt_b4450cc7df48fd647557077bbb7f9338bf2ee77e
+  - ckt_fcd54d48ecd743fab170d454df60e877d64b9f1c
+  - ckt_ebf40eba8ee58d65a8854808324203c04975fabf
+  - ckt_c97d1b89fb825343bcb823e2aa0aa89d4db1fe5d
+  - ckt_11dc14e4d7fd088052e4df36c99bfd944e68631b
+  - ckt_ad1eeb66840125ada5de67e323cca41b13bf96ac

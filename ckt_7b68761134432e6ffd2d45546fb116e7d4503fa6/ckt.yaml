@@ -1,0 +1,6 @@
+ifc: ifc_e2bc3efc041b0dad996810cddb0eb9fb821d8b27
+subckt: rtcomb_ff_v13_pdk110_50
+form: transistor
+process: tsmc180
+files:
+  netlist: ["50_rtcomb_ff_v13.scs"]

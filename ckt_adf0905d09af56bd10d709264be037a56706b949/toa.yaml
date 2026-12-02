@@ -1,0 +1,12 @@
+toa: 1
+type: ckt
+title: pll_latch_pdk110_72 from pll
+description: Netlist of the subcircuit pll_latch_pdk110_72 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_88b3b53d5bf4049a34d583337e8ed50becca266d
+  - ckt_c29d974deaf0ae3f9cb220bb26d6f3bc8e566878
+  - ckt_7a2bb6a7a5eba87f95c9db07471f0e9d4df536ad
+  - ckt_c79ceaf0c8951b66a5a8a8c3361ae876cf20a450
+  - ckt_87416e90579348f7463d4b88e5e914a72511932d

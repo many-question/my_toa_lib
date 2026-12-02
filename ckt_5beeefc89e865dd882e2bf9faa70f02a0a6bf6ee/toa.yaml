@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: ff_singlephase_v14_pdk110_44 from pll
+description: Netlist of the subcircuit ff_singlephase_v14_pdk110_44 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_63f390f989b7157375b37a1a9e2853e01b3b0022
+  - ckt_bb4c6fbaf634df0821fca058d5a12b69c95abb1f
+  - ckt_2357dc04660c2c1edb0c555a79575873cd428e74
+  - ckt_16ab0b67520e8aa19927245ba6a37e0a6c933fa9

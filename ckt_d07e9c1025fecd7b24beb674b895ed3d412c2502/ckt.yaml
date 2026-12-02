@@ -1,0 +1,10 @@
+ifc: ifc_e55798dcee1e3327b52c1dd7da0ed69e4f77a906
+subckt: cp_physical_v14_pdk110_14
+form: mixed
+process: tsmc180
+files:
+  netlist: ["14_cp_physical_v14.scs"]
+uses:
+  pll_inv_pdk110_7: ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  pll_nand2_pdk110_15: ckt_46b64aed7a3714aa007e014ec91cdd80153c1d89
+  pll_tg_pdk110_16: ckt_072ba80fd858f9e561bd81cd211b6a9ad7c05937

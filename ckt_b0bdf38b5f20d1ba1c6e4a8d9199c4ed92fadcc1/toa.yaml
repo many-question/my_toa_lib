@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: lc_core_physical_v14_pdk110_2 from pll
+description: Netlist of the subcircuit lc_core_physical_v14_pdk110_2 of pll.
+license: CC0-1.0
+dependencies:
+  toa:
+  - ifc_84a6fd914252ae941750a9521e096a9dccdd9d17
+  - ckt_32a3048c0aac18286f563fcc7b9854388730e182
+  file:
+  - {file: pll-devices.scs, sha256: "915265c7dc9a48243a994bcf2bdbef1dd11bd28b0e7974c09eb53a4455b607c7"}

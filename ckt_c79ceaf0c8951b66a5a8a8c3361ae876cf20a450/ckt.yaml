@@ -1,0 +1,6 @@
+ifc: ifc_0f89e4af5af2632e0a7a84d6ea60020937bd301f
+subckt: pll_tg_pdk110_61
+form: transistor
+process: tsmc180
+files:
+  netlist: ["61_pll_tg.scs"]

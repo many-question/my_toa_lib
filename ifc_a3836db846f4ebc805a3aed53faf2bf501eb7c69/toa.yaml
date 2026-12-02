@@ -1,0 +1,5 @@
+toa: 1
+type: ifc
+title: tx_mux_pdk110_64
+description: Interface of the subcircuit tx_mux_pdk110_64 of pll.
+license: CC0-1.0

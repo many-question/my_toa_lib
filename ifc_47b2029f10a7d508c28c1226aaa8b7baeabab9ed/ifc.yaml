@@ -1,0 +1,15 @@
+module: bank-pulsetrip-v14-pdk110-21
+pins:
+- {name: clk}
+- {name: reset}
+- {name: s0}
+- {name: s1}
+- {name: s2}
+- {name: s3}
+- {name: s4}
+- {name: s5}
+- {name: q1}
+- {name: out}
+- {name: fllclk}
+- {name: vdd}
+- {name: vss}

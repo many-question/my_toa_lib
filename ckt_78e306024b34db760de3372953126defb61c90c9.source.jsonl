@@ -1,0 +1,5 @@
+{"toa": "source/2"}
+{"object": "ckt_78e306024b34db760de3372953126defb61c90c9", "label": "rf-light24s12-v14-pdk110-19/rf-light24s12-v14-pdk110-19.g1", "dependencies": ["ifc_667b13651a12dc965865ae2222a48e3d154d6dc2", "ckt_4f53f0f387d2169489ff82f9080d0fb89b5d6536"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_78e306024b34db760de3372953126defb61c90c9"}]}
+{"object": "ifc_667b13651a12dc965865ae2222a48e3d154d6dc2", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_667b13651a12dc965865ae2222a48e3d154d6dc2"}]}
+{"object": "ckt_4f53f0f387d2169489ff82f9080d0fb89b5d6536", "dependencies": ["ifc_165d11a27005ac7f3297809c7790a24b5f9c25ae"], "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_4f53f0f387d2169489ff82f9080d0fb89b5d6536"}]}
+{"object": "ifc_165d11a27005ac7f3297809c7790a24b5f9c25ae", "license": "CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_165d11a27005ac7f3297809c7790a24b5f9c25ae"}]}

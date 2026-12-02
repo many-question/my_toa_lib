@@ -1,0 +1,10 @@
+ifc: ifc_c5c639ebc4b69363bfa2a3e4a23e4db77ab1ea86
+subckt: tx_reference_buffer_pdk110_6
+form: composition
+files:
+  netlist: ["06_tx_reference_buffer.scs"]
+uses:
+  pll_inv_pdk110_10: ckt_e3a1d1cc07752d6369c14009b1d90e6b77caca89
+  pll_inv_pdk110_7: ckt_7a2e0c058a599c79709581d0cd316bf0ea1fb225
+  pll_inv_pdk110_8: ckt_0553bf5f0b1d869ee44a4f7c5295f1f4b9e66fc9
+  pll_inv_pdk110_9: ckt_05edd06721733df614b1db33b888ee0ee9f1918c
