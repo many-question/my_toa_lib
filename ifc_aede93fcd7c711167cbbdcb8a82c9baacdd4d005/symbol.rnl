@@ -1,0 +1,34 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L3_ref_stb_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l3-ref-stb-fv-sym", version="0.1")
+}
+@RNL {
+  $L3_REF_STB_FV_BLOCK = @DEFINE-SYMBOL(box=[0, -6, 20, 6]) {
+    @LINE {(0, 4) (4, 4)};
+    @LINE {(0, 0) (6, 0)};
+    @LINE {(15, 0) (12, 0)};
+    @LINE {(20, 4) (14, 4) (14, 3) (13, 1)};
+    @LINE {(0, -4) (4, -4)};
+    @LINE {(11, 1) (11, -1)};
+    @LINE {(12, 1) (12, -1)};
+    @LINE {(6, 2) (6, -2) (9, 0) (6, 2)};
+    @LINE {(9, 0) (11, 0)};
+    @LINE {(14, 1) (14, 0)};
+    @LINE {(15, 0) (17, 1)};
+    @LINE {(17, 0) (20, 0)};
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(17, 7);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(15, -4);
+    (0, 4) @PIN(terminal="EN");
+    (1.6, 5) @TEXT("EN", size=1, halign="start", valign="middle");
+    (0, 0) @PIN(terminal="DIN");
+    (1.6, 1) @TEXT("DIN", size=1, halign="start", valign="middle");
+    (20, 0) @PIN(terminal="VREF");
+    (19.4, -1) @TEXT("VREF", size=1, halign="end", valign="middle");
+    (20, 4) @PIN(terminal="VDD");
+    (16.6, 5) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (0, -4) @PIN(terminal="GND");
+    (1.6, -3) @TEXT("GND", size=1, halign="start", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L3_ref_stb_FV", recursive=true) => @SET-SYMBOL(terminals=["DIN", "EN", "GND", "VDD", "VREF"]) $L3_REF_STB_FV_BLOCK
+}

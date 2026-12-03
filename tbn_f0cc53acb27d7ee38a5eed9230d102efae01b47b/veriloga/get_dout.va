@@ -1,0 +1,48 @@
+// VerilogA for ZIC_ADC, dig_strobe_16b, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module get_dout(CLK, DIN_C, DIN_F, DOUT);
+
+parameter vth = 0.5;
+parameter tr = 1n;
+parameter gain_c = 128;
+parameter gain_f = 4;
+parameter scale_power = 18;
+
+input CLK;
+input [13:0] DIN_C, DIN_F;
+output DOUT;
+
+electrical CLK;
+electrical [13:0] DIN_C, DIN_F;
+electrical DOUT;
+
+integer data_c, data_f;
+
+genvar i;
+
+analog begin
+
+	@(cross(V(CLK)-vth,+1)) begin
+		
+		data_c = 0;
+		for(i = 13; i >= 0; i = i-1) begin
+			data_c = data_c * 2;
+			data_c = data_c + (V(DIN_C[i]) > vth);
+		end
+
+		data_f = 0;
+		for(i = 13; i >= 0; i = i-1) begin
+			data_f = data_f * 2;
+			data_f = data_f + (V(DIN_F[i]) > vth);
+		end
+		
+	end
+
+	V(DOUT) <+ transition((data_c * gain_c + data_f * gain_f)/pow(2,scale_power),0,tr,tr);
+
+end
+
+endmodule

@@ -1,0 +1,10 @@
+ifc: ifc_92489c4f98d90114e40596d4bbaaf288ea6fbfc6
+subckt: L2_active_part_FV
+form: mixed
+files:
+  netlist: [L2_active_part_FV.scs, L2_active_part_FV_pins.scs, veriloga/L3_FIR_reg_FV.va]
+uses:
+  L3_comparator_FV: ckt_179dce560c329bcee2fb63e56e8f088e17e55f2c
+  L3_dac_swi2_FV: ckt_7a97c84d38f6ceed5d8efc0fec7879e59c029dd0
+  L3_gm_cell_FV: ckt_8517c5abd440f2c3d73d3837ab7c2053cefe7fc1
+  LB_unit_cap: ckt_c8c599e801130d45a3c9d42b96f97ed2595b8c7b

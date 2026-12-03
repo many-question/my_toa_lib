@@ -1,0 +1,8 @@
+module: lb-trangate-hvt
+pins:
+- {name: A}
+- {name: B}
+- {name: NG}
+- {name: NW}
+- {name: PG}
+- {name: PW}

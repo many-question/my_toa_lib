@@ -1,0 +1,331 @@
+// VerilogA for ZIC_ADC, L2_digital_part_V1, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module L2_digital_part_FV(GND, VDD, CLK_HS, CLK_SAM, DOUT_C, DOUT_F, RDY,
+CMP_DOUT, CMP_CLK, CMP_CHOP,
+SAM_RST, SAM_CONV, 
+DAC_SET, DAC_SHIFT, DAC_LOOP, DAC_RLST,
+FIR_SHIFT, FIR_DIN,
+LF_CON, LF_RINT, LF_SI, LF_SO, 
+COM_CHOP, COM_RST,
+PROBE, PROBE_SEL, CF_OSR, CF_CHOP, CF_GAP, CF_DDAC, CF_DFIR, CF_DSI, CF_MCLK, CF_ROT);
+
+parameter GAP = 4;
+
+inout GND, VDD;
+
+input CLK_HS, CLK_SAM;
+output RDY;
+output [13:0] DOUT_C, DOUT_F;
+
+input CMP_DOUT;
+output CMP_CLK, CMP_CHOP;
+
+output SAM_RST, SAM_CONV;
+
+output DAC_SET, DAC_SHIFT, DAC_LOOP, DAC_RLST;
+
+output FIR_SHIFT, FIR_DIN;
+
+output LF_CON, LF_RINT, LF_SI, LF_SO;
+
+output COM_CHOP, COM_RST;
+
+electrical GND, VDD, CLK_HS, CLK_SAM, RDY, CMP_DOUT, CMP_CLK, CMP_CHOP, SAM_RST, SAM_CONV,
+DAC_SET, DAC_SHIFT, DAC_LOOP, DAC_RLST, FIR_SHIFT, FIR_DIN,
+LF_CON, LF_RINT, LF_SI ,LF_SO, CHOP, COM_CHOP, COM_RST;
+
+electrical [13:0] DOUT_C, DOUT_F;
+
+input [2:0] PROBE_SEL, CF_OSR, CF_CHOP;
+input [1:0] CF_GAP, CF_DDAC, CF_DFIR, CF_DSI;
+input CF_MCLK, CF_ROT;
+output PROBE;
+
+electrical [2:0] PROBE_SEL, CF_OSR, CF_CHOP;
+electrical [1:0] CF_GAP, CF_DDAC, CF_DFIR, CF_DSI;
+electrical CF_MCLK, CF_ROT, PROBE;
+
+
+parameter real tr = 100p;
+
+real vth, vh, vl;
+
+integer state, step_cnt1, step_cnt2, coarse_cnt, fine_cnt, coarse_sum, cmp_on, dac_on,
+fir_on, lfst_on, lfst_flip, flag1, flag2, local_cnt, clk_hs;
+
+integer rdy, cmp_clk, sam_rst, sam_conv, dac_set, dac_shift, dac_loop, dac_rlst,
+fir_shift, fir_din, lf_con, lf_so, lf_rint, chop, rst;
+integer doutc, doutf;
+integer doc [13:0];
+integer dof [13:0];
+
+genvar i;
+
+analog begin
+	
+	@(above(vth-V(CLK_SAM))) begin
+		vh = V(VDD);
+		vl = V(GND);
+		vth = (vh+vl)/2;
+		
+		//reset (action when CLK_SAM low in reality)
+		step_cnt1 = 0;
+		step_cnt2 = 0;
+		cmp_on = 0;
+		sam_rst = 1;
+		sam_conv = 0;
+
+		dac_set = 0;
+		dac_on = 0;
+		dac_loop = 0;
+		dac_rlst = 0;
+		fir_on = 0;
+
+		fir_din = 1;
+		lf_con = 1;
+		lfst_flip = 0;
+		lfst_on = 0;
+		lf_so = 1;
+		chop = 0;
+		rst = 1;
+		
+		state = 0;
+		flag1 = 0;
+		flag2 = 0;
+
+	end
+
+	@(cross(V(CLK_HS)-vth,+1)) begin
+
+		if(state == 0) begin
+			if(V(CLK_SAM) > vth) begin
+				
+				doutc = 0;
+				doutf = 0;
+				coarse_cnt = 0;
+				fine_cnt = 0;
+				coarse_sum = 0;
+				rdy = 0;
+				sam_rst = 1;
+
+				fir_din = 1;		
+				lf_con = 1;
+				lf_rint = 1;
+
+				rst = 1;
+
+				state = 1;
+				
+			end
+		end else if(state == 1) begin
+
+			if(step_cnt2 == 63) begin
+				
+				sam_rst = 0;
+				rst = 0;
+				
+			end else if(step_cnt2 == 71) begin
+
+				sam_conv = 1;
+				dac_set = 1;
+
+			end else if(step_cnt2 == 127) begin
+				
+				lf_rint = 0;		
+				dac_set = 0;
+			
+			end else if (step_cnt2 == 127 + GAP) begin
+
+				step_cnt2 = 1;
+				state = 2;		
+				
+				cmp_on = 1;
+				dac_on = 1;
+			end
+
+			step_cnt2 = step_cnt2 + 1;
+
+		end else if(state == 2) begin
+
+			if(step_cnt2 == 127) begin
+
+				coarse_cnt = 127;
+				cmp_on = 0;
+				dac_on = 0;
+				flag1 = 1;
+				state = 3;
+
+				$display("step_cnt1 = %d, fine_cnt = %d, local_cnt = %d, coarse_cnt = %d, coarse_sum = %d",step_cnt1, fine_cnt, local_cnt, coarse_cnt, coarse_sum);
+
+			end 
+
+			step_cnt2 = step_cnt2 + 1;
+
+		end else if (state == 3) begin
+
+			if(step_cnt2 == 127+GAP) begin
+
+				dac_loop = 1;
+				dac_rlst = 0;
+				lf_con = 1;
+				lfst_on = 1;
+				lf_so = 0;					
+
+			end
+
+			step_cnt2 = step_cnt2 + 1;
+		
+		end else if(state == 4) begin
+
+			if(step_cnt2 == 127) begin
+						
+				dac_loop = 0;
+				dac_rlst = 1;
+				lf_con = 0;
+				lfst_on = 0;
+
+			end else if(step_cnt2 == 128) begin
+
+				dac_rlst = 1;
+				chop = 1-chop;
+				lf_so = 1;
+
+				step_cnt1 = step_cnt1 + 1;
+
+			end else if(step_cnt2 == 130) begin
+
+				$display("step_cnt1 = %d, fine_cnt = %d, local_cnt = %d, coarse_cnt = %d, coarse_sum = %d",step_cnt1, fine_cnt, local_cnt, coarse_cnt, coarse_sum);
+
+
+				if(step_cnt1 == 128) begin
+
+					step_cnt1 = 0;
+					step_cnt2 = 0;
+
+					for(i = 0; i < 14; i = i+1)
+						doc[i] = (coarse_sum >> i) & 1;
+					for(i = 0; i < 14; i = i+1)
+						dof[i] = (fine_cnt >> i) & 1;
+					
+					rdy = 1;
+					sam_conv = 0;
+					dac_set = 0;
+					lfst_on = 0;
+					
+					state = 5;
+
+				end else begin
+
+					dac_loop = 1;
+					dac_rlst = 0;
+					lf_so = 0;
+					
+				end
+
+			end else if(step_cnt2 == 127+GAP) begin
+
+				coarse_sum = coarse_sum + coarse_cnt;
+				local_cnt = 0;				
+
+				lf_con = 1;
+				lfst_on = 1;
+
+			end
+
+			step_cnt2 = step_cnt2 + 1;
+
+		end
+
+	end
+
+	@(cross(V(CLK_HS)-vth,-1)) begin
+		if(state == 2) begin
+			if(cmp_on == 1 && V(CMP_DOUT) > vth) begin
+				coarse_cnt = step_cnt2;
+				cmp_on = 0;
+				dac_on = 0;
+				dac_rlst = 1;
+				lfst_flip = 1;
+				flag1 = 1;
+				state = 3;
+			end
+		end else if (state == 3) begin
+			if(step_cnt2 == 128+GAP) begin
+				state = 4;
+				flag2 = 1;
+				step_cnt2 = 0;
+				coarse_sum = coarse_cnt;
+				local_cnt = 0;
+
+				cmp_on = 1;
+				dac_on = 1;
+				fir_on = 1;
+			end
+
+		end else if(state == 4) begin
+			if(cmp_on == 1) begin
+				fine_cnt = fine_cnt + (V(CMP_DOUT) > vth);		
+				local_cnt = local_cnt + (V(CMP_DOUT) > vth);
+				fir_din = V(CMP_DOUT) < vth;				
+			end
+			if(step_cnt2 == 127) begin
+				dac_on = 0;
+			end else if(step_cnt2 == 128) begin
+				cmp_on = 0;
+				fir_on = 0;
+				lf_so = 1;
+				if(local_cnt >= 64) begin
+					coarse_cnt = coarse_cnt + 1;		
+					dac_on = 1;
+				end else begin
+					coarse_cnt = coarse_cnt - 1;
+				end
+			end else if(step_cnt2 == 130) begin
+				dac_on = 0;
+			end else if(step_cnt2 == 128+GAP) begin
+				cmp_on = 1;
+				dac_on = 1;
+				fir_on = 1;
+				step_cnt2 = 0;
+			end
+		end
+	end
+
+	clk_hs = V(CLK_HS) > vth;
+
+	V(RDY) <+ transition(rdy ? vh : vl, 0, tr);
+	V(CMP_CLK) <+ transition((cmp_on & clk_hs) ? vh : vl, 0, tr);
+	V(CMP_CHOP) <+ transition(flag1 ? (chop ? vh : vl) : vh, 0, tr);
+
+	V(SAM_RST) <+ transition(sam_rst ? vh : vl, 0, tr);
+	V(SAM_CONV) <+ transition(sam_conv ? vh : vl, 0, tr);
+
+	V(DAC_SET) <+ transition(dac_set ? vh : vl, 0, tr);
+	V(DAC_SHIFT) <+ transition((dac_on & clk_hs) ? vh : vl, 0, tr);
+	V(DAC_LOOP) <+ transition(dac_loop ? vh : vl, 0, tr);
+	V(DAC_RLST) <+ transition(dac_rlst ? vh : vl, 0, tr);
+
+	V(FIR_SHIFT) <+ transition((fir_on & clk_hs) ? vh : vl, 0, tr);
+	V(FIR_DIN) <+ transition(fir_din ? vh : vl, 0, tr);
+
+	V(LF_CON) <+ transition(lf_con ? vh : vl, 400p, tr);
+	V(LF_RINT) <+ transition(lf_rint ? vh : vl, 0, tr);
+	V(LF_SI) <+ transition(lfst_on ? (clk_hs ? vh : vl) : (lfst_flip ? vh : vl), 0, tr);
+	V(LF_SO) <+ transition(lf_so ? vh : vl, 300p, tr);
+
+	V(COM_CHOP) <+ transition(chop ? vh : vl, 0, tr);
+	V(COM_RST) <+ transition(rst ? vh : vl, 0, tr);
+
+	for(i = 0; i < 14; i = i+1)
+		V(DOUT_C[i]) <+ transition(doc[i] ? vh : vl, 0, tr);
+
+	for(i = 0; i < 14; i = i+1)
+		V(DOUT_F[i]) <+ transition(dof[i] ? vh : vl, 0, tr);
+	
+end
+
+
+endmodule

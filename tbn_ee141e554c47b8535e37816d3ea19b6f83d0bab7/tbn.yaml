@@ -1,0 +1,18 @@
+ifc: ifc_a46a58c7f09a930e6e1ec6d09dfb2f58a78ee47a
+socket: L3_gm_cell_FV
+files:
+  netlist: [tb.scs]
+simulators:
+- {name: spectre, flags: ["+escchars"]}
+analyze: {entry: analyze/main.py, python: ">=3.6", results: psfascii}
+metrics:
+- {id: output4, unit: A, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output (value(IT(\"/R2/PLUS\") 0 ?extrapolate nil) - IT(\"/R2/PLUS\")) of the test ZIC_ADC__tb_L3_gm_cell_FV_1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+- {id: output15, unit: unknown, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output ((VT(\"/VINTP\") + VT(\"/VINTN\")) / 2) of the test ZIC_ADC__tb_L3_gm_cell_FV_1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+parameters:
+  Va: {description: The design variable Va of the Maestro view, default: 0}
+  Vb: {description: The design variable Vb of the Maestro view, default: 0.005}
+  Vcm: {description: The design variable Vcm of the Maestro view, default: 0.46}
+  Vcm2: {description: The design variable Vcm2 of the Maestro view, default: 0.46}
+  Vin: {description: The design variable Vin of the Maestro view, default: 0}
+options:
+  temp: {description: Temperature in degrees Celsius, default: 27}

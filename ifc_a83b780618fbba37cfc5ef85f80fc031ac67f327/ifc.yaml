@@ -1,0 +1,11 @@
+module: l1-clk-src-fv
+pins:
+- {name: CLK_AUX}
+- {name: CLK_DIV64}
+- {name: CLK_MAIN}
+- {name: CLK_SEL}
+- {name: EN_DIV}
+- {name: EN_OSC}
+- {name: GND}
+- {name: IREF}
+- {name: VDD}

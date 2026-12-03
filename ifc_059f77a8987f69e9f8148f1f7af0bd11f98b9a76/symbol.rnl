@@ -1,0 +1,26 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L3_bs_swi_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l3-bs-swi-fv-sym", version="0.1")
+}
+@RNL {
+  $L3_BS_SWI_FV_BLOCK = @DEFINE-SYMBOL(box=[0, -4, 11, 6]) {
+    @LINE {(0, 4) (6, 4) (6, 2.6)};
+    @LINE {(11, 0) (7, 0)};
+    @LINE {(0, 0) (4, 0)};
+    (6, 2.2) @CIRCLE(radius=0.3);
+    @LINE {(4, 0) (7, 2)};
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(9, 7);
+    (0, 4) @PIN(terminal="ON_B");
+    (1.6, 5) @TEXT("ON\_B", size=1, halign="start", valign="middle");
+    (0, -2) @PIN(terminal="VDD");
+    (1.6, -2) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (11, 0) @PIN(terminal="PB");
+    (10.4, 1) @TEXT("PB", size=1, halign="end", valign="middle");
+    (0, 0) @PIN(terminal="PA");
+    (1.6, 1) @TEXT("PA", size=1, halign="start", valign="middle");
+    (11, -2) @PIN(terminal="GND");
+    (10.4, -2) @TEXT("GND", size=1, halign="end", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L3_bs_swi_FV", recursive=true) => @SET-SYMBOL(terminals=["GND", "ON_B", "PA", "PB", "VDD"]) $L3_BS_SWI_FV_BLOCK
+}

@@ -1,0 +1,26 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L1_clk_buff_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l1-clk-buff-fv-sym", version="0.1")
+}
+@RNL {
+  $L1_CLK_BUFF_FV_BLOCK = @DEFINE-SYMBOL(box=[0, -6, 22, 6]) {
+    @LINE {(0, 0) (4, 0)};
+    @LINE {(22, 0) (19.2, 0)};
+    @LINE {(4, 2) (4, -2) (7, 0) (4, 2)};
+    @LINE {(12, 4) (12, -4) (18, 0) (12, 4)};
+    (7.6, 0) @CIRCLE(radius=0.6);
+    (18.6, 0) @CIRCLE(radius=0.6);
+    @LINE {(2, 0) (2, 4) (4.2, 4) (4.4, 4.6) (4.8, 3.4) (5.2, 4.6) (5.6, 3.4) (6, 4.6) (6.4, 3.4) (6.6, 4) (10, 4) (10, 0) (8.2, 0)};
+    @LINE {(10, 0) (12, 0)};
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(17, -5);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(11, -5);
+    (0, 0) @PIN(terminal="CLK_IN");
+    (22, 0) @PIN(terminal="CLK_OUT");
+    (22, 4) @PIN(terminal="VDD");
+    (21.4, 4) @TEXT("VDD", size=1, halign="end", valign="middle");
+    (22, 2) @PIN(terminal="GND");
+    (21.4, 2) @TEXT("GND", size=1, halign="end", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L1_clk_buff_FV", recursive=true) => @SET-SYMBOL(terminals=["CLK_IN", "CLK_OUT", "GND", "VDD"]) $L1_CLK_BUFF_FV_BLOCK
+}

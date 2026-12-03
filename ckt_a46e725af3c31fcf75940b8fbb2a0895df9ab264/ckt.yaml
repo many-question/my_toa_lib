@@ -1,0 +1,6 @@
+ifc: ifc_a653c68b5a4c4085306c87e97adc82dc2355552b
+subckt: LB_gnd_swi
+form: mixed
+process: tsmc28
+files:
+  netlist: [LB_gnd_swi.scs]

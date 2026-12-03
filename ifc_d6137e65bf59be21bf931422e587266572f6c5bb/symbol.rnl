@@ -1,0 +1,33 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/LB_dff_light, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="lb-dff-light-sym", version="0.1")
+}
+@RNL {
+  $LB_DFF_LIGHT_BLOCK = @DEFINE-SYMBOL(box=[0, -16, 12, 4]) {
+    @LINE {(0, -8) (2, -8)};
+    @LINE {(0, -12) (2, -12)};
+    @LINE {(0, 0) (2, 0)};
+    @LINE {(12, 0) (10, 0)};
+    @LINE {(6, 4) (6, 2)};
+    @LINE {(6, -16) (6, -14)};
+    @LINE {(0, -4) (2, -4)};
+    @LINE {(2, 2) (2, -14) (10, -14) (10, 2) (2, 2)};
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(10, 5);
+    (0, -12) @PIN(terminal="RB");
+    (2.6, -12) @TEXT("RB", size=1, halign="start", valign="middle");
+    (0, 0) @PIN(terminal="D");
+    (2.6, 0) @TEXT("D", size=1, halign="start", valign="middle");
+    (12, 0) @PIN(terminal="Q");
+    (9.4, 0) @TEXT("Q", size=1, halign="end", valign="middle");
+    (6, 4) @PIN(terminal="VDD");
+    (6.6, 3) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (6, -16) @PIN(terminal="GND");
+    (9.4, -15) @TEXT("GND", size=1, halign="end", valign="middle");
+    (0, -4) @PIN(terminal="CK");
+    (2.6, -4) @TEXT("CK", size=1, halign="start", valign="middle");
+    (0, -8) @PIN(terminal="S");
+    (2.6, -8) @TEXT("S", size=1, halign="start", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="LB_dff_light", recursive=true) => @SET-SYMBOL(terminals=["CK", "D", "GND", "Q", "RB", "S", "VDD"]) $LB_DFF_LIGHT_BLOCK
+}

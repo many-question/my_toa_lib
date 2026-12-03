@@ -1,0 +1,37 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L3_comparator_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l3-comparator-fv-sym", version="0.1")
+}
+@RNL {
+  $L3_COMPARATOR_FV_BLOCK = @DEFINE-SYMBOL(box=[0, -11, 20, 7]) {
+    @LINE {(0, 0) (4, 0)};
+    @LINE {(0, -4) (4, -4)};
+    @LINE {(20, -8) (16, -8)};
+    @LINE {(20, 0) (12, 0)};
+    @LINE {(7, 0) (9, 0) (9, -4) (11, -4)};
+    @LINE {(6, 7) (6, 3)};
+    @LINE {(6, -11) (6, -7)};
+    @LINE {(16, -8) (14, -8)};
+    @LINE {(4, 4) (4, -8) (16, -2) (4, 4)};
+    @LINE {(14, -8) (10, -5)};
+    @LINE {(12, -4) (20, -4)};
+    (5, 0) @TEXT("+", size=1, halign="middle", valign="baseline");
+    (5, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+    (18, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+    (18, 0) @TEXT("+", size=1, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(15, 6);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(16.5, -10);
+    (0, 0) @PIN(terminal="VINP");
+    (0, -4) @PIN(terminal="VINN");
+    (20, -8) @PIN(terminal="CLK");
+    (19.4, -7) @TEXT("CLK", size=1, halign="end", valign="middle");
+    (20, -4) @PIN(terminal="DOUTN");
+    (6, 7) @PIN(terminal="VDD");
+    (6.6, 5) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (6, -11) @PIN(terminal="GND");
+    (9.4, -9) @TEXT("GND", size=1, halign="end", valign="middle");
+    (20, 0) @PIN(terminal="DOUTP")
+  };
+  # @SELECT-INSTANCE(model="L3_comparator_FV", recursive=true) => @SET-SYMBOL(terminals=["CLK", "DOUTN", "DOUTP", "GND", "VDD", "VINN", "VINP"]) $L3_COMPARATOR_FV_BLOCK
+}

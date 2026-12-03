@@ -1,0 +1,84 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L2_passive_part_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l2-passive-part-fv-sym", version="0.1")
+}
+@RNL {
+  $L2_PASSIVE_PART_FV_BLOCK = @DEFINE-SYMBOL(box=[-2, -20, 26, 1]) {
+    @LINE {(-2, -2) (5, -2)};
+    @LINE {(-2, -6) (5, -6)};
+    @LINE {(26, -2) (20, -2)};
+    @LINE {(26, -12) (20, -12)};
+    @LINE {(20, -14) (26, -14)};
+    @LINE {(5, 0) (5, -8) (7, -8) (7, 0) (5, 0)};
+    @LINE {(5, 0) (7, -8)};
+    @LINE {(7, 0) (5, -8)};
+    @LINE {(7, -2) (12, -2)};
+    @LINE {(20, -12) (19, -13) (13, -13)};
+    @LINE {(6, -8) (6, -20)};
+    @LINE {(7, -6) (9, -6)};
+    @LINE {(9, -5) (9, -7)};
+    @LINE {(10, -5) (10, -7)};
+    @LINE {(18, -17) (18, -20)};
+    @LINE {(12, -17) (12, -20)};
+    @LINE {(10, -6) (26, -6)};
+    @LINE {(12, -6) (12, -8)};
+    @LINE {(11, -8) (13, -8)};
+    @LINE {(13, -9) (11, -9)};
+    @LINE {(12, -9) (12, -11)};
+    @LINE {(18, -6) (18, -8)};
+    @LINE {(17, -8) (19, -8)};
+    @LINE {(17, -9) (19, -9)};
+    @LINE {(18, -9) (18, -11)};
+    @LINE {(12, -11) (11, -12) (11, -14) (13, -14) (13, -12) (12, -11)};
+    @LINE {(18, -11) (17, -12) (17, -14) (19, -14) (19, -12) (18, -11)};
+    @LINE {(10, -15) (10, -17) (14, -17) (14, -15) (10, -15)};
+    @LINE {(16, -15) (16, -17) (20, -17) (20, -15) (16, -15)};
+    @LINE {(12, -15) (12, -14)};
+    @LINE {(18, -15) (18, -14)};
+    @LINE {(19, -13) (20, -14)};
+    (10.8, -18.8) @TEXT("SHIFT", size=0.3, halign="middle", valign="baseline");
+    (10.8, -19.6) @TEXT("RLST", size=0.3, halign="middle", valign="baseline");
+    (17.2, -18.2) @TEXT("SHIFT", size=0.3, halign="middle", valign="baseline");
+    (18, -16.6) @TEXT("FIR", size=1, halign="middle", valign="baseline");
+    (12, -16.6) @TEXT("CNT", size=1, halign="middle", valign="baseline");
+    (16, -2) @TEXT("P-SIDE", size=1, halign="middle", valign="baseline");
+    (10.6, -18) @TEXT("RST", size=0.3, halign="middle", valign="baseline");
+    (10.6, -18.4) @TEXT("SET", size=0.3, halign="middle", valign="baseline");
+    (5, -18.6) @TEXT("RST", size=0.3, halign="middle", valign="baseline");
+    (5.2, -19.2) @TEXT("CONV", size=0.3, halign="middle", valign="baseline");
+    (10.8, -19.2) @TEXT("LOOP", size=0.3, halign="middle", valign="baseline");
+    (17, -18.8) @TEXT("RST", size=0.3, halign="middle", valign="baseline");
+    (17, -19.4) @TEXT("DIN", size=0.3, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(-2, 5);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(5, 3);
+    (-2, -2) @PIN(terminal="VINP");
+    (-0.4, -1) @TEXT("VINP", size=1, halign="start", valign="middle");
+    (-2, -6) @PIN(terminal="VINN");
+    (-0.4, -5) @TEXT("VINN", size=1, halign="start", valign="middle");
+    (26, -2) @PIN(terminal="VOP");
+    (25.4, -1) @TEXT("VOP", size=1, halign="end", valign="middle");
+    (26, -6) @PIN(terminal="VON");
+    (25.4, -5) @TEXT("VON", size=1, halign="end", valign="middle");
+    (26, -12) @PIN(terminal="VREFP");
+    (25.4, -11) @TEXT("VREFP", size=1, halign="end", valign="middle");
+    (26, -14) @PIN(terminal="VREFN");
+    (25.4, -13) @TEXT("VREFN", size=1, halign="end", valign="middle");
+    (-2, -12) @PIN(terminal="VDDD");
+    (-0.4, -12) @TEXT("VDDD", size=1, halign="start", valign="middle");
+    (-2, -14) @PIN(terminal="VDDA");
+    (-0.4, -14) @TEXT("VDDA", size=1, halign="start", valign="middle");
+    (26, 2) @PIN(terminal="EN_REFSTB");
+    (24.4, 2) @TEXT("EN\_REFSTB", size=1, halign="end", valign="middle");
+    (6, -20) @PIN(terminal=["SAM_RST", "SAM_CONV"]);
+    (23, -20) @PIN(terminal="CHOP");
+    (23.6, -19) @TEXT("CHOP", size=1, halign="start", valign="middle");
+    (12, -20) @PIN(terminal=["DAC_RST", "DAC_SET", "DAC_SHIFT", "DAC_LOOP", "DAC_RLST"]);
+    (18, -20) @PIN(terminal=["FIR_SHIFT", "FIR_RST", "FIR_DIN"]);
+    (-2, -18) @PIN(terminal="GNDA");
+    (-0.4, -18) @TEXT("GNDA", size=1, halign="start", valign="middle");
+    (-2, -16) @PIN(terminal="GNDD");
+    (-0.4, -16) @TEXT("GNDD", size=1, halign="start", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L2_passive_part_FV", recursive=true) => @SET-SYMBOL(terminals=["CHOP", "DAC_RST", "DAC_SET", "DAC_SHIFT", "DAC_LOOP", "DAC_RLST", "EN_REFSTB", "FIR_SHIFT", "FIR_RST", "FIR_DIN", "GNDA", "GNDD", "SAM_RST", "SAM_CONV", "VDDA", "VDDD", "VINN", "VINP", "VON", "VOP", "VREFN", "VREFP"]) $L2_PASSIVE_PART_FV_BLOCK
+}

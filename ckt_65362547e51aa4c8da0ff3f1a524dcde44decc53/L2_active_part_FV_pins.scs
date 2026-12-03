@@ -1,0 +1,6 @@
+// Verilog-A modules with their ports in the order rnl-virtuoso wrote their instances (the
+// order of the symbol's pins), and the parameters ADE gives them. Written by toa-virtuoso.
+simulator lang=spectre
+subckt L3_FIR_reg_FV_pins CLK DIN DOUT_2 DOUT_1 DOUT_0 GND RST VDD DOUT_3
+    I0 (DOUT_3 DOUT_2 DOUT_1 DOUT_0 GND VDD CLK DIN RST) L3_FIR_reg_FV tr=5e-11
+ends L3_FIR_reg_FV_pins

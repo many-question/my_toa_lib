@@ -1,0 +1,78 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L1_IO_interface_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l1-io-interface-fv-sym", version="0.1")
+}
+@RNL {
+  $L1_IO_INTERFACE_FV_BLOCK = @DEFINE-SYMBOL(box=[-11, -16, 29, 12]) {
+    @LINE {(29, -14) (-1, -14)};
+    @LINE {(29, -5) (25, -5)};
+    @LINE {(29, -9) (20, -9)};
+    @LINE {(29, 3) (25, 3)};
+    @LINE {(-11, 4) (-10, 4)};
+    @LINE {(-11, 0) (-10, 0)};
+    @LINE {(29, 5) (25, 5)};
+    @LINE {(-11, -9) (-10, -9)};
+    @LINE {(29, 0) (25, 0)};
+    @LINE {(-1, -14) (-1, -11.8)};
+    @LINE {(-11, 4) (-1, 4) (-1, 2)};
+    @LINE {(-9, -9) (-8, -10) (-8, -8)};
+    @LINE {(-9, -9) (-8, -8)};
+    @LINE {(-9, 1) (-8, 0) (-9, -1) (-9, 1)};
+    @LINE {(27, 0) (26, 1) (26, -1) (27, 0)};
+    @LINE {(27, -8) (26, -9) (27, -10) (27, -8)};
+    @LINE {(6, -7) (17, -7) (17, -11) (6, -11) (6, -7)};
+    @LINE {(-4, -7) (2, -7) (2, -11) (-4, -11) (-4, -7)};
+    @LINE {(-4, 2) (2, 2) (2, -2) (-4, -2) (-4, 2)};
+    @LINE {(11, 2) (11, -4) (13, -3) (13, 1) (11, 2)};
+    @LINE {(9, 7) (15, 7) (15, 4) (9, 4) (9, 7)};
+    @LINE {(2, 0) (11, 0)};
+    @LINE {(-4, -9) (-10, -9)};
+    @LINE {(6, -9) (2, -9)};
+    @LINE {(-7, -9) (-7, -5) (8, -5) (8, -2) (11, -2)};
+    @LINE {(13, 0) (25, 0)};
+    @LINE {(17, -9) (20, -9)};
+    @LINE {(4, -9) (5, -8) (5, -10) (4, -9)};
+    @LINE {(-6, -9) (-5, -8) (-5, -10) (-6, -9)};
+    @LINE {(5, 0) (4, 1) (4, -1) (5, 0)};
+    @LINE {(5, -5) (4, -4) (4, -6) (5, -5)};
+    @LINE {(12, 4) (12, 2)};
+    @LINE {(12, 2) (11, 3) (13, 3) (12, 2)};
+    @LINE {(-10, 0) (-4, 0)};
+    @LINE {(-2, 2) (-1, 1) (0, 2)};
+    @LINE {(14, -7) (15, -8) (16, -7)};
+    @LINE {(15, -7) (15, -5) (25, -5)};
+    @LINE {(25, 5) (15, 5) (15, 6) (14, 5) (15, 4)};
+    @LINE {(-2, -11) (-1, -10) (0, -11)};
+    (-1, -11.4) @CIRCLE(radius=0.3);
+    (11, -10) @TEXT("SHIFT REG", size=1, halign="middle", valign="baseline");
+    (-1, -9) @TEXT("REG", size=1, halign="middle", valign="baseline");
+    (-1, -1) @TEXT("REG", size=1, halign="middle", valign="baseline");
+    (12, 5) @TEXT("CNT", size=1, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(18, 11);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(2.5, 9);
+    (29, -14) @PIN(terminal="W_SS");
+    (24.4, -13) @TEXT("W\_SS", size=1, halign="end", valign="middle");
+    (29, -5) @PIN(terminal="W_CLK");
+    (24.4, -4) @TEXT("W\_CLK", size=1, halign="end", valign="middle");
+    (29, -9) @PIN(terminal="W_BIT");
+    (24.4, -8) @TEXT("W\_BIT", size=1, halign="end", valign="middle");
+    (29, 3) @PIN(terminal="R_SS");
+    (24.4, 4) @TEXT("R\_SS", size=1, halign="end", valign="middle");
+    (-11, 4) @PIN(terminal="R_LOAD");
+    (-9.4, 5) @TEXT("R\_LOAD", size=1, halign="start", valign="middle");
+    (-11, 0) @PIN(terminal=["R_DATA_31", "R_DATA_30", "R_DATA_29", "R_DATA_28", "R_DATA_27", "R_DATA_26", "R_DATA_25", "R_DATA_24", "R_DATA_23", "R_DATA_22", "R_DATA_21", "R_DATA_20", "R_DATA_19", "R_DATA_18", "R_DATA_17", "R_DATA_16", "R_DATA_15", "R_DATA_14", "R_DATA_13", "R_DATA_12", "R_DATA_11", "R_DATA_10", "R_DATA_9", "R_DATA_8", "R_DATA_7", "R_DATA_6", "R_DATA_5", "R_DATA_4", "R_DATA_3", "R_DATA_2", "R_DATA_1", "R_DATA_0"]);
+    (-10.4, -3) @TEXT("R\_DATA<31:0>", size=1, halign="start", valign="middle");
+    (29, 5) @PIN(terminal="R_CLK");
+    (24.4, 6) @TEXT("R\_CLK", size=1, halign="end", valign="middle");
+    (-11, -9) @PIN(terminal=["W_DATA_31", "W_DATA_30", "W_DATA_29", "W_DATA_28", "W_DATA_27", "W_DATA_26", "W_DATA_25", "W_DATA_24", "W_DATA_23", "W_DATA_22", "W_DATA_21", "W_DATA_20", "W_DATA_19", "W_DATA_18", "W_DATA_17", "W_DATA_16", "W_DATA_15", "W_DATA_14", "W_DATA_13", "W_DATA_12", "W_DATA_11", "W_DATA_10", "W_DATA_9", "W_DATA_8", "W_DATA_7", "W_DATA_6", "W_DATA_5", "W_DATA_4", "W_DATA_3", "W_DATA_2", "W_DATA_1", "W_DATA_0"]);
+    (-10.4, -13) @TEXT("W\_DATA<31:0>", size=1, halign="start", valign="middle");
+    (29, 0) @PIN(terminal="R_BIT");
+    (24.4, 1) @TEXT("R\_BIT", size=1, halign="end", valign="middle");
+    (-11, 10) @PIN(terminal="VDD");
+    (-9.4, 10) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (-11, 8) @PIN(terminal="GND");
+    (-9.4, 8) @TEXT("GND", size=1, halign="start", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L1_IO_interface_FV", recursive=true) => @SET-SYMBOL(terminals=["GND", "R_BIT", "R_CLK", "R_DATA_31", "R_DATA_30", "R_DATA_29", "R_DATA_28", "R_DATA_27", "R_DATA_26", "R_DATA_25", "R_DATA_24", "R_DATA_23", "R_DATA_22", "R_DATA_21", "R_DATA_20", "R_DATA_19", "R_DATA_18", "R_DATA_17", "R_DATA_16", "R_DATA_15", "R_DATA_14", "R_DATA_13", "R_DATA_12", "R_DATA_11", "R_DATA_10", "R_DATA_9", "R_DATA_8", "R_DATA_7", "R_DATA_6", "R_DATA_5", "R_DATA_4", "R_DATA_3", "R_DATA_2", "R_DATA_1", "R_DATA_0", "R_LOAD", "R_SS", "VDD", "W_BIT", "W_CLK", "W_DATA_31", "W_DATA_30", "W_DATA_29", "W_DATA_28", "W_DATA_27", "W_DATA_26", "W_DATA_25", "W_DATA_24", "W_DATA_23", "W_DATA_22", "W_DATA_21", "W_DATA_20", "W_DATA_19", "W_DATA_18", "W_DATA_17", "W_DATA_16", "W_DATA_15", "W_DATA_14", "W_DATA_13", "W_DATA_12", "W_DATA_11", "W_DATA_10", "W_DATA_9", "W_DATA_8", "W_DATA_7", "W_DATA_6", "W_DATA_5", "W_DATA_4", "W_DATA_3", "W_DATA_2", "W_DATA_1", "W_DATA_0", "W_SS"]) $L1_IO_INTERFACE_FV_BLOCK
+}

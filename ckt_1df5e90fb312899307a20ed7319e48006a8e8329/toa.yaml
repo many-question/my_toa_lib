@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: L3_dac_swi_FV, view schematic_ideal
+description: The view schematic_ideal of the Virtuoso cell L3_dac_swi_FV, which the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV simulates in place of its schematic; exported with rnl-virtuoso.
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_ac9a670104127c8a5b529a19314cb6eaaff5ec9a
+references:
+  toa:
+  - {object: ckt_521e554979ae0c9432917136264e7b9d8253de80, note: the schematic of L3_dac_swi_FV; this is its view schematic_ideal}

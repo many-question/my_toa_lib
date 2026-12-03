@@ -1,0 +1,82 @@
+// VerilogA for ZIC_ADC, L3_shift_reg_V1, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module L3_shift_reg_FV(DOUT_P, DOUT_N, GND, VDD, RST, SET, SHIFT, CHOP, LOOP, RLST);
+
+output [127:0] DOUT_P, DOUT_N;
+electrical [127:0] DOUT_P, DOUT_N;
+inout GND, VDD;
+electrical GND, VDD;
+
+input LOOP;
+electrical LOOP;
+input RST;
+electrical RST;
+input SET;
+electrical SET;
+input SHIFT;
+electrical SHIFT;
+input CHOP;
+electrical CHOP;
+input RLST;
+electrical RLST;
+
+parameter real tr = 50p;
+
+real vth, vh, vl;
+integer d [127:0];
+integer t;
+genvar i;
+
+analog begin
+
+	@(initial_step) begin
+
+		vh = V(VDD);
+		vl = V(GND);
+		vth = (vh+vl)/2;
+
+	end
+
+	@(above(V(RST)-vth)) begin
+		for(i = 0; i < 62; i = i + 1) begin
+			d[i] = 0;
+		end
+		for(i = 62; i < 128; i = i + 1) begin
+			d[i] = 1;
+		end
+	end
+
+	@(above(V(SET)-vth)) begin
+		for(i = 0; i < 62; i = i + 1) begin
+			d[i] = 1;
+		end
+	end
+
+	@(cross(V(SHIFT)-vth,+1)) begin
+		if(V(LOOP) > vth)
+			t = d[127];
+		else	
+			t = 0;
+		
+		for(i = 127; i > 0; i = i - 1) begin
+			d[i] = d[i-1];
+		end
+		d[0] = t;
+	end
+
+	@(above(V(RLST)-vth)) begin
+		d[127] = 1;	
+	end
+
+	for(i = 0; i < 128; i = i + 1) begin
+		t = (V(CHOP) > vth) ? d[i] : 1-d[i];
+		V(DOUT_P[i]) <+ transition(t ? vh : vl, 0, tr);
+		V(DOUT_N[i]) <+ transition(t ? vl : vh, 0, tr);
+	end
+
+end
+
+endmodule

@@ -1,0 +1,16 @@
+ifc: ifc_66644138cdc8495722f346215feb8dbd1a6663b8
+subckt: L0_ZIC_ADC
+form: transistor
+process: tsmc28
+files:
+  netlist: [L0_ZIC_ADC.scs]
+uses:
+  L1_ADC_core_FV: ckt_90f1c7fcbf69a70089a60df423ed6a79f06f3f96
+  L1_IO_interface_FV: ckt_7f9fa4fe693be8937f38c2d4a80779801e4c26a7
+  L1_IO_ring_FV: ckt_3af38767f4f6f7d23bc949329de2931cc442f23b
+  L1_clk_buff_FV: ckt_4cbc56a558a601a819e13c28f5c5acf592e00514
+  L1_clk_src_FV: ckt_6451aae13b31d096d740cc2aabf4db2edb2cdc30
+  LB_decap: ckt_1c25d80bc4f08124dc532c62950cbf83a6f82e4e
+  LB_decap_notap: ckt_423a88935c98c5ae952fb99467f78af3c5c9297f
+  LB_gnd_swi: ckt_a46e725af3c31fcf75940b8fbb2a0895df9ab264
+  LB_pwr_swi: ckt_44daed15a2df53ee018a596258d5da9b24735ecc

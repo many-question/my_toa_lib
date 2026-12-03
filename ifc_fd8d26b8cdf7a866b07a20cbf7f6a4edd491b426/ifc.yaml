@@ -1,0 +1,4 @@
+module: lb-decap
+pins:
+- {name: GND}
+- {name: VDD}

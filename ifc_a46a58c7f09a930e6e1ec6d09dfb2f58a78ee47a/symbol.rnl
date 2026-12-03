@@ -1,0 +1,54 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L3_gm_cell_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l3-gm-cell-fv-sym", version="0.1")
+}
+@RNL {
+  $L3_GM_CELL_FV_BLOCK = @DEFINE-SYMBOL(box=[-6, -12, 18, 6]) {
+    @LINE {(-6, -1) (4, -1)};
+    @LINE {(-2, -4) (-2, -6) (0, -5) (-2, -4)};
+    @LINE {(14, -5) (10, -5)};
+    @LINE {(14, -1) (10, -1)};
+    @LINE {(7, 6) (7, 1)};
+    @LINE {(7, -12) (7, -7)};
+    @LINE {(2, -6) (2, -8) (-1, -8)};
+    @LINE {(4, 2) (4, -8) (10, -6) (10, 0) (4, 2)};
+    @LINE {(14, -1) (18, -1)};
+    @LINE {(14, -5) (18, -5)};
+    @LINE {(12, -1) (18, -1)};
+    @LINE {(12, -5) (18, -5)};
+    @LINE {(-1, 4) (-6, 4)};
+    @LINE {(-4, 4) (-3, 5) (-3, 3) (-4, 4)};
+    @LINE {(2, -1) (2, -2) (1, -4)};
+    @LINE {(2, -4) (2, -5)};
+    @LINE {(-2, 0) (-2, -2) (0, -1) (-2, 0)};
+    @LINE {(-6, -5) (4, -5)};
+    @LINE {(-1, -10) (2, -10) (2, -8)};
+    (5, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+    (5, -2) @TEXT("+", size=1, halign="middle", valign="baseline");
+    (9, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+    (9, -2) @TEXT("+", size=1, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(13, 6);
+    (-6, -1) @PIN(terminal="VINP");
+    (-6, -5) @PIN(terminal="VINN");
+    (-6, -10) @PIN(terminal="SI_N");
+    (-1.6, -10) @TEXT("SI\_N", size=1, halign="end", valign="middle");
+    (18, -5) @PIN(terminal="IOUTN");
+    (18, 4) @PIN(terminal="VCMP");
+    (12.6, 4) @TEXT("VCMP", size=1, halign="start", valign="middle");
+    (7, -12) @PIN(terminal="GND");
+    (7.6, -11) @TEXT("GND", size=1, halign="start", valign="middle");
+    (7, 6) @PIN(terminal="VDD");
+    (7.6, 5) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (18, -1) @PIN(terminal="IOUTP");
+    (-6, 4) @PIN(terminal="IREF");
+    (-4.4, 6) @TEXT("IREF", size=1, halign="start", valign="middle");
+    (18, -8) @PIN(terminal="VCMFB");
+    (11.6, -8) @TEXT("VCMFB", size=1, halign="start", valign="middle");
+    (18, 2) @PIN(terminal="VCMN");
+    (12.6, 2) @TEXT("VCMN", size=1, halign="start", valign="middle");
+    (-6, -8) @PIN(terminal="SI_P");
+    (-1.6, -8) @TEXT("SI\_P", size=1, halign="end", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L3_gm_cell_FV", recursive=true) => @SET-SYMBOL(terminals=["GND", "IOUTN", "IOUTP", "IREF", "SI_N", "SI_P", "VCMFB", "VCMN", "VCMP", "VDD", "VINN", "VINP"]) $L3_GM_CELL_FV_BLOCK
+}

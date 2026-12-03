@@ -1,0 +1,6 @@
+module: l1-clk-buff-fv
+pins:
+- {name: CLK_IN}
+- {name: CLK_OUT}
+- {name: GND}
+- {name: VDD}

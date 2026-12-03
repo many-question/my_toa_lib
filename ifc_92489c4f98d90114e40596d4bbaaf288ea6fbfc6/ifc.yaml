@@ -1,0 +1,23 @@
+module: l2-active-part-fv
+pins:
+- {name: CMP_CHOP}
+- {name: CMP_CLK}
+- {name: CMP_DOUT}
+- {name: FIR_SHIFT}
+- {name: FIR_RST}
+- {name: FIR_DIN}
+- {name: GNDA}
+- {name: GNDD}
+- {name: IB}
+- {name: LF_CON}
+- {name: LF_RST}
+- {name: LF_SI}
+- {name: LF_SO}
+- {name: LF_RINT}
+- {name: LF_CHOP}
+- {name: VDDA}
+- {name: VDDC}
+- {name: VDDD}
+- {name: VINN}
+- {name: VINP}
+- {name: VREF}

@@ -1,0 +1,7 @@
+module: l3-ref-stb-fv
+pins:
+- {name: DIN}
+- {name: EN}
+- {name: GND}
+- {name: VDD}
+- {name: VREF}

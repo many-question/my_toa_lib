@@ -1,0 +1,26 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L3_dac_swi_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l3-dac-swi-fv-sym", version="0.1")
+}
+@RNL {
+  $L3_DAC_SWI_FV_BLOCK = @DEFINE-SYMBOL(box=[2, -8, 12, 4]) {
+    @LINE {(8, -8) (8, -6)};
+    (8, 0) @CIRCLE(radius=1.4);
+    @LINE {(8, 1.4) (8, 4)};
+    @LINE {(7, -1) (4, -6) (12, -6) (9, -1)};
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(10, 3);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(14.5, -7);
+    (8, -8) @PIN(terminal="DIN");
+    (2, -2) @PIN(terminal="VREFP");
+    (2.6, -2) @TEXT("VREFP", size=1, halign="start", valign="middle");
+    (2, -3) @PIN(terminal="VREFN");
+    (2.6, -3) @TEXT("VREFN", size=1, halign="start", valign="middle");
+    (2, -4) @PIN(terminal="VDD");
+    (2.6, -4) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (2, -5) @PIN(terminal="GND");
+    (2.6, -5) @TEXT("GND", size=1, halign="start", valign="middle");
+    (8, 4) @PIN(terminal="VOUT")
+  };
+  # @SELECT-INSTANCE(model="L3_dac_swi_FV", recursive=true) => @SET-SYMBOL(terminals=["DIN", "GND", "VDD", "VOUT", "VREFN", "VREFP"]) $L3_DAC_SWI_FV_BLOCK
+}

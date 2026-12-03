@@ -1,0 +1,9 @@
+toa: 1
+type: ckt
+title: L3_cap_array_FV from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/L3_cap_array_FV (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_6161f090cfee22ace6e8b60c21f79986f4d651a0
+  - ckt_c8c599e801130d45a3c9d42b96f97ed2595b8c7b

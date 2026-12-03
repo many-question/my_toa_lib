@@ -1,0 +1,8 @@
+toa: 1
+type: tbn
+title: ZIC_ADC__tb_LB_trangate_1 of lb-trangate
+description: "The test ZIC_ADC__tb_LB_trangate_1 of the Maestro view ZIC_ADC/_tb_LB_trangate, exported by toa-virtuoso: stimuli, loads, analyses and outputs."
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_f4f444368c5c6f9fbe56d69fa6d533967dfd3338

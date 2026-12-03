@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: L3_comparator_FV as Verilog-A
+description: The Verilog-A model of L3_comparator_FV that the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV simulates in place of its schematic.
+license: CC-BY-4.0
+dependencies:
+  toa:
+  - ifc_9795d4090200e782b239739fb42697bc1e58d1e8
+references:
+  toa:
+  - {object: ckt_939045945b89b6d58808b87d3765ba23d7ce6f3a, note: the schematic this Verilog-A model stands for}

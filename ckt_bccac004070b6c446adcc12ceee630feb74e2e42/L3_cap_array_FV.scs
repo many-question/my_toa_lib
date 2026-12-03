@@ -1,0 +1,374 @@
+// RNL cell ZIC_ADC/L3_cap_array_FV
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @USE-PACKAGE(name="lb-unit-cap-sym", version="0.1")
+// }
+subckt L3_cap_array_FV VCOM VDAC_127 VDAC_126 VDAC_125 VDAC_124 VDAC_123 \
+        VDAC_122 VDAC_121 VDAC_120 VDAC_119 VDAC_118 VDAC_117 VDAC_116 \
+        VDAC_115 VDAC_114 VDAC_113 VDAC_112 VDAC_111 VDAC_110 VDAC_109 \
+        VDAC_108 VDAC_107 VDAC_106 VDAC_105 VDAC_104 VDAC_103 VDAC_102 \
+        VDAC_101 VDAC_100 VDAC_99 VDAC_98 VDAC_97 VDAC_96 VDAC_95 VDAC_94 \
+        VDAC_93 VDAC_92 VDAC_91 VDAC_90 VDAC_89 VDAC_88 VDAC_87 VDAC_86 \
+        VDAC_85 VDAC_84 VDAC_83 VDAC_82 VDAC_81 VDAC_80 VDAC_79 VDAC_78 \
+        VDAC_77 VDAC_76 VDAC_75 VDAC_74 VDAC_73 VDAC_72 VDAC_71 VDAC_70 \
+        VDAC_69 VDAC_68 VDAC_67 VDAC_66 VDAC_65 VDAC_64 VDAC_63 VDAC_62 \
+        VDAC_61 VDAC_60 VDAC_59 VDAC_58 VDAC_57 VDAC_56 VDAC_55 VDAC_54 \
+        VDAC_53 VDAC_52 VDAC_51 VDAC_50 VDAC_49 VDAC_48 VDAC_47 VDAC_46 \
+        VDAC_45 VDAC_44 VDAC_43 VDAC_42 VDAC_41 VDAC_40 VDAC_39 VDAC_38 \
+        VDAC_37 VDAC_36 VDAC_35 VDAC_34 VDAC_33 VDAC_32 VDAC_31 VDAC_30 \
+        VDAC_29 VDAC_28 VDAC_27 VDAC_26 VDAC_25 VDAC_24 VDAC_23 VDAC_22 \
+        VDAC_21 VDAC_20 VDAC_19 VDAC_18 VDAC_17 VDAC_16 VDAC_15 VDAC_14 \
+        VDAC_13 VDAC_12 VDAC_11 VDAC_10 VDAC_9 VDAC_8 VDAC_7 VDAC_6 VDAC_5 \
+        VDAC_4 VDAC_3 VDAC_2 VDAC_1 VDAC_0 VFIR_3 VFIR_2 VFIR_1 VFIR_0 \
+        VREFN VS1 VS2
+    I12_15 (VREFN VCOM) LB_unit_cap
+    I12_14 (VREFN VCOM) LB_unit_cap
+    I12_13 (VREFN VCOM) LB_unit_cap
+    I12_12 (VREFN VCOM) LB_unit_cap
+    I12_11 (VREFN VCOM) LB_unit_cap
+    I12_10 (VREFN VCOM) LB_unit_cap
+    I12_9 (VREFN VCOM) LB_unit_cap
+    I12_8 (VREFN VCOM) LB_unit_cap
+    I12_7 (VREFN VCOM) LB_unit_cap
+    I12_6 (VREFN VCOM) LB_unit_cap
+    I12_5 (VREFN VCOM) LB_unit_cap
+    I12_4 (VREFN VCOM) LB_unit_cap
+    I12_3 (VREFN VCOM) LB_unit_cap
+    I12_2 (VREFN VCOM) LB_unit_cap
+    I12_1 (VREFN VCOM) LB_unit_cap
+    I12_0 (VREFN VCOM) LB_unit_cap
+    I11_65 (VS1 VCOM) LB_unit_cap
+    I11_64 (VS1 VCOM) LB_unit_cap
+    I11_63 (VS1 VCOM) LB_unit_cap
+    I11_62 (VS1 VCOM) LB_unit_cap
+    I11_61 (VS1 VCOM) LB_unit_cap
+    I11_60 (VS1 VCOM) LB_unit_cap
+    I11_59 (VS1 VCOM) LB_unit_cap
+    I11_58 (VS1 VCOM) LB_unit_cap
+    I11_57 (VS1 VCOM) LB_unit_cap
+    I11_56 (VS1 VCOM) LB_unit_cap
+    I11_55 (VS1 VCOM) LB_unit_cap
+    I11_54 (VS1 VCOM) LB_unit_cap
+    I11_53 (VS1 VCOM) LB_unit_cap
+    I11_52 (VS1 VCOM) LB_unit_cap
+    I11_51 (VS1 VCOM) LB_unit_cap
+    I11_50 (VS1 VCOM) LB_unit_cap
+    I11_49 (VS1 VCOM) LB_unit_cap
+    I11_48 (VS1 VCOM) LB_unit_cap
+    I11_47 (VS1 VCOM) LB_unit_cap
+    I11_46 (VS1 VCOM) LB_unit_cap
+    I11_45 (VS1 VCOM) LB_unit_cap
+    I11_44 (VS1 VCOM) LB_unit_cap
+    I11_43 (VS1 VCOM) LB_unit_cap
+    I11_42 (VS1 VCOM) LB_unit_cap
+    I11_41 (VS1 VCOM) LB_unit_cap
+    I11_40 (VS1 VCOM) LB_unit_cap
+    I11_39 (VS1 VCOM) LB_unit_cap
+    I11_38 (VS1 VCOM) LB_unit_cap
+    I11_37 (VS1 VCOM) LB_unit_cap
+    I11_36 (VS1 VCOM) LB_unit_cap
+    I11_35 (VS1 VCOM) LB_unit_cap
+    I11_34 (VS1 VCOM) LB_unit_cap
+    I11_33 (VS1 VCOM) LB_unit_cap
+    I11_32 (VS1 VCOM) LB_unit_cap
+    I11_31 (VS1 VCOM) LB_unit_cap
+    I11_30 (VS1 VCOM) LB_unit_cap
+    I11_29 (VS1 VCOM) LB_unit_cap
+    I11_28 (VS1 VCOM) LB_unit_cap
+    I11_27 (VS1 VCOM) LB_unit_cap
+    I11_26 (VS1 VCOM) LB_unit_cap
+    I11_25 (VS1 VCOM) LB_unit_cap
+    I11_24 (VS1 VCOM) LB_unit_cap
+    I11_23 (VS1 VCOM) LB_unit_cap
+    I11_22 (VS1 VCOM) LB_unit_cap
+    I11_21 (VS1 VCOM) LB_unit_cap
+    I11_20 (VS1 VCOM) LB_unit_cap
+    I11_19 (VS1 VCOM) LB_unit_cap
+    I11_18 (VS1 VCOM) LB_unit_cap
+    I11_17 (VS1 VCOM) LB_unit_cap
+    I11_16 (VS1 VCOM) LB_unit_cap
+    I11_15 (VS1 VCOM) LB_unit_cap
+    I11_14 (VS1 VCOM) LB_unit_cap
+    I11_13 (VS1 VCOM) LB_unit_cap
+    I11_12 (VS1 VCOM) LB_unit_cap
+    I11_11 (VS1 VCOM) LB_unit_cap
+    I11_10 (VS1 VCOM) LB_unit_cap
+    I11_9 (VS1 VCOM) LB_unit_cap
+    I11_8 (VS1 VCOM) LB_unit_cap
+    I11_7 (VS1 VCOM) LB_unit_cap
+    I11_6 (VS1 VCOM) LB_unit_cap
+    I11_5 (VS1 VCOM) LB_unit_cap
+    I11_4 (VS1 VCOM) LB_unit_cap
+    I11_3 (VS1 VCOM) LB_unit_cap
+    I11_2 (VS1 VCOM) LB_unit_cap
+    I11_1 (VS1 VCOM) LB_unit_cap
+    I11_0 (VS1 VCOM) LB_unit_cap
+    I8_3 (VFIR_3 VCOM) LB_unit_cap
+    I8_2 (VFIR_2 VCOM) LB_unit_cap
+    I8_1 (VFIR_1 VCOM) LB_unit_cap
+    I8_0 (VFIR_0 VCOM) LB_unit_cap
+    I6_127 (VDAC_127 VCOM) LB_unit_cap
+    I6_126 (VDAC_126 VCOM) LB_unit_cap
+    I6_125 (VDAC_125 VCOM) LB_unit_cap
+    I6_124 (VDAC_124 VCOM) LB_unit_cap
+    I6_123 (VDAC_123 VCOM) LB_unit_cap
+    I6_122 (VDAC_122 VCOM) LB_unit_cap
+    I6_121 (VDAC_121 VCOM) LB_unit_cap
+    I6_120 (VDAC_120 VCOM) LB_unit_cap
+    I6_119 (VDAC_119 VCOM) LB_unit_cap
+    I6_118 (VDAC_118 VCOM) LB_unit_cap
+    I6_117 (VDAC_117 VCOM) LB_unit_cap
+    I6_116 (VDAC_116 VCOM) LB_unit_cap
+    I6_115 (VDAC_115 VCOM) LB_unit_cap
+    I6_114 (VDAC_114 VCOM) LB_unit_cap
+    I6_113 (VDAC_113 VCOM) LB_unit_cap
+    I6_112 (VDAC_112 VCOM) LB_unit_cap
+    I6_111 (VDAC_111 VCOM) LB_unit_cap
+    I6_110 (VDAC_110 VCOM) LB_unit_cap
+    I6_109 (VDAC_109 VCOM) LB_unit_cap
+    I6_108 (VDAC_108 VCOM) LB_unit_cap
+    I6_107 (VDAC_107 VCOM) LB_unit_cap
+    I6_106 (VDAC_106 VCOM) LB_unit_cap
+    I6_105 (VDAC_105 VCOM) LB_unit_cap
+    I6_104 (VDAC_104 VCOM) LB_unit_cap
+    I6_103 (VDAC_103 VCOM) LB_unit_cap
+    I6_102 (VDAC_102 VCOM) LB_unit_cap
+    I6_101 (VDAC_101 VCOM) LB_unit_cap
+    I6_100 (VDAC_100 VCOM) LB_unit_cap
+    I6_99 (VDAC_99 VCOM) LB_unit_cap
+    I6_98 (VDAC_98 VCOM) LB_unit_cap
+    I6_97 (VDAC_97 VCOM) LB_unit_cap
+    I6_96 (VDAC_96 VCOM) LB_unit_cap
+    I6_95 (VDAC_95 VCOM) LB_unit_cap
+    I6_94 (VDAC_94 VCOM) LB_unit_cap
+    I6_93 (VDAC_93 VCOM) LB_unit_cap
+    I6_92 (VDAC_92 VCOM) LB_unit_cap
+    I6_91 (VDAC_91 VCOM) LB_unit_cap
+    I6_90 (VDAC_90 VCOM) LB_unit_cap
+    I6_89 (VDAC_89 VCOM) LB_unit_cap
+    I6_88 (VDAC_88 VCOM) LB_unit_cap
+    I6_87 (VDAC_87 VCOM) LB_unit_cap
+    I6_86 (VDAC_86 VCOM) LB_unit_cap
+    I6_85 (VDAC_85 VCOM) LB_unit_cap
+    I6_84 (VDAC_84 VCOM) LB_unit_cap
+    I6_83 (VDAC_83 VCOM) LB_unit_cap
+    I6_82 (VDAC_82 VCOM) LB_unit_cap
+    I6_81 (VDAC_81 VCOM) LB_unit_cap
+    I6_80 (VDAC_80 VCOM) LB_unit_cap
+    I6_79 (VDAC_79 VCOM) LB_unit_cap
+    I6_78 (VDAC_78 VCOM) LB_unit_cap
+    I6_77 (VDAC_77 VCOM) LB_unit_cap
+    I6_76 (VDAC_76 VCOM) LB_unit_cap
+    I6_75 (VDAC_75 VCOM) LB_unit_cap
+    I6_74 (VDAC_74 VCOM) LB_unit_cap
+    I6_73 (VDAC_73 VCOM) LB_unit_cap
+    I6_72 (VDAC_72 VCOM) LB_unit_cap
+    I6_71 (VDAC_71 VCOM) LB_unit_cap
+    I6_70 (VDAC_70 VCOM) LB_unit_cap
+    I6_69 (VDAC_69 VCOM) LB_unit_cap
+    I6_68 (VDAC_68 VCOM) LB_unit_cap
+    I6_67 (VDAC_67 VCOM) LB_unit_cap
+    I6_66 (VDAC_66 VCOM) LB_unit_cap
+    I6_65 (VDAC_65 VCOM) LB_unit_cap
+    I6_64 (VDAC_64 VCOM) LB_unit_cap
+    I6_63 (VDAC_63 VCOM) LB_unit_cap
+    I6_62 (VDAC_62 VCOM) LB_unit_cap
+    I6_61 (VDAC_61 VCOM) LB_unit_cap
+    I6_60 (VDAC_60 VCOM) LB_unit_cap
+    I6_59 (VDAC_59 VCOM) LB_unit_cap
+    I6_58 (VDAC_58 VCOM) LB_unit_cap
+    I6_57 (VDAC_57 VCOM) LB_unit_cap
+    I6_56 (VDAC_56 VCOM) LB_unit_cap
+    I6_55 (VDAC_55 VCOM) LB_unit_cap
+    I6_54 (VDAC_54 VCOM) LB_unit_cap
+    I6_53 (VDAC_53 VCOM) LB_unit_cap
+    I6_52 (VDAC_52 VCOM) LB_unit_cap
+    I6_51 (VDAC_51 VCOM) LB_unit_cap
+    I6_50 (VDAC_50 VCOM) LB_unit_cap
+    I6_49 (VDAC_49 VCOM) LB_unit_cap
+    I6_48 (VDAC_48 VCOM) LB_unit_cap
+    I6_47 (VDAC_47 VCOM) LB_unit_cap
+    I6_46 (VDAC_46 VCOM) LB_unit_cap
+    I6_45 (VDAC_45 VCOM) LB_unit_cap
+    I6_44 (VDAC_44 VCOM) LB_unit_cap
+    I6_43 (VDAC_43 VCOM) LB_unit_cap
+    I6_42 (VDAC_42 VCOM) LB_unit_cap
+    I6_41 (VDAC_41 VCOM) LB_unit_cap
+    I6_40 (VDAC_40 VCOM) LB_unit_cap
+    I6_39 (VDAC_39 VCOM) LB_unit_cap
+    I6_38 (VDAC_38 VCOM) LB_unit_cap
+    I6_37 (VDAC_37 VCOM) LB_unit_cap
+    I6_36 (VDAC_36 VCOM) LB_unit_cap
+    I6_35 (VDAC_35 VCOM) LB_unit_cap
+    I6_34 (VDAC_34 VCOM) LB_unit_cap
+    I6_33 (VDAC_33 VCOM) LB_unit_cap
+    I6_32 (VDAC_32 VCOM) LB_unit_cap
+    I6_31 (VDAC_31 VCOM) LB_unit_cap
+    I6_30 (VDAC_30 VCOM) LB_unit_cap
+    I6_29 (VDAC_29 VCOM) LB_unit_cap
+    I6_28 (VDAC_28 VCOM) LB_unit_cap
+    I6_27 (VDAC_27 VCOM) LB_unit_cap
+    I6_26 (VDAC_26 VCOM) LB_unit_cap
+    I6_25 (VDAC_25 VCOM) LB_unit_cap
+    I6_24 (VDAC_24 VCOM) LB_unit_cap
+    I6_23 (VDAC_23 VCOM) LB_unit_cap
+    I6_22 (VDAC_22 VCOM) LB_unit_cap
+    I6_21 (VDAC_21 VCOM) LB_unit_cap
+    I6_20 (VDAC_20 VCOM) LB_unit_cap
+    I6_19 (VDAC_19 VCOM) LB_unit_cap
+    I6_18 (VDAC_18 VCOM) LB_unit_cap
+    I6_17 (VDAC_17 VCOM) LB_unit_cap
+    I6_16 (VDAC_16 VCOM) LB_unit_cap
+    I6_15 (VDAC_15 VCOM) LB_unit_cap
+    I6_14 (VDAC_14 VCOM) LB_unit_cap
+    I6_13 (VDAC_13 VCOM) LB_unit_cap
+    I6_12 (VDAC_12 VCOM) LB_unit_cap
+    I6_11 (VDAC_11 VCOM) LB_unit_cap
+    I6_10 (VDAC_10 VCOM) LB_unit_cap
+    I6_9 (VDAC_9 VCOM) LB_unit_cap
+    I6_8 (VDAC_8 VCOM) LB_unit_cap
+    I6_7 (VDAC_7 VCOM) LB_unit_cap
+    I6_6 (VDAC_6 VCOM) LB_unit_cap
+    I6_5 (VDAC_5 VCOM) LB_unit_cap
+    I6_4 (VDAC_4 VCOM) LB_unit_cap
+    I6_3 (VDAC_3 VCOM) LB_unit_cap
+    I6_2 (VDAC_2 VCOM) LB_unit_cap
+    I6_1 (VDAC_1 VCOM) LB_unit_cap
+    I6_0 (VDAC_0 VCOM) LB_unit_cap
+    I10_65 (VS2 VCOM) LB_unit_cap
+    I10_64 (VS2 VCOM) LB_unit_cap
+    I10_63 (VS2 VCOM) LB_unit_cap
+    I10_62 (VS2 VCOM) LB_unit_cap
+    I10_61 (VS2 VCOM) LB_unit_cap
+    I10_60 (VS2 VCOM) LB_unit_cap
+    I10_59 (VS2 VCOM) LB_unit_cap
+    I10_58 (VS2 VCOM) LB_unit_cap
+    I10_57 (VS2 VCOM) LB_unit_cap
+    I10_56 (VS2 VCOM) LB_unit_cap
+    I10_55 (VS2 VCOM) LB_unit_cap
+    I10_54 (VS2 VCOM) LB_unit_cap
+    I10_53 (VS2 VCOM) LB_unit_cap
+    I10_52 (VS2 VCOM) LB_unit_cap
+    I10_51 (VS2 VCOM) LB_unit_cap
+    I10_50 (VS2 VCOM) LB_unit_cap
+    I10_49 (VS2 VCOM) LB_unit_cap
+    I10_48 (VS2 VCOM) LB_unit_cap
+    I10_47 (VS2 VCOM) LB_unit_cap
+    I10_46 (VS2 VCOM) LB_unit_cap
+    I10_45 (VS2 VCOM) LB_unit_cap
+    I10_44 (VS2 VCOM) LB_unit_cap
+    I10_43 (VS2 VCOM) LB_unit_cap
+    I10_42 (VS2 VCOM) LB_unit_cap
+    I10_41 (VS2 VCOM) LB_unit_cap
+    I10_40 (VS2 VCOM) LB_unit_cap
+    I10_39 (VS2 VCOM) LB_unit_cap
+    I10_38 (VS2 VCOM) LB_unit_cap
+    I10_37 (VS2 VCOM) LB_unit_cap
+    I10_36 (VS2 VCOM) LB_unit_cap
+    I10_35 (VS2 VCOM) LB_unit_cap
+    I10_34 (VS2 VCOM) LB_unit_cap
+    I10_33 (VS2 VCOM) LB_unit_cap
+    I10_32 (VS2 VCOM) LB_unit_cap
+    I10_31 (VS2 VCOM) LB_unit_cap
+    I10_30 (VS2 VCOM) LB_unit_cap
+    I10_29 (VS2 VCOM) LB_unit_cap
+    I10_28 (VS2 VCOM) LB_unit_cap
+    I10_27 (VS2 VCOM) LB_unit_cap
+    I10_26 (VS2 VCOM) LB_unit_cap
+    I10_25 (VS2 VCOM) LB_unit_cap
+    I10_24 (VS2 VCOM) LB_unit_cap
+    I10_23 (VS2 VCOM) LB_unit_cap
+    I10_22 (VS2 VCOM) LB_unit_cap
+    I10_21 (VS2 VCOM) LB_unit_cap
+    I10_20 (VS2 VCOM) LB_unit_cap
+    I10_19 (VS2 VCOM) LB_unit_cap
+    I10_18 (VS2 VCOM) LB_unit_cap
+    I10_17 (VS2 VCOM) LB_unit_cap
+    I10_16 (VS2 VCOM) LB_unit_cap
+    I10_15 (VS2 VCOM) LB_unit_cap
+    I10_14 (VS2 VCOM) LB_unit_cap
+    I10_13 (VS2 VCOM) LB_unit_cap
+    I10_12 (VS2 VCOM) LB_unit_cap
+    I10_11 (VS2 VCOM) LB_unit_cap
+    I10_10 (VS2 VCOM) LB_unit_cap
+    I10_9 (VS2 VCOM) LB_unit_cap
+    I10_8 (VS2 VCOM) LB_unit_cap
+    I10_7 (VS2 VCOM) LB_unit_cap
+    I10_6 (VS2 VCOM) LB_unit_cap
+    I10_5 (VS2 VCOM) LB_unit_cap
+    I10_4 (VS2 VCOM) LB_unit_cap
+    I10_3 (VS2 VCOM) LB_unit_cap
+    I10_2 (VS2 VCOM) LB_unit_cap
+    I10_1 (VS2 VCOM) LB_unit_cap
+    I10_0 (VS2 VCOM) LB_unit_cap
+// @RNL(author="rnl-virtuoso") {
+//   %bundle_0 = {#"I11_65" #"I11_64" #"I11_63" #"I11_62" #"I11_61" #"I11_60" #"I11_59" #"I11_58" #"I11_57" #"I11_56" #"I11_55" #"I11_54" #"I11_53" #"I11_52" #"I11_51" #"I11_50" #"I11_49" #"I11_48" #"I11_47" #"I11_46" #"I11_45" #"I11_44" #"I11_43" #"I11_42" #"I11_41" #"I11_40" #"I11_39" #"I11_38" #"I11_37" #"I11_36" #"I11_35" #"I11_34" #"I11_33" #"I11_32" #"I11_31" #"I11_30" #"I11_29" #"I11_28" #"I11_27" #"I11_26" #"I11_25" #"I11_24" #"I11_23" #"I11_22" #"I11_21" #"I11_20" #"I11_19" #"I11_18" #"I11_17" #"I11_16" #"I11_15" #"I11_14" #"I11_13" #"I11_12" #"I11_11" #"I11_10" #"I11_9" #"I11_8" #"I11_7" #"I11_6" #"I11_5" #"I11_4" #"I11_3" #"I11_2" #"I11_1" #"I11_0"} @BUNDLE;
+//   %bundle_0 @PLACE(-14, 8) => @ORIENT("R270");
+//   %bundle_0 @TEXT("I11<65:0>", key="name");
+//   %bundle_1 = {#"I8_3" #"I8_2" #"I8_1" #"I8_0"} @BUNDLE;
+//   %bundle_1 @PLACE(11, 4) => @ORIENT("R0");
+//   %bundle_1 @TEXT("I8<3:0>", key="name");
+//   %bundle_2 = {#"I12_15" #"I12_14" #"I12_13" #"I12_12" #"I12_11" #"I12_10" #"I12_9" #"I12_8" #"I12_7" #"I12_6" #"I12_5" #"I12_4" #"I12_3" #"I12_2" #"I12_1" #"I12_0"} @BUNDLE;
+//   %bundle_2 @PLACE(19, 4) => @ORIENT("R0");
+//   %bundle_2 @TEXT("I12<15:0>", key="name");
+//   %bundle_3 = {#"I10_65" #"I10_64" #"I10_63" #"I10_62" #"I10_61" #"I10_60" #"I10_59" #"I10_58" #"I10_57" #"I10_56" #"I10_55" #"I10_54" #"I10_53" #"I10_52" #"I10_51" #"I10_50" #"I10_49" #"I10_48" #"I10_47" #"I10_46" #"I10_45" #"I10_44" #"I10_43" #"I10_42" #"I10_41" #"I10_40" #"I10_39" #"I10_38" #"I10_37" #"I10_36" #"I10_35" #"I10_34" #"I10_33" #"I10_32" #"I10_31" #"I10_30" #"I10_29" #"I10_28" #"I10_27" #"I10_26" #"I10_25" #"I10_24" #"I10_23" #"I10_22" #"I10_21" #"I10_20" #"I10_19" #"I10_18" #"I10_17" #"I10_16" #"I10_15" #"I10_14" #"I10_13" #"I10_12" #"I10_11" #"I10_10" #"I10_9" #"I10_8" #"I10_7" #"I10_6" #"I10_5" #"I10_4" #"I10_3" #"I10_2" #"I10_1" #"I10_0"} @BUNDLE;
+//   %bundle_3 @PLACE(-14, 18) => @ORIENT("R270");
+//   %bundle_3 @TEXT("I10<65:0>", key="name");
+//   %bundle_4 = {#"I6_127" #"I6_126" #"I6_125" #"I6_124" #"I6_123" #"I6_122" #"I6_121" #"I6_120" #"I6_119" #"I6_118" #"I6_117" #"I6_116" #"I6_115" #"I6_114" #"I6_113" #"I6_112" #"I6_111" #"I6_110" #"I6_109" #"I6_108" #"I6_107" #"I6_106" #"I6_105" #"I6_104" #"I6_103" #"I6_102" #"I6_101" #"I6_100" #"I6_99" #"I6_98" #"I6_97" #"I6_96" #"I6_95" #"I6_94" #"I6_93" #"I6_92" #"I6_91" #"I6_90" #"I6_89" #"I6_88" #"I6_87" #"I6_86" #"I6_85" #"I6_84" #"I6_83" #"I6_82" #"I6_81" #"I6_80" #"I6_79" #"I6_78" #"I6_77" #"I6_76" #"I6_75" #"I6_74" #"I6_73" #"I6_72" #"I6_71" #"I6_70" #"I6_69" #"I6_68" #"I6_67" #"I6_66" #"I6_65" #"I6_64" #"I6_63" #"I6_62" #"I6_61" #"I6_60" #"I6_59" #"I6_58" #"I6_57" #"I6_56" #"I6_55" #"I6_54" #"I6_53" #"I6_52" #"I6_51" #"I6_50" #"I6_49" #"I6_48" #"I6_47" #"I6_46" #"I6_45" #"I6_44" #"I6_43" #"I6_42" #"I6_41" #"I6_40" #"I6_39" #"I6_38" #"I6_37" #"I6_36" #"I6_35" #"I6_34" #"I6_33" #"I6_32" #"I6_31" #"I6_30" #"I6_29" #"I6_28" #"I6_27" #"I6_26" #"I6_25" #"I6_24" #"I6_23" #"I6_22" #"I6_21" #"I6_20" #"I6_19" #"I6_18" #"I6_17" #"I6_16" #"I6_15" #"I6_14" #"I6_13" #"I6_12" #"I6_11" #"I6_10" #"I6_9" #"I6_8" #"I6_7" #"I6_6" #"I6_5" #"I6_4" #"I6_3" #"I6_2" #"I6_1" #"I6_0"} @BUNDLE;
+//   %bundle_4 @PLACE(-2, 4) => @ORIENT("R0");
+//   %bundle_4 @TEXT("I6<127:0>", key="name");
+//   %port_0 = $IO_PORT @ATTACH &"VS1" => @PLACE(-35, 14) => @ORIENT("R0");
+//   %port_1 = $IO_PORT @ATTACH &"VS2" => @PLACE(-35, 10) => @ORIENT("R0");
+//   %port_2 = $IO_PORT @ATTACH &"VCOM" => @PLACE(-35, 6) => @ORIENT("R0");
+//   %bus_port_type_3 = @DEFINE(roles=[["p", "net"], ["p1", "net"], ["p2", "net"], ["p3", "net"], ["p4", "net"], ["p5", "net"], ["p6", "net"], ["p7", "net"], ["p8", "net"], ["p9", "net"], ["p10", "net"], ["p11", "net"], ["p12", "net"], ["p13", "net"], ["p14", "net"], ["p15", "net"], ["p16", "net"], ["p17", "net"], ["p18", "net"], ["p19", "net"], ["p20", "net"], ["p21", "net"], ["p22", "net"], ["p23", "net"], ["p24", "net"], ["p25", "net"], ["p26", "net"], ["p27", "net"], ["p28", "net"], ["p29", "net"], ["p30", "net"], ["p31", "net"], ["p32", "net"], ["p33", "net"], ["p34", "net"], ["p35", "net"], ["p36", "net"], ["p37", "net"], ["p38", "net"], ["p39", "net"], ["p40", "net"], ["p41", "net"], ["p42", "net"], ["p43", "net"], ["p44", "net"], ["p45", "net"], ["p46", "net"], ["p47", "net"], ["p48", "net"], ["p49", "net"], ["p50", "net"], ["p51", "net"], ["p52", "net"], ["p53", "net"], ["p54", "net"], ["p55", "net"], ["p56", "net"], ["p57", "net"], ["p58", "net"], ["p59", "net"], ["p60", "net"], ["p61", "net"], ["p62", "net"], ["p63", "net"], ["p64", "net"], ["p65", "net"], ["p66", "net"], ["p67", "net"], ["p68", "net"], ["p69", "net"], ["p70", "net"], ["p71", "net"], ["p72", "net"], ["p73", "net"], ["p74", "net"], ["p75", "net"], ["p76", "net"], ["p77", "net"], ["p78", "net"], ["p79", "net"], ["p80", "net"], ["p81", "net"], ["p82", "net"], ["p83", "net"], ["p84", "net"], ["p85", "net"], ["p86", "net"], ["p87", "net"], ["p88", "net"], ["p89", "net"], ["p90", "net"], ["p91", "net"], ["p92", "net"], ["p93", "net"], ["p94", "net"], ["p95", "net"], ["p96", "net"], ["p97", "net"], ["p98", "net"], ["p99", "net"], ["p100", "net"], ["p101", "net"], ["p102", "net"], ["p103", "net"], ["p104", "net"], ["p105", "net"], ["p106", "net"], ["p107", "net"], ["p108", "net"], ["p109", "net"], ["p110", "net"], ["p111", "net"], ["p112", "net"], ["p113", "net"], ["p114", "net"], ["p115", "net"], ["p116", "net"], ["p117", "net"], ["p118", "net"], ["p119", "net"], ["p120", "net"], ["p121", "net"], ["p122", "net"], ["p123", "net"], ["p124", "net"], ["p125", "net"], ["p126", "net"], ["p127", "net"]]) {};
+//   %bus_port_type_3_symbol = @DEFINE-SYMBOL {%pin = (0, 0) @PIN(terminal=["p", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "p33", "p34", "p35", "p36", "p37", "p38", "p39", "p40", "p41", "p42", "p43", "p44", "p45", "p46", "p47", "p48", "p49", "p50", "p51", "p52", "p53", "p54", "p55", "p56", "p57", "p58", "p59", "p60", "p61", "p62", "p63", "p64", "p65", "p66", "p67", "p68", "p69", "p70", "p71", "p72", "p73", "p74", "p75", "p76", "p77", "p78", "p79", "p80", "p81", "p82", "p83", "p84", "p85", "p86", "p87", "p88", "p89", "p90", "p91", "p92", "p93", "p94", "p95", "p96", "p97", "p98", "p99", "p100", "p101", "p102", "p103", "p104", "p105", "p106", "p107", "p108", "p109", "p110", "p111", "p112", "p113", "p114", "p115", "p116", "p117", "p118", "p119", "p120", "p121", "p122", "p123", "p124", "p125", "p126", "p127"])};
+//   %port_3 = %bus_port_type_3 @ATTACH &"VDAC_127" &"VDAC_126" &"VDAC_125" &"VDAC_124" &"VDAC_123" &"VDAC_122" &"VDAC_121" &"VDAC_120" &"VDAC_119" &"VDAC_118" &"VDAC_117" &"VDAC_116" &"VDAC_115" &"VDAC_114" &"VDAC_113" &"VDAC_112" &"VDAC_111" &"VDAC_110" &"VDAC_109" &"VDAC_108" &"VDAC_107" &"VDAC_106" &"VDAC_105" &"VDAC_104" &"VDAC_103" &"VDAC_102" &"VDAC_101" &"VDAC_100" &"VDAC_99" &"VDAC_98" &"VDAC_97" &"VDAC_96" &"VDAC_95" &"VDAC_94" &"VDAC_93" &"VDAC_92" &"VDAC_91" &"VDAC_90" &"VDAC_89" &"VDAC_88" &"VDAC_87" &"VDAC_86" &"VDAC_85" &"VDAC_84" &"VDAC_83" &"VDAC_82" &"VDAC_81" &"VDAC_80" &"VDAC_79" &"VDAC_78" &"VDAC_77" &"VDAC_76" &"VDAC_75" &"VDAC_74" &"VDAC_73" &"VDAC_72" &"VDAC_71" &"VDAC_70" &"VDAC_69" &"VDAC_68" &"VDAC_67" &"VDAC_66" &"VDAC_65" &"VDAC_64" &"VDAC_63" &"VDAC_62" &"VDAC_61" &"VDAC_60" &"VDAC_59" &"VDAC_58" &"VDAC_57" &"VDAC_56" &"VDAC_55" &"VDAC_54" &"VDAC_53" &"VDAC_52" &"VDAC_51" &"VDAC_50" &"VDAC_49" &"VDAC_48" &"VDAC_47" &"VDAC_46" &"VDAC_45" &"VDAC_44" &"VDAC_43" &"VDAC_42" &"VDAC_41" &"VDAC_40" &"VDAC_39" &"VDAC_38" &"VDAC_37" &"VDAC_36" &"VDAC_35" &"VDAC_34" &"VDAC_33" &"VDAC_32" &"VDAC_31" &"VDAC_30" &"VDAC_29" &"VDAC_28" &"VDAC_27" &"VDAC_26" &"VDAC_25" &"VDAC_24" &"VDAC_23" &"VDAC_22" &"VDAC_21" &"VDAC_20" &"VDAC_19" &"VDAC_18" &"VDAC_17" &"VDAC_16" &"VDAC_15" &"VDAC_14" &"VDAC_13" &"VDAC_12" &"VDAC_11" &"VDAC_10" &"VDAC_9" &"VDAC_8" &"VDAC_7" &"VDAC_6" &"VDAC_5" &"VDAC_4" &"VDAC_3" &"VDAC_2" &"VDAC_1" &"VDAC_0" => @PLACE(-35, 2) => @ORIENT("R0");
+//   %port_3 @SET-SYMBOL %bus_port_type_3_symbol;
+//   %port_3_marker = $IO_PORT @ATTACH &"VDAC_127" => @PLACE(-35, 2) => @ORIENT("R0");
+//   {&"VDAC_127"} @WIRE(mode="straight") {%port_3_marker::pin %port_3::pin};
+//   %port_3_marker @TEXT("VDAC<127:0>", key="netname");
+//   %port_4 = $IO_PORT @ATTACH &"VREFN" => @PLACE(-35, -6) => @ORIENT("R0");
+//   %bus_port_type_5 = @DEFINE(roles=[["p", "net"], ["p1", "net"], ["p2", "net"], ["p3", "net"]]) {};
+//   %bus_port_type_5_symbol = @DEFINE-SYMBOL {%pin = (0, 0) @PIN(terminal=["p", "p1", "p2", "p3"])};
+//   %port_5 = %bus_port_type_5 @ATTACH &"VFIR_3" &"VFIR_2" &"VFIR_1" &"VFIR_0" => @PLACE(-35, -2) => @ORIENT("R0");
+//   %port_5 @SET-SYMBOL %bus_port_type_5_symbol;
+//   %port_5_marker = $IO_PORT @ATTACH &"VFIR_3" => @PLACE(-35, -2) => @ORIENT("R0");
+//   {&"VFIR_3"} @WIRE(mode="straight") {%port_5_marker::pin %port_5::pin};
+//   %port_5_marker @TEXT("VFIR<3:0>", key="netname");
+//   %p0 = (19, -8);
+//   %wire_0 = &"VREFN" @WIRE(mode="straight") {%p0 %bundle_2:1};
+//   %wire_0 @TEXT("VREFN", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(18.3, -5);
+//   %p1 = (19, 8);
+//   %wire_1 = &"VCOM" @WIRE(mode="straight") {%bundle_2:2 %p1};
+//   %p2 = (11, 8);
+//   %wire_2 = &"VCOM" @WIRE(mode="straight") {%p2 %p1};
+//   %p3 = (30, 8);
+//   %wire_3 = &"VCOM" @WIRE(mode="straight") {%p1 %p3};
+//   %p4 = (-2, 8);
+//   %wire_4 = &"VCOM" @WIRE(mode="straight") {%bundle_0:2 %p4};
+//   %wire_5 = &"VCOM" @WIRE(mode="straight") {%bundle_0:2 %bundle_3:2};
+//   %wire_6 = &"VCOM" @WIRE(mode="straight") {%bundle_1:2 %p2};
+//   %wire_7 = &"VCOM" @WIRE(mode="straight") {%bundle_4:2 %p4};
+//   %wire_8 = &"VCOM" @WIRE(mode="straight") {%p4 %p2};
+//   %wire_3 @TEXT("VCOM", size=1, halign="middle", valign="baseline") => @PLACE(27, 8.7);
+//   %p5 = (11, -8);
+//   %wire_9 = {&"VFIR_3" &"VFIR_2" &"VFIR_1" &"VFIR_0"} @WIRE(mode="straight") {%p5 %bundle_1:1};
+//   %wire_9 @TEXT("VFIR<3:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(10.3, -5);
+//   %p6 = (-2, -8);
+//   %wire_10 = {&"VDAC_127" &"VDAC_126" &"VDAC_125" &"VDAC_124" &"VDAC_123" &"VDAC_122" &"VDAC_121" &"VDAC_120" &"VDAC_119" &"VDAC_118" &"VDAC_117" &"VDAC_116" &"VDAC_115" &"VDAC_114" &"VDAC_113" &"VDAC_112" &"VDAC_111" &"VDAC_110" &"VDAC_109" &"VDAC_108" &"VDAC_107" &"VDAC_106" &"VDAC_105" &"VDAC_104" &"VDAC_103" &"VDAC_102" &"VDAC_101" &"VDAC_100" &"VDAC_99" &"VDAC_98" &"VDAC_97" &"VDAC_96" &"VDAC_95" &"VDAC_94" &"VDAC_93" &"VDAC_92" &"VDAC_91" &"VDAC_90" &"VDAC_89" &"VDAC_88" &"VDAC_87" &"VDAC_86" &"VDAC_85" &"VDAC_84" &"VDAC_83" &"VDAC_82" &"VDAC_81" &"VDAC_80" &"VDAC_79" &"VDAC_78" &"VDAC_77" &"VDAC_76" &"VDAC_75" &"VDAC_74" &"VDAC_73" &"VDAC_72" &"VDAC_71" &"VDAC_70" &"VDAC_69" &"VDAC_68" &"VDAC_67" &"VDAC_66" &"VDAC_65" &"VDAC_64" &"VDAC_63" &"VDAC_62" &"VDAC_61" &"VDAC_60" &"VDAC_59" &"VDAC_58" &"VDAC_57" &"VDAC_56" &"VDAC_55" &"VDAC_54" &"VDAC_53" &"VDAC_52" &"VDAC_51" &"VDAC_50" &"VDAC_49" &"VDAC_48" &"VDAC_47" &"VDAC_46" &"VDAC_45" &"VDAC_44" &"VDAC_43" &"VDAC_42" &"VDAC_41" &"VDAC_40" &"VDAC_39" &"VDAC_38" &"VDAC_37" &"VDAC_36" &"VDAC_35" &"VDAC_34" &"VDAC_33" &"VDAC_32" &"VDAC_31" &"VDAC_30" &"VDAC_29" &"VDAC_28" &"VDAC_27" &"VDAC_26" &"VDAC_25" &"VDAC_24" &"VDAC_23" &"VDAC_22" &"VDAC_21" &"VDAC_20" &"VDAC_19" &"VDAC_18" &"VDAC_17" &"VDAC_16" &"VDAC_15" &"VDAC_14" &"VDAC_13" &"VDAC_12" &"VDAC_11" &"VDAC_10" &"VDAC_9" &"VDAC_8" &"VDAC_7" &"VDAC_6" &"VDAC_5" &"VDAC_4" &"VDAC_3" &"VDAC_2" &"VDAC_1" &"VDAC_0"} @WIRE(mode="straight") {%p6 %bundle_4:1};
+//   %wire_10 @TEXT("VDAC<127:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-2.7, -6);
+//   %p7 = (-26, 18);
+//   %wire_11 = &"VS2" @WIRE(mode="straight") {%p7 %bundle_3:1};
+//   %wire_11 @TEXT("VS2", size=1, halign="middle", valign="baseline") => @PLACE(-24, 18.7);
+//   %p8 = (-26, 8);
+//   %wire_12 = &"VS1" @WIRE(mode="straight") {%p8 %bundle_0:1};
+//   %wire_12 @TEXT("VS1", size=1, halign="middle", valign="baseline") => @PLACE(-24, 8.7);
+//   $JUNCTION @ATTACH %p1 => @PLACE(19, 8);
+//   $JUNCTION @ATTACH %p2 => @PLACE(11, 8);
+//   $JUNCTION @ATTACH %p4 => @PLACE(-2, 8)
+// }
+ends L3_cap_array_FV

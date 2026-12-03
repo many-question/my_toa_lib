@@ -1,0 +1,8 @@
+module: l2-ringosc-stg-v1
+pins:
+- {name: GND}
+- {name: VBN}
+- {name: VBP}
+- {name: VDD}
+- {name: VIN}
+- {name: VOUT}

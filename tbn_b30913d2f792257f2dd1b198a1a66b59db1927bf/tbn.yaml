@@ -1,0 +1,18 @@
+ifc: ifc_9795d4090200e782b239739fb42697bc1e58d1e8
+socket: L3_comparator_FV
+files:
+  netlist: [tb.scs]
+simulators:
+- {name: spectre, flags: ["+escchars"]}
+analyze: {entry: analyze/main.py, python: ">=3.6", results: psfascii}
+metrics:
+- {id: pwr, unit: A, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output average(i(\"/V0/PLUS\" ?result \"tran\")) of the test ZIC_ADC__tb_L3_comparator_1. Its unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+- {id: pwr_clk, unit: A, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output average(i(\"/V1/PLUS\" ?result \"tran\")) of the test ZIC_ADC__tb_L3_comparator_1. Its unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+- {id: P, unit: unknown, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output average(int((value(VT(\"/DOUT\") 1e-09 ?period 1.25e-09 ?xName \"cycle\" ?extrapolate nil) + 0.5))) of the test ZIC_ADC__tb_L3_comparator_1. Its unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+parameters:
+  Vin: {description: The design variable Vin of the Maestro view, default: 0.001}
+  Vdd: {description: The design variable Vdd of the Maestro view, default: 1}
+  Vcm: {description: The design variable Vcm of the Maestro view, default: 0.43}
+  VINOPEN: {description: The design variable VINOPEN of the Maestro view, default: 1}
+options:
+  temp: {description: Temperature in degrees Celsius, default: 27}

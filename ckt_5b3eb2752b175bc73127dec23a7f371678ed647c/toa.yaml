@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: L3_bs_swi_FV from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/L3_bs_swi_FV (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_059f77a8987f69e9f8148f1f7af0bd11f98b9a76
+  file:
+  - {file: zic-adc-devices.scs, sha256: d0692bf2705c79553d4dc5d0cc1225b26a61de74000fee23982d91d2ecc22a69}

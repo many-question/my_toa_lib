@@ -1,0 +1,14 @@
+module: l3-gm-cell-fv
+pins:
+- {name: GND}
+- {name: IOUTN}
+- {name: IOUTP}
+- {name: IREF}
+- {name: SI_N}
+- {name: SI_P}
+- {name: VCMFB}
+- {name: VCMN}
+- {name: VCMP}
+- {name: VDD}
+- {name: VINN}
+- {name: VINP}

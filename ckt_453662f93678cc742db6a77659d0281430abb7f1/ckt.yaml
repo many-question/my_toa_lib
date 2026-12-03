@@ -1,0 +1,13 @@
+ifc: ifc_92489c4f98d90114e40596d4bbaaf288ea6fbfc6
+subckt: L2_active_part_FV
+form: mixed
+process: tsmc28
+files:
+  netlist: [L2_active_part_FV.scs]
+uses:
+  L3_comparator_FV: ckt_939045945b89b6d58808b87d3765ba23d7ce6f3a
+  L3_dac_swi2_FV: ckt_1c26e4508c61bf70eaa19edf129185422cb0b90c
+  L3_gm_cell_FV: ckt_7f9477d9930e2472e660803acfa059ead9d5914a
+  LB_trangate: ckt_868ce9be95e12c89feab9f8b959eccd7647d6168
+  LB_trangate_hvt: ckt_da4fce9fad782e7a4a5d3e4911b5ef68d7d138b9
+  LB_unit_cap: ckt_c8c599e801130d45a3c9d42b96f97ed2595b8c7b

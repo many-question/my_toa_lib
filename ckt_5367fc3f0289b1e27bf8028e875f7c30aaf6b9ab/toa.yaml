@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: L2_digital_part_FV as Verilog-A
+description: The Verilog-A model of L2_digital_part_FV that the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV simulates in place of its schematic.
+license: CC-BY-4.0
+dependencies:
+  toa:
+  - ifc_99c5bd86d6627ba0257c31203b814df186c410fe
+references:
+  toa:
+  - {object: ckt_2cd9100b0063b088f140b9fbd91d5db3b5a8c4fd, note: the schematic this Verilog-A model stands for}

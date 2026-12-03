@@ -1,0 +1,78 @@
+// Generated for: spectre
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl")
+// }
+// Design library name: ZIC_ADC
+// Design cell name: L3_dac_swi2_FV
+// Design view name: schematic_ideal
+simulator lang=spectre
+
+// Library name: ZIC_ADC
+// Cell name: L3_dac_swi2_FV
+// View name: schematic_ideal
+subckt L3_dac_swi2_FV DIN GND VDD VOUT VREFP
+W1 (VREFP VOUT VDD DIN) relay vt1=0 vt2=1 ropen=10G rclosed=1K
+W0 (VOUT GND DIN GND) relay vt1=0 vt2=1 ropen=10G rclosed=1K
+// @RNL(author="rnl-virtuoso") {
+//   #"W1" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W1" @PLACE(-7, 8) => @ORIENT("R270");
+//   #"W0" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W0" @PLACE(-7, -4) => @ORIENT("R270");
+//   %port_0 = $IO_PORT @ATTACH &"VDD" => @PLACE(-28, 5) => @ORIENT("R0");
+//   %port_1 = $IO_PORT @ATTACH &"GND" => @PLACE(-28, 1) => @ORIENT("R0");
+//   %input_port_symbol = @DEFINE-SYMBOL(box=[-2, -1, 0, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(-2, -0.9) (-2, 0.9) (-0.9, 0.9) (0, 0) (-0.9, -0.9) (-2, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="right");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(-1, 1.6)
+//     };
+//   %port_2 = $IO_PORT @ATTACH &"DIN" => @PLACE(-28, -3) => @ORIENT("R0");
+//   %port_2 @SET-SYMBOL %input_port_symbol;
+//   %port_2 @TEXT("DIN", key="netname");
+//   %port_3 = $IO_PORT @ATTACH &"VREFP" => @PLACE(-28, 13) => @ORIENT("R0");
+//   %output_port_symbol = @DEFINE-SYMBOL(box=[0, -1, 2, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(0, -0.9) (0, 0.9) (1.1, 0.9) (2, 0) (1.1, -0.9) (0, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="left");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(1, 1.6)
+//     };
+//   %port_4 = $IO_PORT @ATTACH &"VOUT" => @PLACE(-30, -7) => @ORIENT("R0");
+//   %port_4 @SET-SYMBOL %output_port_symbol;
+//   %port_4 @TEXT("VOUT", key="netname");
+//   %p0 = (-5, 14);
+//   %p1 = (0, 14);
+//   %wire_0 = &"VREFP" @WIRE(mode="straight") {%p0 %p1};
+//   %wire_1 = &"VREFP" @WIRE(mode="straight") {#"W1":1 %p0};
+//   %wire_0 @TEXT("VREFP", size=1, halign="middle", valign="baseline") => @PLACE(-2, 14.7);
+//   %p2 = (-5, 2);
+//   %wire_2 = &"VOUT" @WIRE(mode="straight") {#"W0":1 %p2};
+//   %p3 = (0, 2);
+//   %wire_3 = &"VOUT" @WIRE(mode="straight") {%p2 %p3};
+//   %wire_4 = &"VOUT" @WIRE(mode="straight") {%p2 #"W1":2};
+//   %wire_3 @TEXT("VOUT", size=1, halign="middle", valign="baseline") => @PLACE(-2, 2.7);
+//   %p4 = (-14, 14);
+//   %p5 = (-9, 14);
+//   %wire_5 = &"VDD" @WIRE(mode="straight") {%p4 %p5};
+//   %wire_6 = &"VDD" @WIRE(mode="straight") {#"W1":3 %p5};
+//   %wire_5 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(-12, 14.7);
+//   %p6 = (-14, -10);
+//   %p7 = (-9, -10);
+//   %wire_7 = &"GND" @WIRE(mode="straight") {%p6 %p7};
+//   %wire_8 = &"GND" @WIRE(mode="straight") {%p7 #"W0":4};
+//   %p8 = (-5, -10);
+//   %wire_9 = &"GND" @WIRE(mode="straight") {%p8 #"W0":2};
+//   %wire_10 = &"GND" @WIRE(mode="straight") {%p7 %p8};
+//   %wire_7 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(-12, -9.3);
+//   %p9 = (-17, 2);
+//   %p10 = (-9, 2);
+//   %wire_11 = &"DIN" @WIRE(mode="straight") {%p9 %p10};
+//   %wire_12 = &"DIN" @WIRE(mode="straight") {#"W0":3 %p10};
+//   %wire_13 = &"DIN" @WIRE(mode="straight") {%p10 #"W1":4};
+//   %wire_11 @TEXT("DIN", size=1, halign="middle", valign="baseline") => @PLACE(-15, 2.7);
+//   $JUNCTION @ATTACH %p2 => @PLACE(-5, 2);
+//   $JUNCTION @ATTACH %p7 => @PLACE(-9, -10);
+//   $JUNCTION @ATTACH %p10 => @PLACE(-9, 2)
+// }
+ends L3_dac_swi2_FV

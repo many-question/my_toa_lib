@@ -1,0 +1,6 @@
+ifc: ifc_d6137e65bf59be21bf931422e587266572f6c5bb
+subckt: LB_dff_light
+form: transistor
+process: tsmc28
+files:
+  netlist: [LB_dff_light.scs]

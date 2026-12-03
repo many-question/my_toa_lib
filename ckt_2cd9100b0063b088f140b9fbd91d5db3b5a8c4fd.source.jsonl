@@ -1,0 +1,5 @@
+{"toa": "source/2"}
+{"object": "ckt_2cd9100b0063b088f140b9fbd91d5db3b5a8c4fd", "label": "l2-digital-part-fv/l2-digital-part-fv.g1", "dependencies": ["ifc_99c5bd86d6627ba0257c31203b814df186c410fe", "ckt_ff3b3d0214ec11020192d9c002c34cc4f10eef6b"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_2cd9100b0063b088f140b9fbd91d5db3b5a8c4fd"}]}
+{"object": "ifc_99c5bd86d6627ba0257c31203b814df186c410fe", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_99c5bd86d6627ba0257c31203b814df186c410fe"}]}
+{"object": "ckt_ff3b3d0214ec11020192d9c002c34cc4f10eef6b", "dependencies": ["ifc_8b1f62b1986bc8fcd984e8910a09433507fd00e1"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_ff3b3d0214ec11020192d9c002c34cc4f10eef6b"}]}
+{"object": "ifc_8b1f62b1986bc8fcd984e8910a09433507fd00e1", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_8b1f62b1986bc8fcd984e8910a09433507fd00e1"}]}

@@ -1,0 +1,22 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/LB_gnd_swi, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="lb-gnd-swi-sym", version="0.1")
+}
+@RNL {
+  $LB_GND_SWI_BLOCK = @DEFINE-SYMBOL(box=[0, -1, 5, 3]) {
+    @LINE {(5, 2) (2.6, 2) (2.6, 1.2)};
+    @LINE {(1, 0.4) (1, -0.4) (1.4, 0) (1, 0.4)};
+    @LINE {(1, 0) (0, 0)};
+    @LINE {(3.8, 0.4) (3.8, -0.4) (4.2, 0) (3.8, 0.4)};
+    @LINE {(3.2, 0) (5, 0)};
+    @LINE {(1, 0) (1.8, 0) (3, 1)};
+    ? @TEXT("${name}", size=0.3, halign="start", valign="middle", key="name") => @PLACE(4.2, 2.8);
+    (5, 2) @PIN(terminal="ON");
+    (5, 0) @PIN(terminal="GNDS");
+    (0, 0) @PIN(terminal="GNDM");
+    (0, 2) @PIN(terminal="VDD");
+    (0.6, 2) @TEXT("VDD", size=0.3, halign="start", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="LB_gnd_swi", recursive=true) => @SET-SYMBOL(terminals=["GNDM", "GNDS", "ON", "VDD"]) $LB_GND_SWI_BLOCK
+}

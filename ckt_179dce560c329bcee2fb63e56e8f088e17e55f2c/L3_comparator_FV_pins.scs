@@ -1,0 +1,6 @@
+// The Verilog-A module L3_comparator_FV with the ports of its schematic in their order, and the
+// parameters the Verilog-A view gives it. Written by toa-virtuoso.
+simulator lang=spectre
+subckt L3_comparator_FV_pins CLK DOUTN DOUTP GND VDD VINN VINP
+    I0 (DOUTP DOUTN GND VDD CLK VINN VINP) L3_comparator_FV td=5e-11 tr=5e-11 vos=0 vn=0 seed_init=0
+ends L3_comparator_FV_pins

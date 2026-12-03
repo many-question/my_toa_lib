@@ -1,0 +1,11 @@
+toa: 1
+type: tpl
+title: Tests of lb-trangate from the Maestro view ZIC_ADC/_tb_LB_trangate
+description: The tests, corners and sweeps of the Maestro view ZIC_ADC/_tb_LB_trangate, exported by toa-virtuoso.
+license: CC-BY-4.0
+dependencies:
+  toa:
+  - tbn_17cb74f7cbb669806b0aa4aaa6d0c84fc11c6ccb
+  - ckt_868ce9be95e12c89feab9f8b959eccd7647d6168
+  file:
+  - {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, sha256: "0861d3d08ec8a7884bc1f7c45f72bc9ab3df7c860ff8098f76abf1185fd97b96"}

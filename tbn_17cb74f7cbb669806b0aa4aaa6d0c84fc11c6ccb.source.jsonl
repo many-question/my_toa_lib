@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "tbn_17cb74f7cbb669806b0aa4aaa6d0c84fc11c6ccb", "label": "lb-trangate/tb-lb-trangate-1.g1", "dependencies": ["ifc_f4f444368c5c6f9fbe56d69fa6d533967dfd3338"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "tbn_17cb74f7cbb669806b0aa4aaa6d0c84fc11c6ccb"}]}
+{"object": "ifc_f4f444368c5c6f9fbe56d69fa6d533967dfd3338", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_f4f444368c5c6f9fbe56d69fa6d533967dfd3338"}]}

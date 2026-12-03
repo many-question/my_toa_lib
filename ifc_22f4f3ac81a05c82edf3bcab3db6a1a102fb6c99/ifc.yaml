@@ -1,0 +1,24 @@
+module: l2-passive-part-fv
+pins:
+- {name: CHOP}
+- {name: DAC_RST}
+- {name: DAC_SET}
+- {name: DAC_SHIFT}
+- {name: DAC_LOOP}
+- {name: DAC_RLST}
+- {name: EN_REFSTB}
+- {name: FIR_SHIFT}
+- {name: FIR_RST}
+- {name: FIR_DIN}
+- {name: GNDA}
+- {name: GNDD}
+- {name: SAM_RST}
+- {name: SAM_CONV}
+- {name: VDDA}
+- {name: VDDD}
+- {name: VINN}
+- {name: VINP}
+- {name: VON}
+- {name: VOP}
+- {name: VREFN}
+- {name: VREFP}

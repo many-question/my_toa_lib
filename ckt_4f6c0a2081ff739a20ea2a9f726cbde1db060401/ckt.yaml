@@ -1,0 +1,6 @@
+ifc: ifc_aede93fcd7c711167cbbdcb8a82c9baacdd4d005
+subckt: L3_ref_stb_FV
+form: mixed
+process: tsmc28
+files:
+  netlist: [L3_ref_stb_FV.scs]

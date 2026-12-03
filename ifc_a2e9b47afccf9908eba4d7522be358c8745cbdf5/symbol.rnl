@@ -1,0 +1,26 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/LB_trangate_hvt, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="lb-trangate-hvt-sym", version="0.1")
+}
+@RNL {
+  $LB_TRANGATE_HVT_BLOCK = @DEFINE-SYMBOL(box=[0, -2, 6, 2]) {
+    @LINE {(6, 0) (4, 0)};
+    @LINE {(2.4, 0.2) (4, 1.4)};
+    @LINE {(0, 0) (1.6, 0)};
+    (2, 0) @CIRCLE(radius=0.4);
+    (2, 1) @TEXT("hvt", size=0.3, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(2, 4);
+    (0, 2) @PIN(terminal="PG");
+    (0.6, 2) @TEXT("PG", size=1, halign="start", valign="middle");
+    (6, 2) @PIN(terminal="NG");
+    (5.4, 2) @TEXT("NG", size=1, halign="end", valign="middle");
+    (0, -2) @PIN(terminal="PW");
+    (0.8, -2) @TEXT("PW", size=1, halign="start", valign="middle");
+    (6, -2) @PIN(terminal="NW");
+    (5.4, -2) @TEXT("NW", size=1, halign="end", valign="middle");
+    (6, 0) @PIN(terminal="B");
+    (0, 0) @PIN(terminal="A")
+  };
+  # @SELECT-INSTANCE(model="LB_trangate_hvt", recursive=true) => @SET-SYMBOL(terminals=["A", "B", "NG", "NW", "PG", "PW"]) $LB_TRANGATE_HVT_BLOCK
+}

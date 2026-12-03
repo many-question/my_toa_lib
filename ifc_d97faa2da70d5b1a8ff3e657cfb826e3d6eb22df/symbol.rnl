@@ -1,0 +1,35 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L2_ringosc_stg_V1, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l2-ringosc-stg-v1-sym", version="0.1")
+}
+@RNL {
+  $L2_RINGOSC_STG_V1_BLOCK = @DEFINE-SYMBOL(box=[0, -14, 17, 4]) {
+    @LINE {(0, -5) (6, -5)};
+    (8, 0) @CIRCLE(radius=1);
+    (8, -10) @CIRCLE(radius=1);
+    @LINE {(6, -2) (6, -8) (10, -5) (6, -2)};
+    @LINE {(0, 0) (7, 0)};
+    @LINE {(17, -5) (11.2, -5)};
+    @LINE {(8, -1) (8, -3.4)};
+    @LINE {(0, -10) (7, -10)};
+    @LINE {(8, -6.6) (8, -9)};
+    @LINE {(8, 4) (8, 1)};
+    @LINE {(8, -14) (8, -11)};
+    (10.6, -5) @CIRCLE(radius=0.6);
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(13, 3);
+    (17, -5) @PIN(terminal="VOUT");
+    (16.4, -4) @TEXT("VOUT", size=1, halign="end", valign="middle");
+    (0, -5) @PIN(terminal="VIN");
+    (0.6, -4) @TEXT("VIN", size=1, halign="start", valign="middle");
+    (0, -10) @PIN(terminal="VBN");
+    (0.6, -9) @TEXT("VBN", size=1, halign="start", valign="middle");
+    (8, 4) @PIN(terminal="VDD");
+    (8.6, 3) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (8, -14) @PIN(terminal="GND");
+    (11.4, -13) @TEXT("GND", size=1, halign="end", valign="middle");
+    (0, 0) @PIN(terminal="VBP");
+    (0.6, 1) @TEXT("VBP", size=1, halign="start", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L2_ringosc_stg_V1", recursive=true) => @SET-SYMBOL(terminals=["GND", "VBN", "VBP", "VDD", "VIN", "VOUT"]) $L2_RINGOSC_STG_V1_BLOCK
+}

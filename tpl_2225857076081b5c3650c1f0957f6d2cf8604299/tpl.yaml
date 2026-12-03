@@ -1,0 +1,8 @@
+configs:
+  tb_L3_gm_cell_FV_1:
+    tbn: tbn_ee141e554c47b8535e37816d3ea19b6f83d0bab7
+    dut: ckt_8517c5abd440f2c3d73d3837ab7c2053cefe7fc1
+  nom:
+    models: [{file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: TTMacro_MOS_MOSCAP}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: TT_MOM}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: pre_simu}, {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: noise_wmc}, {file: tcbn28hpcplusbwp12t30p140_170a_lpe_typical.spi}]
+tests:
+- [tb_L3_gm_cell_FV_1, nom]

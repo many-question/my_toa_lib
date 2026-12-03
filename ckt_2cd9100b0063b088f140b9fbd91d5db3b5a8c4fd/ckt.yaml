@@ -1,0 +1,8 @@
+ifc: ifc_99c5bd86d6627ba0257c31203b814df186c410fe
+subckt: L2_digital_part_FV
+form: gates
+process: tsmc28
+files:
+  netlist: [L2_digital_part_FV.scs]
+uses:
+  LB_tff_dual: ckt_ff3b3d0214ec11020192d9c002c34cc4f10eef6b

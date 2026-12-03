@@ -1,0 +1,36 @@
+module: l2-digital-part-fv
+pins:
+- {name: GND}
+- {name: VDD}
+- {name: CLK_SAM}
+- {name: DOUT_C, width: 14}
+- {name: RDY}
+- {name: CMP_DOUT}
+- {name: CMP_CLK}
+- {name: SAM_CONV}
+- {name: SAM_RST}
+- {name: DAC_SET}
+- {name: DAC_LOOP}
+- {name: FIR_SHIFT}
+- {name: FIR_DIN}
+- {name: LF_CON}
+- {name: COM_CHOP}
+- {name: DAC_RLST}
+- {name: DAC_SHIFT}
+- {name: LF_SO}
+- {name: LF_SI}
+- {name: COM_RST}
+- {name: LF_RINT}
+- {name: CF_GAP, width: 2}
+- {name: CF_CHOP, width: 3}
+- {name: DOUT_F, width: 14}
+- {name: CF_ROT}
+- {name: CLK_HS}
+- {name: CF_DFIR, width: 2}
+- {name: CF_DDAC, width: 2}
+- {name: CF_MCLK}
+- {name: CF_DSI, width: 2}
+- {name: CF_OSR, width: 3}
+- {name: CMP_CHOP}
+- {name: PROBE}
+- {name: PROBE_SEL, width: 3}

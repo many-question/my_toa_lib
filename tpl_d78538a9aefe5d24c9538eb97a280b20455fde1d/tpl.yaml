@@ -1,0 +1,8 @@
+configs:
+  tb_LB_trangate_1:
+    tbn: tbn_17cb74f7cbb669806b0aa4aaa6d0c84fc11c6ccb
+    dut: ckt_868ce9be95e12c89feab9f8b959eccd7647d6168
+  nom:
+    models: [{file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, section: FFMacro_MOS_MOSCAP}]
+tests:
+- [tb_LB_trangate_1, nom]

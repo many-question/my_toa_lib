@@ -1,0 +1,38 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/LB_tff_dual, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="lb-tff-dual-sym", version="0.1")
+}
+@RNL {
+  $LB_TFF_DUAL_BLOCK = @DEFINE-SYMBOL(box=[0, -11, 12, 5]) {
+    @LINE {(0, -6) (1.2, -6)};
+    @LINE {(0, 0) (2, 0)};
+    @LINE {(2, 1) (3, 0) (2, -1)};
+    @LINE {(12, 0) (10, 0)};
+    @LINE {(6, 5) (6, 3)};
+    @LINE {(6, -11) (6, -9)};
+    @RECTANGLE {(2, -9) (10, 3)};
+    @LINE {(0, -2) (2, -2)};
+    (1.6, -6) @CIRCLE(radius=0.4);
+    @LINE {(0, -4) (2, -4)};
+    @LINE {(12, -4) (10, -4)};
+    (8, -8) @TEXT("TFF", size=1, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=0.5, halign="start", valign="middle", key="name") => @PLACE(10, 4);
+    (0, -6) @PIN(terminal="RB");
+    (2.6, -6) @TEXT("RB", size=1, halign="start", valign="middle");
+    (0, 0) @PIN(terminal="CK");
+    (12, 0) @PIN(terminal="Q");
+    (9.4, 0) @TEXT("Q", size=1, halign="end", valign="middle");
+    (6, 5) @PIN(terminal="VDD");
+    (6.6, 4) @TEXT("VDD", size=0.5, halign="start", valign="middle");
+    (6, -11) @PIN(terminal="GND");
+    (6.6, -10) @TEXT("GND", size=0.5, halign="start", valign="middle");
+    (0, -2) @PIN(terminal="XNR");
+    (2.6, -2) @TEXT("XNR", size=1, halign="start", valign="middle");
+    (0, -4) @PIN(terminal="EN");
+    (2.6, -4) @TEXT("EN", size=1, halign="start", valign="middle");
+    (12, -4) @PIN(terminal="NT");
+    (9.4, -4) @TEXT("NT", size=1, halign="end", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="LB_tff_dual", recursive=true) => @SET-SYMBOL(terminals=["CK", "GND", "Q", "RB", "VDD", "EN", "NT", "XNR"]) $LB_TFF_DUAL_BLOCK
+}

@@ -1,0 +1,22 @@
+ifc: ifc_f4f444368c5c6f9fbe56d69fa6d533967dfd3338
+socket: LB_trangate
+files:
+  netlist: [tb.scs]
+simulators:
+- {name: spectre, flags: ["+escchars"]}
+analyze: {entry: analyze/main.py, python: ">=3.6", results: psfascii}
+metrics:
+- {id: output2, unit: unknown, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output (((VDC(\"/A\") - VDC(\"/B\")) / (IDC(\"/V0/PLUS\") - IDC(\"/V1/PLUS\"))) * 2) of the test ZIC_ADC__tb_LB_trangate_1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+- {id: output3, unit: unknown, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output (VDC(\"/B\") / IDC(\"/V0/PLUS\")) of the test ZIC_ADC__tb_LB_trangate_1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+- {id: output4, unit: unknown, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output (VDC(\"/A\") / IDC(\"/V0/PLUS\")) of the test ZIC_ADC__tb_LB_trangate_1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+- {id: output5, unit: A, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output IDC(\"/V0/PLUS\") of the test ZIC_ADC__tb_LB_trangate_1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+- {id: output6, unit: A, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output IDC(\"/V1/PLUS\") of the test ZIC_ADC__tb_LB_trangate_1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+parameters:
+  VA: {description: The design variable VA of the Maestro view, default: 0.45}
+  VB: {description: The design variable VB of the Maestro view, default: 0.5}
+  VNG: {description: The design variable VNG of the Maestro view, default: 0}
+  VNW: {description: The design variable VNW of the Maestro view, default: 1}
+  VPG: {description: The design variable VPG of the Maestro view, default: 1}
+  VPW: {description: The design variable VPW of the Maestro view, default: 0}
+options:
+  temp: {description: Temperature in degrees Celsius, default: 70}

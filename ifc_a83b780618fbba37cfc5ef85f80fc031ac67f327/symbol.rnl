@@ -1,0 +1,46 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L1_clk_src_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l1-clk-src-fv-sym", version="0.1")
+}
+@RNL {
+  $L1_CLK_SRC_FV_BLOCK = @DEFINE-SYMBOL(box=[-6, -6, 22, 10]) {
+    @LINE {(12, -1) (12, 4) (14, 4)};
+    @ARC {(2, 0) (1.4, 0.6) (0.8, 0)};
+    @LINE {(19, 4) (22, 4)};
+    (2, 0) @CIRCLE(radius=2);
+    @LINE {(4, 0) (8, 0)};
+    @LINE {(8, 2) (8, -4) (10, -3) (10, 1) (8, 2)};
+    @LINE {(8, -2) (6, -2) (6, -6)};
+    @LINE {(0, 0) (-6, 0)};
+    @LINE {(10, -1) (16, -1)};
+    @LINE {(-3, 0) (-2, 1) (-2, -1) (-3, 0)};
+    @LINE {(14, 6) (14, 2) (19, 2) (19, 6) (14, 6)};
+    @LINE {(-6, 4) (2, 4) (2, 2)};
+    @LINE {(-6, 6) (9, 6) (9, 1.6)};
+    @LINE {(16, 1) (16, -3) (18, -1)};
+    @LINE {(16, 1) (18, -1)};
+    @LINE {(18, -1) (22, -1)};
+    @LINE {(-6, 8) (16.6, 8) (16.6, 6)};
+    @ARC {(2, 0) (2.5, -0.6) (3.2, -0.2)};
+    (16.6, 3.6) @TEXT("1/64", size=1, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(19, 9);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(15.5, -5);
+    (-6, 0) @PIN(terminal="IREF");
+    (-4.4, 2) @TEXT("IREF", size=1, halign="start", valign="middle");
+    (22, 4) @PIN(terminal="CLK_DIV64");
+    (6, -6) @PIN(terminal="CLK_AUX");
+    (-6, 6) @PIN(terminal="CLK_SEL");
+    (-4.4, 7) @TEXT("CLK\_SEL", size=1, halign="start", valign="middle");
+    (-6, 4) @PIN(terminal="EN_OSC");
+    (-4.4, 5) @TEXT("EN\_OSC", size=1, halign="start", valign="middle");
+    (-6, 8) @PIN(terminal="EN_DIV");
+    (-4.4, 9) @TEXT("EN\_DIV", size=1, halign="start", valign="middle");
+    (-6, -2) @PIN(terminal="VDD");
+    (-4.4, -2) @TEXT("VDD", size=1, halign="start", valign="middle");
+    (-6, -4) @PIN(terminal="GND");
+    (-1.6, -4) @TEXT("GND", size=1, halign="end", valign="middle");
+    (22, -1) @PIN(terminal="CLK_MAIN")
+  };
+  # @SELECT-INSTANCE(model="L1_clk_src_FV", recursive=true) => @SET-SYMBOL(terminals=["CLK_AUX", "CLK_DIV64", "CLK_MAIN", "CLK_SEL", "EN_DIV", "EN_OSC", "GND", "IREF", "VDD"]) $L1_CLK_SRC_FV_BLOCK
+}

@@ -1,0 +1,6 @@
+ifc: ifc_d97faa2da70d5b1a8ff3e657cfb826e3d6eb22df
+subckt: L2_ringosc_stg_V1
+form: transistor
+process: tsmc28
+files:
+  netlist: [L2_ringosc_stg_V1.scs]

@@ -1,0 +1,5 @@
+ifc: ifc_99c5bd86d6627ba0257c31203b814df186c410fe
+subckt: L2_digital_part_FV_pins
+form: va
+files:
+  netlist: [L2_digital_part_FV_pins.scs, L2_digital_part_FV.va]

@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: L2_digital_part_FV from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/L2_digital_part_FV (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_99c5bd86d6627ba0257c31203b814df186c410fe
+  - ckt_ff3b3d0214ec11020192d9c002c34cc4f10eef6b
+  file:
+  - {file: zic-adc-devices.scs, sha256: d0692bf2705c79553d4dc5d0cc1225b26a61de74000fee23982d91d2ecc22a69}

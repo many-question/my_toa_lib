@@ -1,0 +1,50 @@
+ifc: ifc_703df159d21cb0184772487924ec947c6f4a0529
+socket: L1_ADC_core_FV
+probes:
+- {name: VCAPP, description: "The net VCAPP of the block measured, as the test names it"}
+- {name: VCAPN, description: "The net VCAPN of the block measured, as the test names it"}
+- {name: I2_VCMPP, description: "The net I2.VCMPP of the block measured, as the test names it"}
+- {name: I2_VCMPN, description: "The net I2.VCMPN of the block measured, as the test names it"}
+- {name: I2_VINTP, description: "The net I2.VINTP of the block measured, as the test names it"}
+- {name: I2_VINTN, description: "The net I2.VINTN of the block measured, as the test names it"}
+- {name: CMP_CLK, description: "The net CMP_CLK of the block measured, as the test names it"}
+- {name: CMP_DOUT, description: "The net CMP_DOUT of the block measured, as the test names it"}
+- {name: COM_RST, description: "The net COM_RST of the block measured, as the test names it"}
+- {name: FIR_DIN, description: "The net FIR_DIN of the block measured, as the test names it"}
+- {name: FIR_SHIFT, description: "The net FIR_SHIFT of the block measured, as the test names it"}
+- {name: LF_SI, description: "The net LF_SI of the block measured, as the test names it"}
+- {name: LF_SO, description: "The net LF_SO of the block measured, as the test names it"}
+- {name: LF_CON, description: "The net LF_CON of the block measured, as the test names it"}
+- {name: LF_RINT, description: "The net LF_RINT of the block measured, as the test names it"}
+- {name: DAC_RLST, description: "The net DAC_RLST of the block measured, as the test names it"}
+- {name: DAC_LOOP, description: "The net DAC_LOOP of the block measured, as the test names it"}
+- {name: DAC_SHIFT, description: "The net DAC_SHIFT of the block measured, as the test names it"}
+- {name: DAC_SET, description: "The net DAC_SET of the block measured, as the test names it"}
+- {name: SAM_CONV, description: "The net SAM_CONV of the block measured, as the test names it"}
+- {name: SAM_RST, description: "The net SAM_RST of the block measured, as the test names it"}
+- {name: COM_CHOP, description: "The net COM_CHOP of the block measured, as the test names it"}
+- {name: CMP_CHOP, description: "The net CMP_CHOP of the block measured, as the test names it"}
+- {name: I1_DFIR_3, description: "The net I1.DFIR_3 of the block measured, as the test names it"}
+- {name: I1_DFIR_2, description: "The net I1.DFIR_2 of the block measured, as the test names it"}
+- {name: I1_DFIR_1, description: "The net I1.DFIR_1 of the block measured, as the test names it"}
+- {name: I1_DFIR_0, description: "The net I1.DFIR_0 of the block measured, as the test names it"}
+files:
+  netlist: [tb.scs]
+simulators:
+- {name: spectre, flags: ["+escchars"]}
+analyze: {entry: analyze/main.py, python: ">=3.6", results: psfascii}
+metrics:
+- {id: output52, unit: V, better: none, tolerance: {rel: 1.0e-3}, description: "The ADE output value(VT(\"/DOUT\") 2.2e-05 ?extrapolate nil) of the test ZIC_ADC:_tb_L1_ADC_core_FV:1. Its id and unit and tolerance are defaults of toa-virtuoso, not given by the designer."}
+parameters:
+  ID: {description: The design variable ID of the Maestro view, default: 0}
+  Ain: {description: The design variable Ain of the Maestro view, default: 0.9}
+  Fclk: {description: The design variable Fclk of the Maestro view, default: 800000000}
+  Fin: {description: The design variable Fin of the Maestro view, default: 1000}
+  Phin: {description: The design variable Phin of the Maestro view, default: ID/16*360}
+  Rs: {description: The design variable Rs of the Maestro view, default: 50}
+  Vcmin: {description: The design variable Vcmin of the Maestro view, default: 0.5}
+  Vdd: {description: The design variable Vdd of the Maestro view, default: 1}
+  Vosin: {description: The design variable Vosin of the Maestro view, default: 0}
+  Vref: {description: The design variable Vref of the Maestro view, default: 1}
+options:
+  temp: {description: Temperature in degrees Celsius, default: 27}

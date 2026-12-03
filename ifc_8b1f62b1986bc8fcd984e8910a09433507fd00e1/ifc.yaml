@@ -1,0 +1,10 @@
+module: lb-tff-dual
+pins:
+- {name: CK}
+- {name: GND}
+- {name: Q}
+- {name: RB}
+- {name: VDD}
+- {name: EN}
+- {name: NT}
+- {name: XNR}

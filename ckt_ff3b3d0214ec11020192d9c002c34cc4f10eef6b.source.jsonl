@@ -1,0 +1,3 @@
+{"toa": "source/2"}
+{"object": "ckt_ff3b3d0214ec11020192d9c002c34cc4f10eef6b", "label": "lb-tff-dual/lb-tff-dual.g1", "dependencies": ["ifc_8b1f62b1986bc8fcd984e8910a09433507fd00e1"], "license": "CC-BY-4.0 AND CC0-1.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ckt_ff3b3d0214ec11020192d9c002c34cc4f10eef6b"}]}
+{"object": "ifc_8b1f62b1986bc8fcd984e8910a09433507fd00e1", "license": "CC-BY-4.0", "sources": [{"git": "https://github.com/many-question/my_toa_lib.git", "path": "ifc_8b1f62b1986bc8fcd984e8910a09433507fd00e1"}]}

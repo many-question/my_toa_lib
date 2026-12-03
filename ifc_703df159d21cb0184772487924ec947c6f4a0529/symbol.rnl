@@ -1,0 +1,100 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L1_ADC_core_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l1-adc-core-fv-sym", version="0.1")
+}
+@RNL {
+  $L1_ADC_CORE_FV_BLOCK = @DEFINE-SYMBOL(box=[0, -22, 38, 11]) {
+    @LINE {(0, -2) (7, -2)};
+    @LINE {(0, -10) (7, -10)};
+    @LINE {(16, -22) (16, -14)};
+    @LINE {(16, -19) (15, -18)};
+    @LINE {(38, -8) (34, -8)};
+    @LINE {(38, -10) (34, -10)};
+    @LINE {(28, -22) (28, -14)};
+    @LINE {(38, -4) (34, -4)};
+    @LINE {(0, 2) (7, 2)};
+    @LINE {(16, 11) (16, 2)};
+    @LINE {(22, -22) (22, -14)};
+    @LINE {(16, -19) (17, -18)};
+    @LINE {(3, -6) (11, 2) (34, 2) (34, -14) (11, -14) (3, -6)};
+    @LINE {(14, 11) (14, 2)};
+    @LINE {(20, 11) (20, 2)};
+    @LINE {(7, 2) (9, 0)};
+    @LINE {(0, -14) (7, -14)};
+    @LINE {(7, -14) (9, -12)};
+    @LINE {(18, 11) (18, 2)};
+    @LINE {(38, -6) (34, -6)};
+    @LINE {(22, 11) (22, 2)};
+    @LINE {(24, 11) (24, 2)};
+    @LINE {(26, -22) (26, -14)};
+    @LINE {(24, -22) (24, -14)};
+    @LINE {(38, -2) (34, -2)};
+    @LINE {(38, 8) (36, 8)};
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(31, 4);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(15, -6);
+    (0, -2) @PIN(terminal="VINP");
+    (0.6, -1) @TEXT("VINP", size=1, halign="start", valign="middle");
+    (0, -10) @PIN(terminal="VINN");
+    (0.6, -9) @TEXT("VINN", size=1, halign="start", valign="middle");
+    (22, -22) @PIN(terminal="GND_ANA");
+    (21, -13.6) @TEXT("GND\_ANA", size=1, halign="end", valign="middle", rotate=90);
+    (38, 14) @PIN(terminal="CF_ROT");
+    (37.4, 14) @TEXT("CF\_ROT", size=1, halign="end", valign="middle");
+    (38, -8) @PIN(terminal="CLK_SAM");
+    (33.4, -8) @TEXT("CLK\_SAM", size=1, halign="end", valign="middle");
+    (38, -10) @PIN(terminal="CLK_HS");
+    (33.4, -10) @TEXT("CLK\_HS", size=1, halign="end", valign="middle");
+    (38, -4) @PIN(terminal=["DOUT_F_13", "DOUT_F_12", "DOUT_F_11", "DOUT_F_10", "DOUT_F_9", "DOUT_F_8", "DOUT_F_7", "DOUT_F_6", "DOUT_F_5", "DOUT_F_4", "DOUT_F_3", "DOUT_F_2", "DOUT_F_1", "DOUT_F_0"]);
+    (33.4, -4) @TEXT("DOUT\_F<13:0>", size=1, halign="end", valign="middle");
+    (38, -2) @PIN(terminal=["DOUT_C_13", "DOUT_C_12", "DOUT_C_11", "DOUT_C_10", "DOUT_C_9", "DOUT_C_8", "DOUT_C_7", "DOUT_C_6", "DOUT_C_5", "DOUT_C_4", "DOUT_C_3", "DOUT_C_2", "DOUT_C_1", "DOUT_C_0"]);
+    (33.4, -2) @TEXT("DOUT\_C<13:0>", size=1, halign="end", valign="middle");
+    (24, 11) @PIN(terminal="VDD_DIG3");
+    (23.6, 2.6) @TEXT("VDD\_DIG3", size=1, halign="start", valign="baseline", rotate=90);
+    (16, 11) @PIN(terminal="VDD_ANA");
+    (15.6, 2.6) @TEXT("VDD\_ANA", size=1, halign="start", valign="baseline", rotate=90);
+    (16, -22) @PIN(terminal="IB_GM");
+    (15, -16.6) @TEXT("IB\_GM", size=1, halign="end", valign="middle", rotate=90);
+    (38, -6) @PIN(terminal="RDY");
+    (33.4, -6) @TEXT("RDY", size=1, halign="end", valign="middle");
+    (38, 30) @PIN(terminal=["CF_PROB_2", "CF_PROB_1", "CF_PROB_0"]);
+    (37.4, 30) @TEXT("CF\_PROB<2:0>", size=1, halign="end", valign="middle");
+    (0, -14) @PIN(terminal="VREFN1");
+    (5.4, -13) @TEXT("VREFN1", size=1, halign="end", valign="middle");
+    (22, 11) @PIN(terminal="VDD_DIG2");
+    (21.6, 2.6) @TEXT("VDD\_DIG2", size=1, halign="start", valign="baseline", rotate=90);
+    (38, 28) @PIN(terminal=["CF_OSR_2", "CF_OSR_1", "CF_OSR_0"]);
+    (37.4, 28) @TEXT("CF\_OSR<2:0>", size=1, halign="end", valign="middle");
+    (18, 11) @PIN(terminal="VREFP2");
+    (17.6, 2.6) @TEXT("VREFP2", size=1, halign="start", valign="baseline", rotate=90);
+    (14, 11) @PIN(terminal="VDD_AMP");
+    (13.6, 2.6) @TEXT("VDD\_AMP", size=1, halign="start", valign="baseline", rotate=90);
+    (20, 11) @PIN(terminal="VDD_DIG1");
+    (19.6, 2.6) @TEXT("VDD\_DIG1", size=1, halign="start", valign="baseline", rotate=90);
+    (38, 16) @PIN(terminal="CF_MCLK");
+    (37.4, 16) @TEXT("CF\_MCLK", size=1, halign="end", valign="middle");
+    (38, 18) @PIN(terminal=["CF_GAP_1", "CF_GAP_0"]);
+    (37.4, 18) @TEXT("CF\_GAP<1:0>", size=1, halign="end", valign="middle");
+    (38, 20) @PIN(terminal=["CF_DSI_1", "CF_DSI_0"]);
+    (37.4, 20) @TEXT("CF\_DSI<1:0>", size=1, halign="end", valign="middle");
+    (38, 22) @PIN(terminal=["CF_DFIR_1", "CF_DFIR_0"]);
+    (37.4, 22) @TEXT("CF\_DFIR<1:0>", size=1, halign="end", valign="middle");
+    (38, 24) @PIN(terminal=["CF_DDAC_1", "CF_DDAC_0"]);
+    (37.4, 24) @TEXT("CF\_DDAC<1:0>", size=1, halign="end", valign="middle");
+    (38, 26) @PIN(terminal=["CF_CHOP_2", "CF_CHOP_1", "CF_CHOP_0"]);
+    (37.4, 26) @TEXT("CF\_CHOP<2:0>", size=1, halign="end", valign="middle");
+    (0, 2) @PIN(terminal="VREFP1");
+    (5.4, 3) @TEXT("VREFP1", size=1, halign="end", valign="middle");
+    (38, 12) @PIN(terminal="CF_REFSTB");
+    (37.4, 12) @TEXT("CF\_REFSTB", size=1, halign="end", valign="middle");
+    (24, -22) @PIN(terminal="GND_DIG1");
+    (23, -13.6) @TEXT("GND\_DIG1", size=1, halign="end", valign="middle", rotate=90);
+    (26, -22) @PIN(terminal="GND_DIG2");
+    (25, -13.6) @TEXT("GND\_DIG2", size=1, halign="end", valign="middle", rotate=90);
+    (28, -22) @PIN(terminal="GND_DIG3");
+    (27, -13.6) @TEXT("GND\_DIG3", size=1, halign="end", valign="middle", rotate=90);
+    (38, 8) @PIN(terminal="PROB");
+    (35.4, 8) @TEXT("PROB", size=1, halign="end", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L1_ADC_core_FV", recursive=true) => @SET-SYMBOL(terminals=["CF_CHOP_2", "CF_CHOP_1", "CF_CHOP_0", "CF_DDAC_1", "CF_DDAC_0", "CF_DFIR_1", "CF_DFIR_0", "CF_DSI_1", "CF_DSI_0", "CF_GAP_1", "CF_GAP_0", "CF_MCLK", "CF_OSR_2", "CF_OSR_1", "CF_OSR_0", "CF_PROB_2", "CF_PROB_1", "CF_PROB_0", "CF_REFSTB", "CF_ROT", "CLK_HS", "CLK_SAM", "DOUT_C_13", "DOUT_C_12", "DOUT_C_11", "DOUT_C_10", "DOUT_C_9", "DOUT_C_8", "DOUT_C_7", "DOUT_C_6", "DOUT_C_5", "DOUT_C_4", "DOUT_C_3", "DOUT_C_2", "DOUT_C_1", "DOUT_C_0", "DOUT_F_13", "DOUT_F_12", "DOUT_F_11", "DOUT_F_10", "DOUT_F_9", "DOUT_F_8", "DOUT_F_7", "DOUT_F_6", "DOUT_F_5", "DOUT_F_4", "DOUT_F_3", "DOUT_F_2", "DOUT_F_1", "DOUT_F_0", "GND_ANA", "GND_DIG1", "GND_DIG2", "GND_DIG3", "IB_GM", "PROB", "RDY", "VDD_AMP", "VDD_ANA", "VDD_DIG1", "VDD_DIG2", "VDD_DIG3", "VINN", "VINP", "VREFN1", "VREFP1", "VREFP2"]) $L1_ADC_CORE_FV_BLOCK
+}

@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: LB_trangate_hvt from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/LB_trangate_hvt (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_a2e9b47afccf9908eba4d7522be358c8745cbdf5
+  file:
+  - {file: zic-adc-devices.scs, sha256: d0692bf2705c79553d4dc5d0cc1225b26a61de74000fee23982d91d2ecc22a69}

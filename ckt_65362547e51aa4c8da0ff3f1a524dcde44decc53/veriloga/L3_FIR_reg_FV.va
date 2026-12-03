@@ -1,0 +1,59 @@
+// VerilogA for ZIC_ADC, L3_FIR_reg_V1, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module L3_FIR_reg_FV(DOUT, GND, VDD, CLK, DIN, RST);
+
+output [3:0] DOUT;
+electrical [3:0] DOUT;
+inout GND;
+electrical GND;
+inout VDD;
+electrical VDD;
+input CLK;
+electrical CLK;
+input DIN;
+electrical DIN;
+input RST;
+electrical RST;
+
+parameter real tr = 50p;
+
+real vth,vh,vl;
+integer d0,d1,d2,d3;
+
+
+analog begin
+
+	@(initial_step) begin
+	
+		vh = V(VDD);
+		vl = V(GND);
+		vth = (vh+vl)/2;
+
+	end
+
+	@(cross(V(RST)-vth,+1)) begin
+		d0 = 0;
+		d1 = 0;
+		d2 = 0;
+		d3 = 0;
+	end
+
+	@(cross(V(CLK)-vth,+1)) begin
+		d0 = d1;
+		d1 = d2;
+		d2 = d3;
+		d3 = V(DIN) > vth;
+	end
+
+	V(DOUT[0]) <+ transition(d0 ? vh : vl, 0, tr);
+	V(DOUT[1]) <+ transition(d1 ? vh : vl, 0, tr);
+	V(DOUT[2]) <+ transition(d2 ? vh : vl, 0, tr);
+	V(DOUT[3]) <+ transition(d3 ? vh : vl, 0, tr);
+
+end
+
+
+endmodule

@@ -1,0 +1,12 @@
+ifc: ifc_22f4f3ac81a05c82edf3bcab3db6a1a102fb6c99
+subckt: L2_passive_part_FV
+form: gates
+process: tsmc28
+files:
+  netlist: [L2_passive_part_FV.scs]
+uses:
+  L3_bs_swi_FV: ckt_5b3eb2752b175bc73127dec23a7f371678ed647c
+  L3_cap_array_FV: ckt_bccac004070b6c446adcc12ceee630feb74e2e42
+  L3_dac_swi_FV: ckt_521e554979ae0c9432917136264e7b9d8253de80
+  L3_ref_stb_FV: ckt_4f6c0a2081ff739a20ea2a9f726cbde1db060401
+  LB_dff_light: ckt_1323385e035f6e79250e0cd0ba1ba5244906bdcf

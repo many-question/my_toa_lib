@@ -1,0 +1,97 @@
+// The test ZIC_ADC__tb_LB_trangate_1 of the Maestro view ZIC_ADC/_tb_LB_trangate, exported by toa-virtuoso: the testbench of the module lb-trangate.
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @USE-PACKAGE(name="lb-trangate-sym", version="0.1")
+// }
+simulator lang=spectre
+global 0
+I0 (A B NG NW PG PW) LB_trangate
+V5 (PW 0) vsource dc=VPW type=dc
+V4 (NW 0) vsource dc=VNW type=dc
+V3 (NG 0) vsource dc=VNG type=dc
+V2 (PG 0) vsource dc=VPG type=dc
+V1 (B 0) vsource dc=VB type=dc
+V0 (A 0) vsource dc=VA type=dc
+// @RNL(author="rnl-virtuoso") {
+//   #"V4" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V4" @PLACE(8, -2) => @ORIENT("R0");
+//   #"V3" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V3" @PLACE(-4, -2) => @ORIENT("R0");
+//   #"V5" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V5" @PLACE(2, -2) => @ORIENT("R0");
+//   #"I0" @PLACE(-11, 16) => @ORIENT("R0");
+//   #"V2" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V2" @PLACE(-10, -2) => @ORIENT("R0");
+//   #"V1" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V1" @PLACE(-16, -2) => @ORIENT("R0");
+//   #"V0" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V0" @PLACE(-22, -2) => @ORIENT("R0");
+//   %marker_0 = $GROUND @ATTACH &"0" => @PLACE(2, -7) => @ORIENT("R0");
+//   %marker_1 = $GROUND @ATTACH &"0" => @PLACE(-10, -7) => @ORIENT("R0");
+//   %marker_2 = $GROUND @ATTACH &"0" => @PLACE(8, -7) => @ORIENT("R0");
+//   %marker_8 = $GROUND @ATTACH &"0" => @PLACE(-22, -7) => @ORIENT("R0");
+//   %marker_10 = $GROUND @ATTACH &"0" => @PLACE(-16, -7) => @ORIENT("R0");
+//   %marker_11 = $GROUND @ATTACH &"0" => @PLACE(-4, -7) => @ORIENT("R0");
+//   %wire_0 = &"0" @WIRE(mode="straight") {%marker_0::pin #"V5":2};
+//   %wire_1 = &"0" @WIRE(mode="straight") {%marker_2::pin #"V4":2};
+//   %wire_2 = &"0" @WIRE(mode="straight") {%marker_11::pin #"V3":2};
+//   %wire_3 = &"0" @WIRE(mode="straight") {%marker_1::pin #"V2":2};
+//   %wire_4 = &"0" @WIRE(mode="straight") {%marker_10::pin #"V1":2};
+//   %wire_5 = &"0" @WIRE(mode="straight") {%marker_8::pin #"V0":2};
+//   %p0 = (-22, 5);
+//   %wire_6 = &"A" @WIRE(mode="straight") {#"V0":1 %p0};
+//   %p1 = (-15, 16);
+//   %wire_7 = &"A" @WIRE(mode="straight") {%p1 #"I0":1};
+//   %wire_7 @TEXT("A", size=1, halign="end", valign="baseline") => @PLACE(-12.4, 16.7);
+//   %wire_6 @TEXT("A", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-22.7, 4);
+//   %p2 = (-16, 5);
+//   %wire_8 = &"B" @WIRE(mode="straight") {#"V1":1 %p2};
+//   %p3 = (-1, 16);
+//   %wire_9 = &"B" @WIRE(mode="straight") {#"I0":2 %p3};
+//   %wire_9 @TEXT("B", size=1, halign="start", valign="baseline") => @PLACE(-3.6, 16.7);
+//   %wire_8 @TEXT("B", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-16.7, 4);
+//   %p4 = (8, 5);
+//   %wire_10 = &"NW" @WIRE(mode="straight") {#"V4":1 %p4};
+//   %p5 = (-1, 14);
+//   %wire_11 = &"NW" @WIRE(mode="straight") {#"I0":4 %p5};
+//   %wire_11 @TEXT("NW", size=1, halign="start", valign="baseline") => @PLACE(-3.6, 14.7);
+//   %wire_10 @TEXT("NW", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(7.3, 4);
+//   %p6 = (2, 5);
+//   %wire_12 = &"PW" @WIRE(mode="straight") {#"V5":1 %p6};
+//   %p7 = (-15, 14);
+//   %wire_13 = &"PW" @WIRE(mode="straight") {%p7 #"I0":6};
+//   %wire_13 @TEXT("PW", size=1, halign="start", valign="baseline") => @PLACE(-14.3, 14.7);
+//   %wire_12 @TEXT("PW", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(1.3, 4);
+//   %p8 = (-4, 5);
+//   %wire_14 = &"NG" @WIRE(mode="straight") {#"V3":1 %p8};
+//   %p9 = (-1, 18);
+//   %wire_15 = &"NG" @WIRE(mode="straight") {#"I0":3 %p9};
+//   %wire_15 @TEXT("NG", size=1, halign="end", valign="baseline") => @PLACE(-1.4, 18.7);
+//   %wire_14 @TEXT("NG", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-4.7, 4);
+//   %p10 = (-10, 5);
+//   %wire_16 = &"PG" @WIRE(mode="straight") {#"V2":1 %p10};
+//   %p11 = (-15, 18);
+//   %wire_17 = &"PG" @WIRE(mode="straight") {%p11 #"I0":5};
+//   %wire_17 @TEXT("PG", size=1, halign="end", valign="baseline") => @PLACE(-12.4, 18.7);
+//   %wire_16 @TEXT("PG", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-10.7, 4)
+// }
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12  tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 \
+    rforce=1 maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+     checklimitdest=psf 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+dc dc param=VA start=0 stop=1 lin=100 oppoint=rawfile maxiters=150 \
+    maxsteps=10000 annotate=status
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save V0:p V1:p 
+saveOptions options save=allpub

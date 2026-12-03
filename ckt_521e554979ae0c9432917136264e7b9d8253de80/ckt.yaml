@@ -1,0 +1,6 @@
+ifc: ifc_ac9a670104127c8a5b529a19314cb6eaaff5ec9a
+subckt: L3_dac_swi_FV
+form: transistor
+process: tsmc28
+files:
+  netlist: [L3_dac_swi_FV.scs]

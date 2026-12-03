@@ -1,0 +1,6 @@
+ifc: ifc_0e81702867cbc52b704ce29a64170ad41057613c
+subckt: LB_pwr_swi
+form: mixed
+process: tsmc28
+files:
+  netlist: [LB_pwr_swi.scs]

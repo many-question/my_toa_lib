@@ -1,0 +1,89 @@
+// RNL cell ZIC_ADC/LB_gnd_swi
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @DEVICE(model="nch*", terminals=["d", "g", "s", "b"], type="nmos")
+// }
+subckt LB_gnd_swi GNDM GNDS ON VDD
+    M0 (GNDS net1 GNDM GNDM) nch_mac l=100n w=10u multi=12 nf=10 sd=120.0n \
+        ad=6e-13 as=6.7e-13 pd=11.2u ps=13.34u nrd=0.036607 nrs=0.036607 \
+        sa=551.022n sb=551.022n sa1=212.829n sa2=458.86n sa3=727.268n \
+        sa4=476.12n sb1=212.829n sb2=458.86n sb3=727.268n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=191.293n sapb=215.014n \
+        spba=162.129n spba1=166.371n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    I0 (ON net1 VDD GNDM) BUFFD4BWP40P140HVT
+// @RNL(author="rnl-virtuoso") {
+//   %symbol_0 = @DEFINE-SYMBOL(box=[-0.1, -2.8, 3.8, 2.8]) {
+//     @LINE {(2, 1.5) (4, 1.5) (4, 3)};
+//     @LINE {(2, -1.5) (2, 1.5)};
+//     @LINE {(3, -1) (4, -1.5) (3, -2)};
+//     @LINE {(0, 0) (1.5, 0)};
+//     @LINE {(1.5, 1.5) (1.5, -1.5)};
+//     @LINE {(2, -1.5) (4, -1.5) (4, -3)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="baseline", key="name") => @PLACE(5, 3.5);
+//     ? @TEXT("${model}", size=0.8, halign="end", valign="baseline", key="model") => @PLACE(3.2, 3.2);
+//     (4, -1) @PIN(terminal=4);
+//     (4, -3) @PIN(terminal=3);
+//     (4, 3) @PIN(terminal=1);
+//     (0, 0) @PIN(terminal=2)
+//   };
+//   #"M0" @SET-SYMBOL %symbol_0;
+//   #"M0" @PLACE(1, 9) => @ORIENT("R270");
+//   %symbol_1 = @DEFINE-SYMBOL(box=[-11, -4, -4, 2]) {
+//     @LINE {(-8, 2) (-8, 0.3)};
+//     @LINE {(-6, -1) (-4, -1)};
+//     @LINE {(-8, -4) (-8, -2.4)};
+//     @LINE {(-9, 1) (-9, -3)};
+//     @LINE {(-9, 1) (-6, -1)};
+//     @LINE {(-9, -3) (-6, -1)};
+//     @LINE {(-11, -1) (-9, -1)};
+//     ? @TEXT("${model}", size=0.4, halign="end", valign="baseline", key="model") => @PLACE(-4, -4);
+//     ? @TEXT("${name}", size=0.4, halign="end", valign="top", key="name") => @PLACE(-4, 2);
+//     (-8, 2) @PIN(terminal=3);
+//     (-7.1, 2) @TEXT("VDD", size=0.4, halign="start", valign="middle");
+//     (-8, -4) @PIN(terminal=4);
+//     (-7.1, -4) @TEXT("VSS", size=0.4, halign="start", valign="middle");
+//     (-4, -1) @PIN(terminal=2);
+//     (-6.4, -1) @TEXT("Z", size=0.4, halign="end", valign="middle");
+//     (-11, -1) @PIN(terminal=1);
+//     (-8.8, -1) @TEXT("I", size=0.4, halign="start", valign="middle")
+//   };
+//   #"I0" @SET-SYMBOL %symbol_1;
+//   #"I0" @PLACE(1, 14) => @ORIENT("R0");
+//   %port_0 = $IO_PORT @ATTACH &"VDD" => @PLACE(-16, 21) => @ORIENT("R0");
+//   %port_1 = $IO_PORT @ATTACH &"GNDS" => @PLACE(10, 5) => @ORIENT("MY");
+//   %input_port_symbol = @DEFINE-SYMBOL(box=[-2, -1, 0, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(-2, -0.9) (-2, 0.9) (-0.9, 0.9) (0, 0) (-0.9, -0.9) (-2, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="right");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(-1, 1.6)
+//     };
+//   %port_2 = $IO_PORT @ATTACH &"ON" => @PLACE(-16, 13) => @ORIENT("R0");
+//   %port_2 @SET-SYMBOL %input_port_symbol;
+//   %port_2 @TEXT("ON", key="netname");
+//   %port_3 = $IO_PORT @ATTACH &"GNDM" => @PLACE(-16, 5) => @ORIENT("R0");
+//   %p0 = (-7, 5);
+//   %wire_0 = &"GNDM" @WIRE(mode="straight") {%p0 #"I0":4};
+//   %p1 = (-18, 5);
+//   %wire_1 = &"GNDM" @WIRE(mode="straight") {%p1 %port_3::pin %p0};
+//   %p2 = (0, 3);
+//   %wire_2 = &"GNDM" @WIRE(mode="straight") {%p2 #"M0":4};
+//   %p3 = (-2, 3);
+//   %wire_3 = &"GNDM" @WIRE(mode="straight") {%p3 %p2};
+//   %wire_4 = &"GNDM" @WIRE(mode="straight") {%p0 #"M0":3};
+//   %wire_5 = &"GNDM" @WIRE(mode="straight") {%p3 #"M0":3};
+//   %p4 = (1, 13);
+//   %wire_6 = &"net1" @WIRE(mode="straight") {#"I0":2 %p4};
+//   %wire_7 = &"net1" @WIRE(mode="straight") {#"M0":2 %p4};
+//   %p5 = (-17, 13);
+//   %wire_8 = &"ON" @WIRE(mode="straight") {%p5 %port_2::pin #"I0":1};
+//   %wire_9 = &"GNDS" @WIRE(mode="straight") {#"M0":1 %port_1::pin};
+//   %p6 = (-7, 21);
+//   %wire_10 = &"VDD" @WIRE(mode="straight") {%port_0::pin %p6};
+//   %wire_11 = &"VDD" @WIRE(mode="straight") {#"I0":3 %p6};
+//   $JUNCTION @ATTACH %p0 => @PLACE(-7, 5)
+// }
+ends LB_gnd_swi

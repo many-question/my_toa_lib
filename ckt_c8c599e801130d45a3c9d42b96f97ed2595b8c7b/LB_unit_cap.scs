@@ -1,0 +1,25 @@
+// RNL cell ZIC_ADC/LB_unit_cap
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl")
+// }
+subckt LB_unit_cap BOT TOP
+    C1 (TOP BOT) capacitor c=12.5f
+// @RNL(author="rnl-virtuoso") {
+//   #"C1" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C1" @PLACE(-16, -3) => @ORIENT("R0");
+//   %port_0 = $IO_PORT @ATTACH &"TOP" => @PLACE(-22, 4) => @ORIENT("R0");
+//   %port_1 = $IO_PORT @ATTACH &"BOT" => @PLACE(-22, -10) => @ORIENT("R0");
+//   %p0 = (-21, -10);
+//   %p1 = (-16, -10);
+//   %wire_0 = &"BOT" @WIRE(mode="straight") {%p0 %p1};
+//   %wire_1 = &"BOT" @WIRE(mode="straight") {%p1 #"C1":2};
+//   %p2 = (-24, 4);
+//   %p3 = (-16, 4);
+//   %wire_2 = &"TOP" @WIRE(mode="straight") {%p2 %port_0::pin %p3};
+//   %wire_3 = &"TOP" @WIRE(mode="straight") {#"C1":1 %p3}
+// }
+ends LB_unit_cap

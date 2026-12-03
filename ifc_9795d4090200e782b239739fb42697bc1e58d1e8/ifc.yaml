@@ -1,0 +1,9 @@
+module: l3-comparator-fv
+pins:
+- {name: CLK}
+- {name: DOUTN}
+- {name: DOUTP}
+- {name: GND}
+- {name: VDD}
+- {name: VINN}
+- {name: VINP}

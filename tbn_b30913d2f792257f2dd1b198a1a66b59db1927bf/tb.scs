@@ -1,0 +1,129 @@
+// The test ZIC_ADC__tb_L3_comparator_1 of the Maestro view ZIC_ADC/_tb_L3_comparator, exported by toa-virtuoso: the testbench of the module l3-comparator-fv.
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @USE-PACKAGE(name="l3-comparator-fv-sym", version="0.1")
+// }
+simulator lang=spectre
+global 0
+I0 (CLK DOUTN DOUTP 0 VDD VGN VGP) L3_comparator_FV
+V3 (VINN 0) vsource dc=Vcm-Vin/2 type=dc
+V2 (VINP 0) vsource dc=Vcm+Vin/2 type=dc
+V0 (VDD 0) vsource dc=Vdd type=dc
+C3 (DOUTP 0) capacitor c=1f
+C2 (VGN 0) capacitor c=2p
+C1 (VGP 0) capacitor c=2p
+C0 (DOUTN 0) capacitor c=1f
+R1 (VINN VGN) resistor r=1G*VINOPEN isnoisy=no
+R0 (VINP VGP) resistor r=1G*VINOPEN isnoisy=no
+V1 (CLK 0) vsource type=pulse val0=0 val1=1 period=1.25n delay=625.000p \
+        rise=50p fall=50p
+// @RNL(author="rnl-virtuoso") {
+//   #"C1" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C1" @PLACE(-20, -12) => @ORIENT("R0");
+//   #"C0" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C0" @PLACE(20, -7) => @ORIENT("R0");
+//   #"C3" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C3" @PLACE(26, -3) => @ORIENT("R0");
+//   #"V3" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V3" @PLACE(-49, -3) => @ORIENT("R0");
+//   #"I0" @PLACE(-12, 0) => @ORIENT("R0");
+//   #"V2" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V2" @PLACE(-55, -3) => @ORIENT("R0");
+//   #"V1" @SET-SYMBOL(terminals=["p", "n"]) $VPULSE;
+//   #"V1" @PLACE(-61, -3) => @ORIENT("R0");
+//   #"R0" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R0" @PLACE(-27, 0) => @ORIENT("R90");
+//   #"C2" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C2" @PLACE(-16, -12) => @ORIENT("R0");
+//   #"R1" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R1" @PLACE(-27, -4) => @ORIENT("R90");
+//   #"V0" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V0" @PLACE(-67, -3) => @ORIENT("R0");
+//   %marker_0 = $GROUND @ATTACH &"0" => @PLACE(20, -15) => @ORIENT("R0");
+//   %marker_1 = $GROUND @ATTACH &"0" => @PLACE(26, -11) => @ORIENT("R0");
+//   %marker_4 = $GROUND @ATTACH &"0" => @PLACE(-61, -8) => @ORIENT("R0");
+//   %marker_5 = $GROUND @ATTACH &"0" => @PLACE(-20, -17) => @ORIENT("R0");
+//   %marker_7 = $GROUND @ATTACH &"0" => @PLACE(-49, -8) => @ORIENT("R0");
+//   %marker_8 = $GROUND @ATTACH &"0" => @PLACE(-16, -17) => @ORIENT("R0");
+//   %marker_12 = $GROUND @ATTACH &"0" => @PLACE(-67, -8) => @ORIENT("R0");
+//   %marker_15 = $GROUND @ATTACH &"0" => @PLACE(-6, -13) => @ORIENT("R0");
+//   %marker_16 = $GROUND @ATTACH &"0" => @PLACE(-55, -8) => @ORIENT("R0");
+//   %wire_0 = &"DOUTN" @WIRE(mode="straight") {#"I0":2 #"C0":1};
+//   %wire_0 @TEXT("DOUTN", size=1, halign="middle", valign="baseline") => @PLACE(12, -3.3);
+//   %wire_1 = &"DOUTP" @WIRE(mode="straight") {#"I0":3 #"C3":1};
+//   %wire_1 @TEXT("DOUTP", size=1, halign="middle", valign="baseline") => @PLACE(12, 0.7);
+//   %p0 = (-16, -4);
+//   %wire_2 = &"VGN" @WIRE(mode="straight") {#"C2":1 %p0};
+//   %wire_3 = &"VGN" @WIRE(mode="straight") {%p0 #"I0":6};
+//   %wire_4 = &"VGN" @WIRE(mode="straight") {#"R1":2 %p0};
+//   %wire_3 @TEXT("VGN", size=1, halign="middle", valign="baseline") => @PLACE(-14, -3.3);
+//   %p1 = (-20, 0);
+//   %wire_5 = &"VGP" @WIRE(mode="straight") {#"R0":2 %p1};
+//   %wire_6 = &"VGP" @WIRE(mode="straight") {#"C1":1 %p1};
+//   %wire_7 = &"VGP" @WIRE(mode="straight") {%p1 #"I0":7};
+//   %wire_7 @TEXT("VGP", size=1, halign="middle", valign="baseline") => @PLACE(-14, 0.7);
+//   %wire_8 = &"0" @WIRE(mode="straight") {%marker_8::pin #"C2":2};
+//   %wire_9 = &"0" @WIRE(mode="straight") {%marker_0::pin #"C0":2};
+//   %wire_10 = &"0" @WIRE(mode="straight") {%marker_1::pin #"C3":2};
+//   %wire_11 = &"0" @WIRE(mode="straight") {%marker_5::pin #"C1":2};
+//   %wire_12 = &"0" @WIRE(mode="straight") {%marker_7::pin #"V3":2};
+//   %wire_13 = &"0" @WIRE(mode="straight") {%marker_16::pin #"V2":2};
+//   %wire_14 = &"0" @WIRE(mode="straight") {%marker_4::pin #"V1":2};
+//   %wire_15 = &"0" @WIRE(mode="straight") {%marker_15::pin #"I0":4};
+//   %wire_16 = &"0" @WIRE(mode="straight") {%marker_12::pin #"V0":2};
+//   %p2 = (-36, 0);
+//   %wire_17 = &"VINP" @WIRE(mode="straight") {%p2 #"R0":1};
+//   %p3 = (-55, 3);
+//   %wire_18 = &"VINP" @WIRE(mode="straight") {#"V2":1 %p3};
+//   %p4 = (-53, 3);
+//   %wire_19 = &"VINP" @WIRE(mode="straight") {%p3 %p4};
+//   %wire_19 @TEXT("VINP", size=1, halign="middle", valign="baseline") => @PLACE(-54, 3.7);
+//   %wire_17 @TEXT("VINP", size=1, halign="middle", valign="baseline") => @PLACE(-34, 0.7);
+//   %p5 = (-36, -4);
+//   %wire_20 = &"VINN" @WIRE(mode="straight") {%p5 #"R1":1};
+//   %p6 = (-49, 3);
+//   %p7 = (-47, 3);
+//   %wire_21 = &"VINN" @WIRE(mode="straight") {%p6 %p7};
+//   %wire_22 = &"VINN" @WIRE(mode="straight") {#"V3":1 %p6};
+//   %wire_21 @TEXT("VINN", size=1, halign="middle", valign="baseline") => @PLACE(-48, 3.7);
+//   %wire_20 @TEXT("VINN", size=1, halign="middle", valign="baseline") => @PLACE(-34, -3.3);
+//   %p8 = (-67, 3);
+//   %p9 = (-65, 3);
+//   %wire_23 = &"VDD" @WIRE(mode="straight") {%p8 %p9};
+//   %wire_24 = &"VDD" @WIRE(mode="straight") {#"V0":1 %p8};
+//   %p10 = (-6, 10);
+//   %p11 = (-4, 10);
+//   %wire_25 = &"VDD" @WIRE(mode="straight") {%p10 %p11};
+//   %wire_26 = &"VDD" @WIRE(mode="straight") {#"I0":5 %p10};
+//   %wire_25 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(-5, 10.7);
+//   %wire_23 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(-66, 3.7);
+//   %p12 = (14, -8);
+//   %wire_27 = &"CLK" @WIRE(mode="straight") {#"I0":1 %p12};
+//   %p13 = (-61, 3);
+//   %p14 = (-59, 3);
+//   %wire_28 = &"CLK" @WIRE(mode="straight") {%p13 %p14};
+//   %wire_29 = &"CLK" @WIRE(mode="straight") {#"V1":1 %p13};
+//   %wire_28 @TEXT("CLK", size=1, halign="middle", valign="baseline") => @PLACE(-60, 3.7);
+//   %wire_27 @TEXT("CLK", size=1, halign="middle", valign="baseline") => @PLACE(12, -7.3);
+//   $JUNCTION @ATTACH %p0 => @PLACE(-16, -4);
+//   $JUNCTION @ATTACH %p1 => @PLACE(-20, 0)
+// }
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12  tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 \
+    rforce=1 maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+     checklimitdest=psf 
+tran tran stop=5n errpreset=conservative write="spectre.ic" \
+    writefinal="spectre.fc" annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save V0:p V1:p 
+saveOptions options save=allpub

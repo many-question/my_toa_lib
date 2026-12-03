@@ -1,0 +1,110 @@
+// RNL cell ZIC_ADC/L3_dac_swi2_FV
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @DEVICE(model="nch*", terminals=["d", "g", "s", "b"], type="nmos");
+//   @DEVICE(model="pch*", terminals=["d", "g", "s", "b"], type="pmos")
+// }
+subckt L3_dac_swi2_FV DIN GND VDD VOUT VREFP
+    M0 (VOUT DIN GND GND) nch_mac l=40n w=300n multi=1 nf=1 sd=100n \
+        ad=2.25e-14 as=2.25e-14 pd=750.0n ps=750.0n nrd=1.414438 \
+        nrs=1.414438 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=114.444n spba=116.276n \
+        spba1=118.051n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M1 (VOUT DIN VREFP VDD) pch_mac l=40n w=300n multi=1 nf=1 sd=100n \
+        ad=2.25e-14 as=2.25e-14 pd=750.0n ps=750.0n nrd=0.844444 \
+        nrs=0.844444 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=114.444n spba=116.276n \
+        spba1=118.051n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+// @RNL(author="rnl-virtuoso") {
+//   %symbol_0 = @DEFINE-SYMBOL(box=[-0.1, -2.8, 3.8, 2.8]) {
+//     @LINE {(0, 0) (0.7, 0)};
+//     @LINE {(1.5, 1.5) (1.5, -1.5)};
+//     @LINE {(2, -1.5) (4, -1.5) (4, -3)};
+//     @LINE {(2, 1.5) (4, 1.5) (4, 3)};
+//     (1.1, 0) @CIRCLE(radius=0.4);
+//     @LINE {(3.7, 2) (2.7, 1.5) (3.7, 1)};
+//     @LINE {(2, -1.5) (2, 1.5)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="baseline", key="name") => @PLACE(4.9, 3.4);
+//     ? @TEXT("${model}", size=0.8, halign="end", valign="baseline", key="model") => @PLACE(3.3, 3.2);
+//     (4, 3) @PIN(terminal=3);
+//     (4, 1) @PIN(terminal=4);
+//     (0, 0) @PIN(terminal=2);
+//     (4, -3) @PIN(terminal=1)
+//   };
+//   #"M1" @SET-SYMBOL %symbol_0;
+//   #"M1" @PLACE(-56, 7) => @ORIENT("R0");
+//   %symbol_1 = @DEFINE-SYMBOL(box=[-0.1, -2.8, 3.8, 2.8]) {
+//     @LINE {(2, 1.5) (4, 1.5) (4, 3)};
+//     @LINE {(2, -1.5) (2, 1.5)};
+//     @LINE {(3, -1) (4, -1.5) (3, -2)};
+//     @LINE {(0, 0) (1.5, 0)};
+//     @LINE {(1.5, 1.5) (1.5, -1.5)};
+//     @LINE {(2, -1.5) (4, -1.5) (4, -3)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="baseline", key="name") => @PLACE(5, 3.5);
+//     ? @TEXT("${model}", size=0.8, halign="end", valign="baseline", key="model") => @PLACE(3.2, 3.2);
+//     (4, -1) @PIN(terminal=4);
+//     (4, -3) @PIN(terminal=3);
+//     (4, 3) @PIN(terminal=1);
+//     (0, 0) @PIN(terminal=2)
+//   };
+//   #"M0" @SET-SYMBOL %symbol_1;
+//   #"M0" @PLACE(-56, -5) => @ORIENT("R0");
+//   %port_0 = $IO_PORT @ATTACH &"VDD" => @PLACE(-78, 6) => @ORIENT("R0");
+//   %port_1 = $IO_PORT @ATTACH &"GND" => @PLACE(-78, 2) => @ORIENT("R0");
+//   %input_port_symbol = @DEFINE-SYMBOL(box=[-2, -1, 0, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(-2, -0.9) (-2, 0.9) (-0.9, 0.9) (0, 0) (-0.9, -0.9) (-2, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="right");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(-1, 1.6)
+//     };
+//   %port_2 = $IO_PORT @ATTACH &"DIN" => @PLACE(-78, -2) => @ORIENT("R0");
+//   %port_2 @SET-SYMBOL %input_port_symbol;
+//   %port_2 @TEXT("DIN", key="netname");
+//   %port_3 = $IO_PORT @ATTACH &"VREFP" => @PLACE(-78, 10) => @ORIENT("R0");
+//   %output_port_symbol = @DEFINE-SYMBOL(box=[0, -1, 2, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(0, -0.9) (0, 0.9) (1.1, 0.9) (2, 0) (1.1, -0.9) (0, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="left");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(1, 1.6)
+//     };
+//   %port_4 = $IO_PORT @ATTACH &"VOUT" => @PLACE(-80, -6) => @ORIENT("R0");
+//   %port_4 @SET-SYMBOL %output_port_symbol;
+//   %port_4 @TEXT("VOUT", key="netname");
+//   %p0 = (-52, 13);
+//   %p1 = (-47, 13);
+//   %wire_0 = &"VREFP" @WIRE(mode="straight") {%p0 %p1};
+//   %wire_1 = &"VREFP" @WIRE(mode="straight") {#"M1":3 %p0};
+//   %wire_0 @TEXT("VREFP", size=1, halign="middle", valign="baseline") => @PLACE(-49, 13.7);
+//   %p2 = (-52, 1);
+//   %wire_2 = &"VOUT" @WIRE(mode="straight") {#"M0":1 %p2};
+//   %p3 = (-47, 1);
+//   %wire_3 = &"VOUT" @WIRE(mode="straight") {%p2 %p3};
+//   %wire_4 = &"VOUT" @WIRE(mode="straight") {%p2 #"M1":1};
+//   %wire_3 @TEXT("VOUT", size=1, halign="middle", valign="baseline") => @PLACE(-49, 1.7);
+//   %p4 = (-47, 8);
+//   %wire_5 = &"VDD" @WIRE(mode="straight") {#"M1":4 %p4};
+//   %wire_5 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(-49, 8.7);
+//   %p5 = (-47, -6);
+//   %wire_6 = &"GND" @WIRE(mode="straight") {#"M0":4 %p5};
+//   %p6 = (-47, -11);
+//   %wire_7 = &"GND" @WIRE(mode="straight") {%p6 %p5};
+//   %p7 = (-52, -11);
+//   %wire_8 = &"GND" @WIRE(mode="straight") {%p7 #"M0":3};
+//   %wire_9 = &"GND" @WIRE(mode="straight") {%p7 %p6};
+//   %wire_9 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(-49, -10.3);
+//   %p8 = (-56, 1);
+//   %wire_10 = &"DIN" @WIRE(mode="straight") {#"M0":2 %p8};
+//   %wire_11 = &"DIN" @WIRE(mode="straight") {%p8 #"M1":2};
+//   %p9 = (-63, 1);
+//   %wire_12 = &"DIN" @WIRE(mode="straight") {%p9 %p8};
+//   %wire_12 @TEXT("DIN", size=1, halign="middle", valign="baseline") => @PLACE(-61, 1.7);
+//   $JUNCTION @ATTACH %p2 => @PLACE(-52, 1);
+//   $JUNCTION @ATTACH %p8 => @PLACE(-56, 1)
+// }
+ends L3_dac_swi2_FV

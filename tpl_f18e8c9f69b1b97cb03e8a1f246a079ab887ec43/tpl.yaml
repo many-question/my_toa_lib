@@ -1,0 +1,41 @@
+configs:
+  tb_L1_ADC_core_FV_1:
+    tbn: tbn_f0cc53acb27d7ee38a5eed9230d102efae01b47b
+    dut: ckt_5a2afcc8ca90aa8afee38ef9f350bceffe9713fc
+    probes: {VCAPP: VCAPP, VCAPN: VCAPN, I2_VCMPP: I2.VCMPP, I2_VCMPN: I2.VCMPN, I2_VINTP: I2.VINTP, I2_VINTN: I2.VINTN, CMP_CLK: CMP_CLK, CMP_DOUT: CMP_DOUT, COM_RST: COM_RST, FIR_DIN: FIR_DIN, FIR_SHIFT: FIR_SHIFT, LF_SI: LF_SI, LF_SO: LF_SO, LF_CON: LF_CON, LF_RINT: LF_RINT, DAC_RLST: DAC_RLST, DAC_LOOP: DAC_LOOP, DAC_SHIFT: DAC_SHIFT, DAC_SET: DAC_SET, SAM_CONV: SAM_CONV, SAM_RST: SAM_RST, COM_CHOP: COM_CHOP, CMP_CHOP: CMP_CHOP, I1_DFIR_3: I1.DFIR_3, I1_DFIR_2: I1.DFIR_2, I1_DFIR_1: I1.DFIR_1, I1_DFIR_0: I1.DFIR_0}
+    models: [{file: xnor_gate.va}, {file: or_gate.va}, {file: not_gate.va}, {file: and_gate.va}, {file: amp.va}, {file: xor_gate.va}]
+  ID_0:
+    parameters: {ID: 0}
+  ID_1:
+    parameters: {ID: 1}
+  ID_2:
+    parameters: {ID: 2}
+  ID_3:
+    parameters: {ID: 3}
+  ID_4:
+    parameters: {ID: 4}
+  ID_5:
+    parameters: {ID: 5}
+  ID_6:
+    parameters: {ID: 6}
+  ID_7:
+    parameters: {ID: 7}
+  ID_8:
+    parameters: {ID: 8}
+  ID_9:
+    parameters: {ID: 9}
+  ID_10:
+    parameters: {ID: 10}
+  ID_11:
+    parameters: {ID: 11}
+  ID_12:
+    parameters: {ID: 12}
+  ID_13:
+    parameters: {ID: 13}
+  ID_14:
+    parameters: {ID: 14}
+  ID_15:
+    parameters: {ID: 15}
+  nom: {}
+tests:
+- [tb_L1_ADC_core_FV_1, [ID_0, ID_1, ID_2, ID_3, ID_4, ID_5, ID_6, ID_7, ID_8, ID_9, ID_10, ID_11, ID_12, ID_13, ID_14, ID_15], nom]

@@ -1,0 +1,90 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L2_active_part_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l2-active-part-fv-sym", version="0.1")
+}
+@RNL {
+  $L2_ACTIVE_PART_FV_BLOCK = @DEFINE-SYMBOL(box=[0, -18, 36, 6]) {
+    @LINE {(0, 0) (6, 0)};
+    @LINE {(0, -4) (6, -4)};
+    @LINE {(4, 4) (5, 5) (5, 3) (4, 4)};
+    @LINE {(0, 4) (8, 4) (8, 2)};
+    @LINE {(0, 4) (8, 4)};
+    @LINE {(36, -15) (20, -15)};
+    @LINE {(36, -2) (30, -2)};
+    @LINE {(28, -2) (26, -2)};
+    @LINE {(30, -1) (28, -3)};
+    @LINE {(11, -1) (11, 0) (6, 2) (6, -6) (11, -4) (11, -3)};
+    @LINE {(18.4, -4.6) (17.6, -5.4)};
+    @LINE {(13, -7) (15, -7)};
+    @LINE {(15, -8) (13, -8)};
+    @LINE {(14, -8) (14, -10)};
+    @LINE {(14, -7) (14, -6)};
+    @LINE {(17, -7) (19, -7)};
+    @LINE {(17, -8) (19, -8)};
+    @LINE {(18, -8) (18, -10)};
+    @LINE {(18, -10) (17, -11) (17, -13) (19, -13) (19, -11) (18, -10)};
+    @LINE {(16, -14) (16, -16) (20, -16) (20, -14) (16, -14)};
+    @LINE {(18, -14) (18, -13)};
+    @LINE {(13, -10) (15, -10) (14, -11) (13, -10)};
+    @LINE {(18, -2) (21, -2)};
+    @LINE {(21, 2) (21, -6)};
+    @LINE {(21, 2) (26, -2) (21, -6)};
+    @LINE {(22, -1) (23, -1) (23, -3) (24, -3)};
+    (14, -5) @CIRCLE(radius=1);
+    @LINE {(13.6, -4.6) (14.4, -5.4)};
+    @LINE {(14.4, -4.6) (13.6, -5.4)};
+    @LINE {(28, -1) (28, -3) (30, -3) (30, -1) (28, -1)};
+    @LINE {(9, -18) (9, -5)};
+    @LINE {(36, -4) (24, -4)};
+    @LINE {(28, -1) (30, -3)};
+    @LINE {(17.6, -4.6) (18.4, -5.4)};
+    (18, -5) @CIRCLE(radius=1);
+    @LINE {(18, -7) (18, -6)};
+    @LINE {(18, -4) (18, -2)};
+    @LINE {(14, -4) (14, -2)};
+    @LINE {(18, -2) (11, -2)};
+    @LINE {(11, -1) (11, -3)};
+    @LINE {(36, -6) (29, -6)};
+    (18, -15.6) @TEXT("FIR", size=1, halign="middle", valign="baseline");
+    (32.8, -1.4) @TEXT("DOUT", size=1, halign="middle", valign="baseline");
+    (32.8, -14.6) @TEXT("DIN", size=1, halign="middle", valign="baseline");
+    (32.8, -3.4) @TEXT("CLK", size=1, halign="middle", valign="baseline");
+    (24.4, -14.6) @TEXT("SHIFT", size=1, halign="middle", valign="baseline");
+    (29.2, -14.6) @TEXT("RST", size=1, halign="middle", valign="baseline");
+    (10.6, -16.6) @TEXT("RST CLOAD", size=0.3, halign="middle", valign="baseline");
+    (9.8, -14.2) @TEXT("CON", size=0.3, halign="middle", valign="baseline");
+    (9.8, -14.8) @TEXT("RST", size=0.3, halign="middle", valign="baseline");
+    (10.4, -15.4) @TEXT("SHORT IN", size=0.3, halign="middle", valign="baseline");
+    (10.6, -16) @TEXT("SHORT OUT", size=0.3, halign="middle", valign="baseline");
+    (9, -2) @TEXT("gm", size=1, halign="middle", valign="baseline");
+    (10, -17.2) @TEXT("CHOP", size=0.3, halign="middle", valign="baseline");
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(15, 7);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(21.5, 5.5);
+    (0, 0) @PIN(terminal="VINP");
+    (1.6, 1) @TEXT("VINP", size=1, halign="start", valign="middle");
+    (0, -4) @PIN(terminal="VINN");
+    (1.6, -3) @TEXT("VINN", size=1, halign="start", valign="middle");
+    (0, 4) @PIN(terminal="IB");
+    (1.6, 5) @TEXT("IB", size=1, halign="start", valign="middle");
+    (0, -7) @PIN(terminal="VREF");
+    (1.6, -7) @TEXT("VREF", size=1, halign="start", valign="middle");
+    (0, -9) @PIN(terminal="VDDD");
+    (1.6, -9) @TEXT("VDDD", size=1, halign="start", valign="middle");
+    (0, -11) @PIN(terminal="VDDC");
+    (1.6, -11) @TEXT("VDDC", size=1, halign="start", valign="middle");
+    (0, -13) @PIN(terminal="VDDA");
+    (1.6, -13) @TEXT("VDDA", size=1, halign="start", valign="middle");
+    (9, -18) @PIN(terminal=["LF_CON", "LF_RST", "LF_SI", "LF_SO", "LF_RINT", "LF_CHOP"]);
+    (0, -15) @PIN(terminal="GNDD");
+    (1.6, -15) @TEXT("GNDD", size=1, halign="start", valign="middle");
+    (36, -15) @PIN(terminal=["FIR_SHIFT", "FIR_RST", "FIR_DIN"]);
+    (36, -6) @PIN(terminal="CMP_CHOP");
+    (26.6, -5.6) @TEXT("CMP\_CHOP", size=1, halign="start", valign="baseline");
+    (36, -4) @PIN(terminal="CMP_CLK");
+    (36, -2) @PIN(terminal="CMP_DOUT");
+    (0, -17) @PIN(terminal="GNDA");
+    (1.6, -17) @TEXT("GNDA", size=1, halign="start", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L2_active_part_FV", recursive=true) => @SET-SYMBOL(terminals=["CMP_CHOP", "CMP_CLK", "CMP_DOUT", "FIR_SHIFT", "FIR_RST", "FIR_DIN", "GNDA", "GNDD", "IB", "LF_CON", "LF_RST", "LF_SI", "LF_SO", "LF_RINT", "LF_CHOP", "VDDA", "VDDC", "VDDD", "VINN", "VINP", "VREF"]) $L2_ACTIVE_PART_FV_BLOCK
+}

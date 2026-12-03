@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: LB_dff_light from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/LB_dff_light (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_d6137e65bf59be21bf931422e587266572f6c5bb
+  file:
+  - {file: zic-adc-devices.scs, sha256: d0692bf2705c79553d4dc5d0cc1225b26a61de74000fee23982d91d2ecc22a69}

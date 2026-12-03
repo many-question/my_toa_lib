@@ -1,0 +1,15 @@
+toa: 1
+type: ckt
+title: L2_passive_part_FV, view schematic_ideal
+description: The view schematic_ideal of the Virtuoso cell L2_passive_part_FV, which the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV simulates in place of its schematic; exported with rnl-virtuoso.
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_22f4f3ac81a05c82edf3bcab3db6a1a102fb6c99
+  - ckt_bccac004070b6c446adcc12ceee630feb74e2e42
+  - ckt_1df5e90fb312899307a20ed7319e48006a8e8329
+  file:
+  - {file: ahdllib-devices.scs, match: [subckt and_gate (, subckt not_gate (, subckt or_gate (, subckt xnor_gate (]}
+references:
+  toa:
+  - {object: ckt_8679ab0cc5fd2860d8cb8a0d4ac2af5e0c565235, note: the schematic of L2_passive_part_FV; this is its view schematic_ideal}

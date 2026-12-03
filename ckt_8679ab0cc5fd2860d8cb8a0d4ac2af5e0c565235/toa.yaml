@@ -1,0 +1,15 @@
+toa: 1
+type: ckt
+title: L2_passive_part_FV from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/L2_passive_part_FV (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_22f4f3ac81a05c82edf3bcab3db6a1a102fb6c99
+  - ckt_5b3eb2752b175bc73127dec23a7f371678ed647c
+  - ckt_bccac004070b6c446adcc12ceee630feb74e2e42
+  - ckt_521e554979ae0c9432917136264e7b9d8253de80
+  - ckt_4f6c0a2081ff739a20ea2a9f726cbde1db060401
+  - ckt_1323385e035f6e79250e0cd0ba1ba5244906bdcf
+  file:
+  - {file: zic-adc-devices.scs, sha256: d0692bf2705c79553d4dc5d0cc1225b26a61de74000fee23982d91d2ecc22a69}

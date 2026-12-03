@@ -1,0 +1,34 @@
+module: l0-zic-adc
+pins:
+- {name: VREFN}
+- {name: VIOH}
+- {name: GNDC}
+- {name: GNDIO}
+- {name: GND1}
+- {name: GNDA}
+- {name: GND2}
+- {name: VIOL}
+- {name: IREF2}
+- {name: IREF1}
+- {name: VINN}
+- {name: VINP}
+- {name: VREF1}
+- {name: VAMP}
+- {name: VCLK}
+- {name: CLKI}
+- {name: CLKO}
+- {name: PROB}
+- {name: SAM}
+- {name: WSS}
+- {name: WCLK}
+- {name: WBIT}
+- {name: RSS}
+- {name: RCLK}
+- {name: RBIT}
+- {name: GND3}
+- {name: VDIG1}
+- {name: VDIG2}
+- {name: VDIG3}
+- {name: VREF2}
+- {name: VANA}
+- {name: GND}

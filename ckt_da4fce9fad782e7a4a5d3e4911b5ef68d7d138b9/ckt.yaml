@@ -1,0 +1,6 @@
+ifc: ifc_a2e9b47afccf9908eba4d7522be358c8745cbdf5
+subckt: LB_trangate_hvt
+form: transistor
+process: tsmc28
+files:
+  netlist: [LB_trangate_hvt.scs]

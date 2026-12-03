@@ -1,0 +1,7 @@
+module: l3-bs-swi-fv
+pins:
+- {name: GND}
+- {name: ON_B}
+- {name: PA}
+- {name: PB}
+- {name: VDD}

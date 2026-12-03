@@ -1,0 +1,13 @@
+module: l1-io-interface-fv
+pins:
+- {name: GND}
+- {name: R_BIT}
+- {name: R_CLK}
+- {name: R_DATA, width: 32}
+- {name: R_LOAD}
+- {name: R_SS}
+- {name: VDD}
+- {name: W_BIT}
+- {name: W_CLK}
+- {name: W_DATA, width: 32}
+- {name: W_SS}

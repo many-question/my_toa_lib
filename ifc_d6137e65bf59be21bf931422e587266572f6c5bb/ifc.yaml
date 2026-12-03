@@ -1,0 +1,9 @@
+module: lb-dff-light
+pins:
+- {name: CK}
+- {name: D}
+- {name: GND}
+- {name: Q}
+- {name: RB}
+- {name: S}
+- {name: VDD}

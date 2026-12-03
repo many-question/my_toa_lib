@@ -1,0 +1,14 @@
+toa: 1
+type: ckt
+title: L1_ADC_core_FV from ZIC_ADC, as the test simulates it
+description: Schematic of the Virtuoso cell ZIC_ADC/L1_ADC_core_FV (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_703df159d21cb0184772487924ec947c6f4a0529
+  - ckt_65362547e51aa4c8da0ff3f1a524dcde44decc53
+  - ckt_5367fc3f0289b1e27bf8028e875f7c30aaf6b9ab
+  - ckt_70aa52addb99e6e0dc3412ca5b1158846c1f75de
+references:
+  toa:
+  - {object: ckt_90f1c7fcbf69a70089a60df423ed6a79f06f3f96, note: "the circuit this variant stands for, with L2_digital_part_FV as Verilog-A, L3_comparator_FV as Verilog-A, L2_active_part_FV with its view schematic_ideal, L2_passive_part_FV with its view schematic_ideal, L3_dac_swi_FV with its view schematic_ideal, L3_dac_swi2_FV with its view schematic_ideal, L3_gm_cell_FV with its view schematic_ideal"}

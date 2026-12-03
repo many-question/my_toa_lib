@@ -1,0 +1,984 @@
+// Generated for: spectre
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @USE-PACKAGE(name="l3-comparator-fv-sym", version="0.1");
+//   @USE-PACKAGE(name="l3-dac-swi2-fv-sym", version="0.1");
+//   @USE-PACKAGE(name="l3-gm-cell-fv-sym", version="0.1");
+//   @USE-PACKAGE(name="lb-unit-cap-sym", version="0.1")
+// }
+// Design library name: ZIC_ADC
+// Design cell name: L2_active_part_FV
+// Design view name: schematic_ideal
+simulator lang=spectre
+
+// Library name: ZIC_ADC
+// Cell name: L3_comparator_FV
+// View name: schematic
+// End of subcircuit definition.
+
+// Library name: ZIC_ADC
+// Cell name: L3_gm_cell_FV
+// View name: schematic
+// End of subcircuit definition.
+
+// Library name: ZIC_ADC
+// Cell name: L3_dac_swi2_FV
+// View name: schematic
+// End of subcircuit definition.
+
+// Library name: ZIC_ADC
+// Cell name: LB_unit_cap
+// View name: schematic
+// End of subcircuit definition.
+
+// Library name: ZIC_ADC
+// Cell name: L3_FIR_reg_FV
+// View name: schematic
+// End of subcircuit definition.
+
+// Library name: ZIC_ADC
+// Cell name: L2_active_part_FV
+// View name: schematic_ideal
+subckt L2_active_part_FV CMP_CHOP CMP_CLK CMP_DOUT FIR_SHIFT FIR_RST FIR_DIN GNDA GNDD IB LF_CON LF_RST LF_SI LF_SO LF_RINT LF_CHOP VDDA VDDC VDDD VINN VINP VREF
+I3 (CMP_CLK DN DP GNDD VDDD VCMPN VCMPP) L3_comparator_FV
+I0 (GNDA VCMPN VCMPP IB SI_N SI_P VCMFB VCMN VCMP VDDC VINN VINP) \
+        L3_gm_cell_FV
+W0 (VINTP VCMFB RINT_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W11 (net3 VCMN PRT_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W12 (VCMPP VINTP CON_PN GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W15 (VCMPN VINTN CON_PN GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W10 (net3 VCMPN RST_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W7 (VINP net3 RST_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W14 (VCMPN VINTP CON_NN GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W9 (net7 VCMPP RST_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W13 (VCMPP VINTN CON_NN GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W4 (VCMPP net2 SO_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W5 (net5 VCMPN SO_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W3 (net4 VCMFB RINT_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W1 (VCMFB VINTN RINT_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W6 (VINN net7 RST_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W8 (net7 VCMP PRT_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+W2 (net4 VCMFB RINT_N GNDA) relay vt1=0 vt2=1 ropen=1T rclosed=100
+R0 (net4 net5) resistor r=600
+R2 (net2 net4) resistor r=600
+I68 (LF_CHOP net8) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 tdel=0 \
+        trise=50p tfall=50p
+I74 (LF_SI SI_P) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 tdel=0 \
+        trise=50p tfall=50p
+I78 (RST_N PRT_N) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 tdel=50p \
+        trise=50p tfall=50p
+I75 (SI_P SI_N) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 tdel=0 \
+        trise=50p tfall=50p
+I76 (FIR_DIN FIR_DINN) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I77 (FIR_DINN FIR_DINP) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I81_2 (DFIR_P_2 DFIR_N_2) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I81_1 (DFIR_P_1 DFIR_N_1) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I81_0 (DFIR_P_0 DFIR_N_0) not_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I79 (LF_RST RST_N) amp gain=1 sigin_offset=0
+I71 (LF_SO SO_N) amp gain=1 sigin_offset=0
+I72 (LF_RINT RINT_N) amp gain=1 sigin_offset=0
+I52_2 (DFIR_P_2 GNDA VDDA VFIRN2_2 VREF) L3_dac_swi2_FV
+I52_1 (DFIR_P_2 GNDA VDDA VFIRN2_1 VREF) L3_dac_swi2_FV
+I52_0 (DFIR_P_2 GNDA VDDA VFIRN2_0 VREF) L3_dac_swi2_FV
+I63_3 (FIR_DINN GNDA VDDA VFIRP3_3 VREF) L3_dac_swi2_FV
+I63_2 (FIR_DINN GNDA VDDA VFIRP3_2 VREF) L3_dac_swi2_FV
+I63_1 (FIR_DINN GNDA VDDA VFIRP3_1 VREF) L3_dac_swi2_FV
+I63_0 (FIR_DINN GNDA VDDA VFIRP3_0 VREF) L3_dac_swi2_FV
+I54 (DFIR_P_0 GNDA VDDA VFIRN0 VREF) L3_dac_swi2_FV
+I53_1 (DFIR_P_1 GNDA VDDA VFIRN1_1 VREF) L3_dac_swi2_FV
+I53_0 (DFIR_P_1 GNDA VDDA VFIRN1_0 VREF) L3_dac_swi2_FV
+I55_1 (DFIR_N_1 GNDA VDDA VFIRP1_1 VREF) L3_dac_swi2_FV
+I55_0 (DFIR_N_1 GNDA VDDA VFIRP1_0 VREF) L3_dac_swi2_FV
+I56 (DFIR_N_0 GNDA VDDA VFIRP0 VREF) L3_dac_swi2_FV
+I57_2 (DFIR_N_2 GNDA VDDA VFIRP2_2 VREF) L3_dac_swi2_FV
+I57_1 (DFIR_N_2 GNDA VDDA VFIRP2_1 VREF) L3_dac_swi2_FV
+I57_0 (DFIR_N_2 GNDA VDDA VFIRP2_0 VREF) L3_dac_swi2_FV
+I6_3 (FIR_DINP GNDA VDDA VFIRN3_3 VREF) L3_dac_swi2_FV
+I6_2 (FIR_DINP GNDA VDDA VFIRN3_2 VREF) L3_dac_swi2_FV
+I6_1 (FIR_DINP GNDA VDDA VFIRN3_1 VREF) L3_dac_swi2_FV
+I6_0 (FIR_DINP GNDA VDDA VFIRN3_0 VREF) L3_dac_swi2_FV
+I64 (CMP_CHOP DP CMP_DOUT) xor_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I67 (LF_CON net8 CON_PN) and_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I66 (LF_CON LF_CHOP CON_NN) and_gate vlogic_high=1 vlogic_low=0 vtrans=0.5 \
+        tdel=0 trise=50p tfall=50p
+I44_1 (VFIRN1_1 VINTN) LB_unit_cap
+I44_0 (VFIRN1_0 VINTN) LB_unit_cap
+I43_2 (VFIRN2_2 VINTN) LB_unit_cap
+I43_1 (VFIRN2_1 VINTN) LB_unit_cap
+I43_0 (VFIRN2_0 VINTN) LB_unit_cap
+I45 (VFIRN0 VINTN) LB_unit_cap
+I50_1 (GNDA VINTN) LB_unit_cap
+I50_0 (GNDA VINTN) LB_unit_cap
+I58_1 (GNDA VINTP) LB_unit_cap
+I58_0 (GNDA VINTP) LB_unit_cap
+I60_1 (VFIRP1_1 VINTP) LB_unit_cap
+I60_0 (VFIRP1_0 VINTP) LB_unit_cap
+I59 (VFIRP0 VINTP) LB_unit_cap
+I61_2 (VFIRP2_2 VINTP) LB_unit_cap
+I61_1 (VFIRP2_1 VINTP) LB_unit_cap
+I61_0 (VFIRP2_0 VINTP) LB_unit_cap
+I42_3 (VFIRN3_3 VINTN) LB_unit_cap
+I42_2 (VFIRN3_2 VINTN) LB_unit_cap
+I42_1 (VFIRN3_1 VINTN) LB_unit_cap
+I42_0 (VFIRN3_0 VINTN) LB_unit_cap
+I62_3 (VFIRP3_3 VINTP) LB_unit_cap
+I62_2 (VFIRP3_2 VINTP) LB_unit_cap
+I62_1 (VFIRP3_1 VINTP) LB_unit_cap
+I62_0 (VFIRP3_0 VINTP) LB_unit_cap
+C1 (VINTP VCMFB) capacitor c=540f
+C0 (VINTP GNDA) capacitor c=3.3p
+C6 (VINTN GNDA) capacitor c=3.3p
+C2 (VINTN VCMFB) capacitor c=540f
+I80 (FIR_SHIFT FIR_DIN DFIR_P_1 DFIR_P_0 DFIR_PNC GNDD FIR_RST VDDD \
+        DFIR_P_2) L3_FIR_reg_FV_pins
+// @RNL(author="rnl-virtuoso") {
+//   %bundle_0 = {#"I62_3" #"I62_2" #"I62_1" #"I62_0"} @BUNDLE;
+//   %symbol_0 = @DEFINE-SYMBOL(box=[-2, -6, 2, 0]) {
+//     @LINE {(0, -2.8) (0, -6)};
+//     @LINE {(0, 0) (0, -2.2)};
+//     @ARC {(1, -3.2) (0, -2.8) (-1, -3.2)};
+//     @LINE {(1, -2.2) (-1, -2.2)};
+//     (2, -5) @TEXT("mom", size=1, halign="middle", valign="baseline");
+//     ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(1, 1);
+//     (0, 0) @PIN(terminal=2);
+//     (0, -6) @PIN(terminal=1)
+//   };
+//   %bundle_0 @SET-SYMBOL %symbol_0;
+//   %bundle_0 @PLACE(44, 14) => @ORIENT("MX");
+//   %bundle_0 @TEXT("I62<3:0>", key="name");
+//   #"I74" @SET-SYMBOL(terminals=["a", "y"]) $INVERTER;
+//   #"I74" @PLACE(156, 67) => @ORIENT("R0");
+//   %bundle_1 = {#"I50_1" #"I50_0"} @BUNDLE;
+//   %bundle_1 @SET-SYMBOL %symbol_0;
+//   %bundle_1 @PLACE(85, -18) => @ORIENT("R0");
+//   %bundle_1 @TEXT("I50<1:0>", key="name");
+//   #"C1" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C1" @PLACE(-72, -58) => @ORIENT("R90");
+//   #"I45" @SET-SYMBOL %symbol_0;
+//   #"I45" @PLACE(74, -18) => @ORIENT("R0");
+//   #"W1" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W1" @PLACE(-44, -65) => @ORIENT("MX");
+//   #"C0" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C0" @PLACE(26, 17) => @ORIENT("MX");
+//   #"W13" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W13" @PLACE(-2, 5) => @ORIENT("MX");
+//   %symbol_1 = @DEFINE-SYMBOL(box=[0, -11, 20, 7]) {
+//     @LINE {(0, 0) (4, 0)};
+//     @LINE {(0, -4) (4, -4)};
+//     @LINE {(20, -8) (16, -8)};
+//     @LINE {(20, 0) (12, 0)};
+//     @LINE {(7, 0) (9, 0) (9, -4) (11, -4)};
+//     @LINE {(6, 7) (6, 3)};
+//     @LINE {(6, -11) (6, -7)};
+//     @LINE {(16, -8) (14, -8)};
+//     @LINE {(4, 4) (4, -8) (16, -2) (4, 4)};
+//     @LINE {(14, -8) (10, -5)};
+//     @LINE {(12, -4) (20, -4)};
+//     (5, 0) @TEXT("+", size=1, halign="middle", valign="baseline");
+//     (5, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+//     (18, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+//     (18, 0) @TEXT("+", size=1, halign="middle", valign="baseline");
+//     ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(15, 6);
+//     ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(16.5, -10);
+//     (0, 0) @PIN(terminal=7);
+//     (0, -4) @PIN(terminal=6);
+//     (20, -8) @PIN(terminal=1);
+//     (19.4, -7) @TEXT("CLK", size=1, halign="end", valign="middle");
+//     (20, -4) @PIN(terminal=2);
+//     (6, 7) @PIN(terminal=5);
+//     (6.6, 5) @TEXT("VDD", size=1, halign="start", valign="middle");
+//     (6, -11) @PIN(terminal=4);
+//     (9.4, -9) @TEXT("GND", size=1, halign="end", valign="middle");
+//     (20, 0) @PIN(terminal=3)
+//   };
+//   #"I3" @SET-SYMBOL %symbol_1;
+//   #"I3" @PLACE(109, 0) => @ORIENT("R0");
+//   #"I66" @SET-SYMBOL(terminals=["b", "a", "y"]) $AND_2INPUT;
+//   #"I66" @PLACE(181, 52) => @ORIENT("R0");
+//   %bundle_2 = {#"I53_1" #"I53_0"} @BUNDLE;
+//   %symbol_2 = @DEFINE-SYMBOL(box=[2, -8, 12, 4]) {
+//     @LINE {(8, -8) (8, -6)};
+//     (8, 0) @CIRCLE(radius=1.4);
+//     @LINE {(8, 1.4) (8, 4)};
+//     @LINE {(7, -1) (4, -6) (12, -6) (9, -1)};
+//     ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(10, 3);
+//     ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(14.5, -7);
+//     (8, -8) @PIN(terminal=1);
+//     (2, -3) @PIN(terminal=5);
+//     (2.6, -3) @TEXT("VREFP", size=1, halign="start", valign="middle");
+//     (2, -4) @PIN(terminal=3);
+//     (2.6, -4) @TEXT("VDD", size=1, halign="start", valign="middle");
+//     (2, -5) @PIN(terminal=2);
+//     (2.6, -5) @TEXT("GND", size=1, halign="start", valign="middle");
+//     (8, 4) @PIN(terminal=4)
+//   };
+//   %bundle_2 @SET-SYMBOL %symbol_2;
+//   %bundle_2 @PLACE(56, -44) => @ORIENT("R0");
+//   %bundle_2 @TEXT("I53<1:0>", key="name");
+//   #"C6" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C6" @PLACE(26, -21) => @ORIENT("R0");
+//   #"I78" @SET-SYMBOL(terminals=["a", "y"]) $INVERTER;
+//   #"I78" @PLACE(181, 28) => @ORIENT("MX");
+//   #"W5" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W5" @PLACE(-39, -32) => @ORIENT("R0");
+//   #"W15" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W15" @PLACE(-2, -17) => @ORIENT("R0");
+//   %bundle_3 = {#"I61_2" #"I61_1" #"I61_0"} @BUNDLE;
+//   %bundle_3 @SET-SYMBOL %symbol_0;
+//   %bundle_3 @PLACE(54, 14) => @ORIENT("MX");
+//   %bundle_3 @TEXT("I61<2:0>", key="name");
+//   #"I67" @SET-SYMBOL(terminals=["b", "a", "y"]) $AND_2INPUT;
+//   #"I67" @PLACE(181, 40) => @ORIENT("R0");
+//   %bundle_4 = {#"I63_3" #"I63_2" #"I63_1" #"I63_0"} @BUNDLE;
+//   %bundle_4 @SET-SYMBOL %symbol_2;
+//   %bundle_4 @PLACE(36, 40) => @ORIENT("MX");
+//   %bundle_4 @TEXT("I63<3:0>", key="name");
+//   #"W12" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W12" @PLACE(-2, 13) => @ORIENT("MX");
+//   #"W8" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W8" @PLACE(-48, 54) => @ORIENT("R0");
+//   %bundle_5 = {#"I6_3" #"I6_2" #"I6_1" #"I6_0"} @BUNDLE;
+//   %bundle_5 @SET-SYMBOL %symbol_2;
+//   %bundle_5 @PLACE(36, -44) => @ORIENT("R0");
+//   %bundle_5 @TEXT("I6<3:0>", key="name");
+//   %symbol_3 = @DEFINE-SYMBOL(box=[0, -4, 16, 4]) {
+//     @LINE {(4.1, 4) (12.1, 0) (4.1, -4) (4.1, 4)};
+//     @LINE {(16, 0) (12, 0)};
+//     @LINE {(0, 0) (4, 0)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="middle", key="name") => @PLACE(5.7, 4.7);
+//     (16, 0) @PIN(terminal=2);
+//     (15.5, -0.6) @TEXT("sigout", size=0.8, halign="end", valign="middle");
+//     (0, 0) @PIN(terminal=1);
+//     (0.7, -0.7) @TEXT("sigin", size=0.8, halign="start", valign="middle")
+//   };
+//   #"I79" @SET-SYMBOL %symbol_3;
+//   #"I79" @PLACE(148, 28) => @ORIENT("R0");
+//   #"I72" @SET-SYMBOL %symbol_3;
+//   #"I72" @PLACE(148, 77) => @ORIENT("R0");
+//   #"W7" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W7" @PLACE(-71, 36) => @ORIENT("R0");
+//   #"W2" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W2" @PLACE(-68, -45) => @ORIENT("R270");
+//   %bundle_6 = {#"I44_1" #"I44_0"} @BUNDLE;
+//   %bundle_6 @SET-SYMBOL %symbol_0;
+//   %bundle_6 @PLACE(64, -18) => @ORIENT("R0");
+//   %bundle_6 @TEXT("I44<1:0>", key="name");
+//   #"W14" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W14" @PLACE(-2, -9) => @ORIENT("R0");
+//   #"W11" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W11" @PLACE(-48, 28) => @ORIENT("R0");
+//   %symbol_4 = @DEFINE-SYMBOL(box=[-6, -12, 18, 6]) {
+//     @LINE {(-6, -1) (4, -1)};
+//     @LINE {(-2, -4) (-2, -6) (0, -5) (-2, -4)};
+//     @LINE {(14, -5) (10, -5)};
+//     @LINE {(14, -1) (10, -1)};
+//     @LINE {(7, 6) (7, 1)};
+//     @LINE {(7, -12) (7, -7)};
+//     @LINE {(2, -6) (2, -8) (-1, -8)};
+//     @LINE {(4, 2) (4, -8) (10, -6) (10, 0) (4, 2)};
+//     @LINE {(14, -1) (18, -1)};
+//     @LINE {(14, -5) (18, -5)};
+//     @LINE {(12, -1) (18, -1)};
+//     @LINE {(12, -5) (18, -5)};
+//     @LINE {(-1, 4) (-6, 4)};
+//     @LINE {(-4, 4) (-3, 5) (-3, 3) (-4, 4)};
+//     @LINE {(2, -1) (2, -2) (1, -4)};
+//     @LINE {(2, -4) (2, -5)};
+//     @LINE {(-2, 0) (-2, -2) (0, -1) (-2, 0)};
+//     @LINE {(-6, -5) (4, -5)};
+//     @LINE {(-1, -10) (2, -10) (2, -8)};
+//     (5, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+//     (5, -2) @TEXT("+", size=1, halign="middle", valign="baseline");
+//     (9, -5) @TEXT("-", size=1, halign="middle", valign="baseline");
+//     (9, -2) @TEXT("+", size=1, halign="middle", valign="baseline");
+//     ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(13, 6);
+//     (-6, -1) @PIN(terminal=12);
+//     (-6, -5) @PIN(terminal=11);
+//     (-6, -10) @PIN(terminal=5);
+//     (-1.6, -10) @TEXT("SI\_N", size=1, halign="end", valign="middle");
+//     (18, -5) @PIN(terminal=2);
+//     (18, 4) @PIN(terminal=9);
+//     (12.6, 4) @TEXT("VCMP", size=1, halign="start", valign="middle");
+//     (7, -12) @PIN(terminal=1);
+//     (7.6, -11) @TEXT("GND", size=1, halign="start", valign="middle");
+//     (7, 6) @PIN(terminal=10);
+//     (7.6, 5) @TEXT("VDD", size=1, halign="start", valign="middle");
+//     (18, -1) @PIN(terminal=3);
+//     (-6, 4) @PIN(terminal=4);
+//     (-4.4, 6) @TEXT("IREF", size=1, halign="start", valign="middle");
+//     (18, -8) @PIN(terminal=7);
+//     (11.6, -8) @TEXT("VCMFB", size=1, halign="start", valign="middle");
+//     (18, 2) @PIN(terminal=8);
+//     (12.6, 2) @TEXT("VCMN", size=1, halign="start", valign="middle");
+//     (-6, -8) @PIN(terminal=6);
+//     (-1.6, -8) @TEXT("SI\_P", size=1, halign="end", valign="middle")
+//   };
+//   #"I0" @SET-SYMBOL %symbol_4;
+//   #"I0" @PLACE(-64, 1) => @ORIENT("R0");
+//   #"I64" @SET-SYMBOL(terminals=["b", "a", "y"]) $XOR_2INPUT;
+//   #"I64" @PLACE(162, -2) => @ORIENT("R0");
+//   #"W0" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W0" @PLACE(-72, -65) => @ORIENT("MX");
+//   #"W4" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W4" @PLACE(-77, -32) => @ORIENT("R0");
+//   %bundle_7 = {#"I43_2" #"I43_1" #"I43_0"} @BUNDLE;
+//   %bundle_7 @SET-SYMBOL %symbol_0;
+//   %bundle_7 @PLACE(54, -18) => @ORIENT("R0");
+//   %bundle_7 @TEXT("I43<2:0>", key="name");
+//   #"I75" @SET-SYMBOL(terminals=["a", "y"]) $INVERTER;
+//   #"I75" @PLACE(180, 67) => @ORIENT("R0");
+//   #"I68" @SET-SYMBOL(terminals=["a", "y"]) $INVERTER;
+//   #"I68" @PLACE(155, 42) => @ORIENT("R0");
+//   #"R2" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R2" @PLACE(-64, -30) => @ORIENT("R90");
+//   #"I56" @SET-SYMBOL %symbol_2;
+//   #"I56" @PLACE(66, 40) => @ORIENT("MX");
+//   %bundle_8 = {#"I58_1" #"I58_0"} @BUNDLE;
+//   %bundle_8 @SET-SYMBOL %symbol_0;
+//   %bundle_8 @PLACE(85, 14) => @ORIENT("MX");
+//   %bundle_8 @TEXT("I58<1:0>", key="name");
+//   %bundle_9 = {#"I60_1" #"I60_0"} @BUNDLE;
+//   %bundle_9 @SET-SYMBOL %symbol_0;
+//   %bundle_9 @PLACE(64, 14) => @ORIENT("MX");
+//   %bundle_9 @TEXT("I60<1:0>", key="name");
+//   %bundle_10 = {#"I42_3" #"I42_2" #"I42_1" #"I42_0"} @BUNDLE;
+//   %bundle_10 @SET-SYMBOL %symbol_0;
+//   %bundle_10 @PLACE(44, -18) => @ORIENT("R0");
+//   %bundle_10 @TEXT("I42<3:0>", key="name");
+//   #"I76" @SET-SYMBOL(terminals=["a", "y"]) $INVERTER;
+//   #"I76" @PLACE(185, -31) => @ORIENT("MY");
+//   %bundle_11 = {#"I57_2" #"I57_1" #"I57_0"} @BUNDLE;
+//   %bundle_11 @SET-SYMBOL %symbol_2;
+//   %bundle_11 @PLACE(46, 40) => @ORIENT("MX");
+//   %bundle_11 @TEXT("I57<2:0>", key="name");
+//   %bundle_12 = {#"I55_1" #"I55_0"} @BUNDLE;
+//   %bundle_12 @SET-SYMBOL %symbol_2;
+//   %bundle_12 @PLACE(56, 40) => @ORIENT("MX");
+//   %bundle_12 @TEXT("I55<1:0>", key="name");
+//   %bundle_13 = {#"I52_2" #"I52_1" #"I52_0"} @BUNDLE;
+//   %bundle_13 @SET-SYMBOL %symbol_2;
+//   %bundle_13 @PLACE(46, -44) => @ORIENT("R0");
+//   %bundle_13 @TEXT("I52<2:0>", key="name");
+//   #"W6" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W6" @PLACE(-71, 46) => @ORIENT("R0");
+//   #"W3" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W3" @PLACE(-48, -45) => @ORIENT("MYR90");
+//   #"R0" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R0" @PLACE(-52, -30) => @ORIENT("R90");
+//   #"I54" @SET-SYMBOL %symbol_2;
+//   #"I54" @PLACE(66, -44) => @ORIENT("R0");
+//   #"I59" @SET-SYMBOL %symbol_0;
+//   #"I59" @PLACE(74, 14) => @ORIENT("MX");
+//   #"W9" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W9" @PLACE(-48, 46) => @ORIENT("R0");
+//   #"W10" @SET-SYMBOL(terminals=["p", "n", "cp", "cn"]) $VOLTAGE_CONTROLLED_SWITCH;
+//   #"W10" @PLACE(-48, 36) => @ORIENT("R0");
+//   #"C2" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C2" @PLACE(-44, -58) => @ORIENT("MXR90");
+//   %bundle_14 = {#"I81_2" #"I81_1" #"I81_0"} @BUNDLE;
+//   %bundle_14 @SET-SYMBOL(terminals=["a", "y"]) $INVERTER;
+//   %bundle_14 @PLACE(170, -46) => @ORIENT("MY");
+//   %bundle_14 @TEXT("I81<2:0>", key="name");
+//   #"I77" @SET-SYMBOL(terminals=["a", "y"]) $INVERTER;
+//   #"I77" @PLACE(158, -31) => @ORIENT("MY");
+//   #"I71" @SET-SYMBOL %symbol_3;
+//   #"I71" @PLACE(148, 88) => @ORIENT("R0");
+//   %symbol_5 = @DEFINE-SYMBOL(box=[0, -4, 18, 4]) {
+//     @LINE {(18, 0) (16, 0)};
+//     @LINE {(18, -2) (16, -2)};
+//     @LINE {(18, 2) (16, 2)};
+//     @LINE {(0, 2) (2, 2)};
+//     @LINE {(0, 0) (2, 0)};
+//     @LINE {(0, -2) (2, -2)};
+//     @LINE {(2, 4) (2, -4) (16, -4) (16, 4) (2, 4)};
+//     ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(14, 5);
+//     ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(9.5, -5);
+//     (18, 0) @PIN(terminal=7);
+//     (15.4, 0) @TEXT("RST", size=1, halign="end", valign="middle");
+//     (18, -2) @PIN(terminal=2);
+//     (15.4, -2) @TEXT("DIN", size=1, halign="end", valign="middle");
+//     (18, 2) @PIN(terminal=1);
+//     (15.4, 2) @TEXT("CLK", size=1, halign="end", valign="middle");
+//     (0, 2) @PIN(terminal=[9, 3, 4, 5]);
+//     (2.6, 2) @TEXT("DOUT<3:0>", size=1, halign="start", valign="middle");
+//     (0, 0) @PIN(terminal=8);
+//     (2.6, 0) @TEXT("VDD", size=1, halign="start", valign="middle");
+//     (0, -2) @PIN(terminal=6);
+//     (2.6, -2) @TEXT("GND", size=1, halign="start", valign="middle")
+//   };
+//   #"I80" @SET-SYMBOL %symbol_5;
+//   #"I80" @PLACE(163, -58) => @ORIENT("R0");
+//   %marker_84 = (133, -4);
+//   $FIGURE @ATTACH %marker_84 => @SET-SYMBOL $NO_CONNECT_SYMBOL => @PLACE(133, -4) => @ORIENT("R90");
+//   %input_port_symbol = @DEFINE-SYMBOL(box=[-2, -1, 0, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(-2, -0.9) (-2, 0.9) (-0.9, 0.9) (0, 0) (-0.9, -0.9) (-2, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="right");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(-1, 1.6)
+//     };
+//   %port_0 = $IO_PORT @ATTACH &"VINN" => @PLACE(-113, 16) => @ORIENT("R0");
+//   %port_0 @SET-SYMBOL %input_port_symbol;
+//   %port_0 @TEXT("VINN", key="netname");
+//   %port_1 = $IO_PORT @ATTACH &"VINP" => @PLACE(-113, 20) => @ORIENT("R0");
+//   %port_1 @SET-SYMBOL %input_port_symbol;
+//   %port_1 @TEXT("VINP", key="netname");
+//   %port_2 = $IO_PORT @ATTACH &"VDDA" => @PLACE(-113, 44) => @ORIENT("R0");
+//   %port_3 = $IO_PORT @ATTACH &"VDDD" => @PLACE(-113, 40) => @ORIENT("R0");
+//   %port_4 = $IO_PORT @ATTACH &"GNDD" => @PLACE(-113, 32) => @ORIENT("R0");
+//   %port_5 = $IO_PORT @ATTACH &"VREF" => @PLACE(-113, 52) => @ORIENT("R0");
+//   %port_6 = $IO_PORT @ATTACH &"IB" => @PLACE(-113, 28) => @ORIENT("R0");
+//   %port_6 @SET-SYMBOL %input_port_symbol;
+//   %port_6 @TEXT("IB", key="netname");
+//   %port_7 = $IO_PORT @ATTACH &"VDDC" => @PLACE(-113, 48) => @ORIENT("R0");
+//   %output_port_symbol = @DEFINE-SYMBOL(box=[0, -1, 2, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(0, -0.9) (0, 0.9) (1.1, 0.9) (2, 0) (1.1, -0.9) (0, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="left");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(1, 1.6)
+//     };
+//   %port_8 = $IO_PORT @ATTACH &"CMP_DOUT" => @PLACE(-115, -8) => @ORIENT("R0");
+//   %port_8 @SET-SYMBOL %output_port_symbol;
+//   %port_8 @TEXT("CMP\_DOUT", key="netname");
+//   %port_9 = $IO_PORT @ATTACH &"CMP_CLK" => @PLACE(-113, -4) => @ORIENT("R0");
+//   %port_9 @SET-SYMBOL %input_port_symbol;
+//   %port_9 @TEXT("CMP\_CLK", key="netname");
+//   %bus_port_type_10 = @DEFINE(roles=[["p", "net"], ["p1", "net"], ["p2", "net"], ["p3", "net"], ["p4", "net"], ["p5", "net"]]) {};
+//   %bus_port_type_10_symbol = @DEFINE-SYMBOL {%pin = (0, 0) @PIN(terminal=["p", "p1", "p2", "p3", "p4", "p5"])};
+//   %port_10 = %bus_port_type_10 @ATTACH &"LF_CON" &"LF_RST" &"LF_SI" &"LF_SO" &"LF_RINT" &"LF_CHOP" => @PLACE(-113, 4) => @ORIENT("R0");
+//   %port_10 @SET-SYMBOL %bus_port_type_10_symbol;
+//   %port_10_marker = $IO_PORT @ATTACH &"LF_CON" => @PLACE(-113, 4) => @ORIENT("R0");
+//   {&"LF_CON"} @WIRE(mode="straight") {%port_10_marker::pin %port_10::pin};
+//   %port_10_marker @SET-SYMBOL %input_port_symbol;
+//   %port_10_marker @TEXT("LF\_CON,LF\_RST,LF\_SI,LF\_SO,LF\_RINT,LF\_CHOP", key="netname");
+//   %port_11 = $IO_PORT @ATTACH &"CMP_CHOP" => @PLACE(-113, 8) => @ORIENT("R0");
+//   %port_11 @SET-SYMBOL %input_port_symbol;
+//   %port_11 @TEXT("CMP\_CHOP", key="netname");
+//   %bus_port_type_12 = @DEFINE(roles=[["p", "net"], ["p1", "net"], ["p2", "net"]]) {};
+//   %bus_port_type_12_symbol = @DEFINE-SYMBOL {%pin = (0, 0) @PIN(terminal=["p", "p1", "p2"])};
+//   %port_12 = %bus_port_type_12 @ATTACH &"FIR_SHIFT" &"FIR_RST" &"FIR_DIN" => @PLACE(-113, 0) => @ORIENT("R0");
+//   %port_12 @SET-SYMBOL %bus_port_type_12_symbol;
+//   %port_12_marker = $IO_PORT @ATTACH &"FIR_SHIFT" => @PLACE(-113, 0) => @ORIENT("R0");
+//   {&"FIR_SHIFT"} @WIRE(mode="straight") {%port_12_marker::pin %port_12::pin};
+//   %port_12_marker @SET-SYMBOL %input_port_symbol;
+//   %port_12_marker @TEXT("FIR\_SHIFT,FIR\_RST,FIR\_DIN", key="netname");
+//   %port_13 = $IO_PORT @ATTACH &"GNDA" => @PLACE(-113, 36) => @ORIENT("R0");
+//   %p0 = (-60, 56);
+//   %wire_0 = &"net7" @WIRE(mode="straight") {%p0 #"W8":1};
+//   %p1 = (-60, 48);
+//   %wire_1 = &"net7" @WIRE(mode="straight") {%p1 #"W9":1};
+//   %wire_2 = &"net7" @WIRE(mode="straight") {%p1 %p0};
+//   %wire_3 = &"net7" @WIRE(mode="straight") {#"W6":2 %p1};
+//   %wire_4 = &"net5" @WIRE(mode="straight") {#"R0":2 #"W5":1};
+//   %p2 = (-58, -39);
+//   %p3 = (-58, -30);
+//   %wire_5 = &"net4" @WIRE(mode="straight") {%p2 %p3};
+//   %wire_6 = &"net4" @WIRE(mode="straight") {%p3 #"R0":1};
+//   %p4 = (-50, -39);
+//   %wire_7 = &"net4" @WIRE(mode="straight") {#"W3":1 %p4};
+//   %wire_8 = &"net4" @WIRE(mode="straight") {%p2 %p4};
+//   %p5 = (-66, -39);
+//   %wire_9 = &"net4" @WIRE(mode="straight") {#"W2":1 %p5};
+//   %wire_10 = &"net4" @WIRE(mode="straight") {#"R2":2 %p3};
+//   %wire_11 = &"net4" @WIRE(mode="straight") {%p5 %p2};
+//   %p6 = (-60, 38);
+//   %wire_12 = &"net3" @WIRE(mode="straight") {%p6 #"W10":1};
+//   %p7 = (-60, 30);
+//   %wire_13 = &"net3" @WIRE(mode="straight") {%p7 #"W11":1};
+//   %wire_14 = &"net3" @WIRE(mode="straight") {%p7 %p6};
+//   %wire_15 = &"net3" @WIRE(mode="straight") {#"W7":2 %p6};
+//   %wire_16 = &"net2" @WIRE(mode="straight") {#"W4":2 #"R2":1};
+//   %wire_17 = &"DN" @WIRE(mode="straight") {#"I3":2 %marker_84};
+//   %wire_17 @TEXT("DN", size=1, halign="middle", valign="baseline") => @PLACE(131, -3.3);
+//   %p8 = (148, 0);
+//   %wire_18 = &"DP" @WIRE(mode="straight") {%p8 #"I64":2};
+//   %p9 = (133, 0);
+//   %wire_19 = &"DP" @WIRE(mode="straight") {#"I3":3 %p9};
+//   %wire_19 @TEXT("DP", size=1, halign="middle", valign="baseline") => @PLACE(131, 0.7);
+//   %wire_18 @TEXT("DP", size=1, halign="middle", valign="baseline") => @PLACE(150, 0.7);
+//   %p10 = (-50, -51);
+//   %wire_20 = &"VCMFB" @WIRE(mode="straight") {%p10 #"W3":2};
+//   %p11 = (-66, -51);
+//   %wire_21 = &"VCMFB" @WIRE(mode="straight") {%p11 #"W2":2};
+//   %p12 = (-58, -51);
+//   %wire_22 = &"VCMFB" @WIRE(mode="straight") {%p11 %p12};
+//   %p13 = (-58, -58);
+//   %wire_23 = &"VCMFB" @WIRE(mode="straight") {%p13 %p12};
+//   %wire_24 = &"VCMFB" @WIRE(mode="straight") {%p12 %p10};
+//   %p14 = (-55, -67);
+//   %wire_25 = &"VCMFB" @WIRE(mode="straight") {%p14 #"W1":1};
+//   %p15 = (-55, -58);
+//   %wire_26 = &"VCMFB" @WIRE(mode="straight") {%p15 #"C2":2};
+//   %wire_27 = &"VCMFB" @WIRE(mode="straight") {%p14 %p15};
+//   %wire_28 = &"VCMFB" @WIRE(mode="straight") {%p13 %p15};
+//   %p16 = (-61, -58);
+//   %wire_29 = &"VCMFB" @WIRE(mode="straight") {%p16 %p13};
+//   %p17 = (-61, -67);
+//   %wire_30 = &"VCMFB" @WIRE(mode="straight") {%p17 %p16};
+//   %wire_31 = &"VCMFB" @WIRE(mode="straight") {#"W0":2 %p17};
+//   %wire_32 = &"VCMFB" @WIRE(mode="straight") {#"C1":2 %p16};
+//   %p18 = (-40, -7);
+//   %wire_33 = &"VCMFB" @WIRE(mode="straight") {#"I0":7 %p18};
+//   %wire_33 @TEXT("VCMFB", size=1, halign="middle", valign="baseline") => @PLACE(-42, -6.3);
+//   %wire_23 @TEXT("VCMFB", size=1, halign="middle", valign="baseline") => @PLACE(-58, -60.3);
+//   %p19 = (-41, 56);
+//   %wire_34 = &"VCMP" @WIRE(mode="straight") {#"W8":2 %p19};
+//   %p20 = (-42, 5);
+//   %wire_35 = &"VCMP" @WIRE(mode="straight") {#"I0":9 %p20};
+//   %wire_35 @TEXT("VCMP", size=1, halign="start", valign="baseline") => @PLACE(-45.6, 5.7);
+//   %wire_34 @TEXT("VCMP", size=1, halign="middle", valign="baseline") => @PLACE(-42, 56.7);
+//   %wire_36 = &"net8" @WIRE(mode="straight") {#"I68":2 #"I67":2};
+//   %p21 = (-46, -34);
+//   %wire_37 = &"SO_N" @WIRE(mode="straight") {%p21 #"W5":3};
+//   %p22 = (-84, -34);
+//   %wire_38 = &"SO_N" @WIRE(mode="straight") {%p22 #"W4":3};
+//   %p23 = (168, 88);
+//   %wire_39 = &"SO_N" @WIRE(mode="straight") {#"I71":2 %p23};
+//   %wire_39 @TEXT("SO\_N", size=1, halign="middle", valign="baseline") => @PLACE(167, 88.7);
+//   %wire_38 @TEXT("SO\_N", size=1, halign="middle", valign="baseline") => @PLACE(-82, -33.3);
+//   %wire_37 @TEXT("SO\_N", size=1, halign="middle", valign="baseline") => @PLACE(-44, -33.3);
+//   %wire_40 = &"SI_P" @WIRE(mode="straight") {#"I74":2 #"I75":1};
+//   %p24 = (-75, -7);
+//   %wire_41 = &"SI_P" @WIRE(mode="straight") {%p24 #"I0":6};
+//   %wire_41 @TEXT("SI\_P", size=1, halign="middle", valign="baseline") => @PLACE(-73, -6.3);
+//   %wire_40 @TEXT("SI\_P", size=1, halign="middle", valign="baseline") => @PLACE(168, 67.7);
+//   %p25 = (194, 67);
+//   %wire_42 = &"SI_N" @WIRE(mode="straight") {#"I75":2 %p25};
+//   %p26 = (-75, -9);
+//   %wire_43 = &"SI_N" @WIRE(mode="straight") {%p26 #"I0":5};
+//   %wire_43 @TEXT("SI\_N", size=1, halign="middle", valign="baseline") => @PLACE(-73, -8.3);
+//   %wire_42 @TEXT("SI\_N", size=1, halign="middle", valign="baseline") => @PLACE(193, 67.7);
+//   %p27 = (-55, 44);
+//   %wire_44 = &"RST_N" @WIRE(mode="straight") {%p27 #"W9":3};
+//   %p28 = (-55, 34);
+//   %wire_45 = &"RST_N" @WIRE(mode="straight") {%p28 #"W10":3};
+//   %p29 = (-78, 44);
+//   %wire_46 = &"RST_N" @WIRE(mode="straight") {%p29 #"W6":3};
+//   %p30 = (-78, 34);
+//   %wire_47 = &"RST_N" @WIRE(mode="straight") {%p30 #"W7":3};
+//   %wire_48 = &"RST_N" @WIRE(mode="straight") {#"I79":2 #"I78":1};
+//   %wire_48 @TEXT("RST\_N", size=1, halign="middle", valign="baseline") => @PLACE(167, 28.7);
+//   %wire_47 @TEXT("RST\_N", size=1, halign="middle", valign="baseline") => @PLACE(-75, 34.7);
+//   %wire_46 @TEXT("RST\_N", size=1, halign="middle", valign="baseline") => @PLACE(-75, 44.7);
+//   %wire_45 @TEXT("RST\_N", size=1, halign="middle", valign="baseline") => @PLACE(-52, 34.7);
+//   %wire_44 @TEXT("RST\_N", size=1, halign="middle", valign="baseline") => @PLACE(-52, 44.7);
+//   %wire_49 = {&"VFIRP3_3" &"VFIRP3_2" &"VFIRP3_1" &"VFIRP3_0"} @WIRE(mode="straight") {%bundle_4:4 %bundle_0:1};
+//   %wire_49 @TEXT("VFIRP3<3:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(43.3, 28);
+//   %p31 = (-74, -42);
+//   %wire_50 = &"RINT_N" @WIRE(mode="straight") {%p31 #"W2":3};
+//   %p32 = (-42, -42);
+//   %wire_51 = &"RINT_N" @WIRE(mode="straight") {%p32 #"W3":3};
+//   %p33 = (-51, -63);
+//   %wire_52 = &"RINT_N" @WIRE(mode="straight") {#"W1":3 %p33};
+//   %p34 = (-79, -63);
+//   %wire_53 = &"RINT_N" @WIRE(mode="straight") {%p34 #"W0":3};
+//   %p35 = (168, 77);
+//   %wire_54 = &"RINT_N" @WIRE(mode="straight") {#"I72":2 %p35};
+//   %wire_54 @TEXT("RINT\_N", size=1, halign="middle", valign="baseline") => @PLACE(167, 77.7);
+//   %wire_53 @TEXT("RINT\_N", size=1, halign="middle", valign="baseline") => @PLACE(-77, -62.3);
+//   %wire_50 @TEXT("RINT\_N", size=1, halign="middle", valign="top") => @PLACE(-73.3, -41.3);
+//   %wire_52 @TEXT("RINT\_N", size=1, halign="middle", valign="baseline") => @PLACE(-49, -62.3);
+//   %wire_51 @TEXT("RINT\_N", size=1, halign="middle", valign="top") => @PLACE(-42.7, -41.3);
+//   %p36 = (196, 28);
+//   %wire_55 = &"PRT_N" @WIRE(mode="straight") {#"I78":2 %p36};
+//   %p37 = (-55, 52);
+//   %wire_56 = &"PRT_N" @WIRE(mode="straight") {%p37 #"W8":3};
+//   %p38 = (-55, 26);
+//   %wire_57 = &"PRT_N" @WIRE(mode="straight") {%p38 #"W11":3};
+//   %wire_55 @TEXT("PRT\_N", size=1, halign="middle", valign="baseline") => @PLACE(194, 28.7);
+//   %wire_57 @TEXT("PRT\_N", size=1, halign="middle", valign="baseline") => @PLACE(-52, 26.7);
+//   %wire_56 @TEXT("PRT\_N", size=1, halign="middle", valign="baseline") => @PLACE(-52, 52.7);
+//   %p39 = (-9, 15);
+//   %wire_58 = &"CON_PN" @WIRE(mode="straight") {%p39 #"W12":3};
+//   %p40 = (-9, -19);
+//   %wire_59 = &"CON_PN" @WIRE(mode="straight") {#"W15":3 %p40};
+//   %p41 = (196, 40);
+//   %wire_60 = &"CON_PN" @WIRE(mode="straight") {#"I67":3 %p41};
+//   %wire_60 @TEXT("CON\_PN", size=1, halign="middle", valign="baseline") => @PLACE(194, 40.7);
+//   %wire_59 @TEXT("CON\_PN", size=1, halign="middle", valign="baseline") => @PLACE(-7, -20.3);
+//   %wire_58 @TEXT("CON\_PN", size=1, halign="middle", valign="top") => @PLACE(-7, 16.3);
+//   %p42 = (154, -46);
+//   %wire_61 = {&"DFIR_N_2" &"DFIR_N_1" &"DFIR_N_0"} @WIRE(mode="straight") {%p42 %bundle_14:2};
+//   %wire_61 @TEXT("DFIR\_N<2:0>", size=1, halign="middle", valign="baseline") => @PLACE(158, -45.3);
+//   %p43 = (-9, 7);
+//   %wire_62 = &"CON_NN" @WIRE(mode="straight") {#"W13":3 %p43};
+//   %p44 = (-9, -11);
+//   %wire_63 = &"CON_NN" @WIRE(mode="straight") {#"W14":3 %p44};
+//   %p45 = (196, 52);
+//   %wire_64 = &"CON_NN" @WIRE(mode="straight") {#"I66":3 %p45};
+//   %wire_64 @TEXT("CON\_NN", size=1, halign="middle", valign="baseline") => @PLACE(194, 52.7);
+//   %wire_63 @TEXT("CON\_NN", size=1, halign="middle", valign="baseline") => @PLACE(-7, -12.3);
+//   %wire_62 @TEXT("CON\_NN", size=1, halign="middle", valign="baseline") => @PLACE(-7, 7.7);
+//   %p46 = (157, -56);
+//   %wire_65 = {&"DFIR_P_2" &"DFIR_P_1" &"DFIR_P_0" &"DFIR_PNC"} @WIRE(mode="straight") {#"I80":9 %p46};
+//   %wire_65 @TEXT("DFIR\_P<2:0>,DFIR\_PNC", size=1, halign="middle", valign="baseline") => @PLACE(154, -55.3);
+//   %wire_66 = {&"VFIRN1_1" &"VFIRN1_0"} @WIRE(mode="straight") {%bundle_2:4 %bundle_6:1};
+//   %wire_66 @TEXT("VFIRN1<1:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(63.3, -32);
+//   %p47 = (186, -46);
+//   %wire_67 = {&"DFIR_P_2" &"DFIR_P_1" &"DFIR_P_0"} @WIRE(mode="straight") {%bundle_14:1 %p47};
+//   %wire_67 @TEXT("DFIR\_P<2:0>", size=1, halign="middle", valign="baseline") => @PLACE(184, -45.3);
+//   %p48 = (-41, 30);
+//   %wire_68 = &"VCMN" @WIRE(mode="straight") {#"W11":2 %p48};
+//   %p49 = (-42, 3);
+//   %wire_69 = &"VCMN" @WIRE(mode="straight") {#"I0":8 %p49};
+//   %wire_69 @TEXT("VCMN", size=1, halign="start", valign="baseline") => @PLACE(-45.6, 3.7);
+//   %wire_68 @TEXT("VCMN", size=1, halign="middle", valign="baseline") => @PLACE(-42, 30.7);
+//   %wire_70 = &"VFIRN0" @WIRE(mode="straight") {#"I54":4 #"I45":1};
+//   %wire_70 @TEXT("VFIRN0", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(73.3, -32);
+//   %wire_71 = {&"VFIRN3_3" &"VFIRN3_2" &"VFIRN3_1" &"VFIRN3_0"} @WIRE(mode="straight") {%bundle_5:4 %bundle_10:1};
+//   %wire_71 @TEXT("VFIRN3<3:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(43.3, -32);
+//   %wire_72 = &"VFIRP0" @WIRE(mode="straight") {#"I56":4 #"I59":1};
+//   %wire_72 @TEXT("VFIRP0", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(73.3, 28);
+//   %p50 = (44, -58);
+//   %wire_73 = &"FIR_DINP" @WIRE(mode="straight") {%p50 %bundle_5:1};
+//   %p51 = (141, -31);
+//   %wire_74 = &"FIR_DINP" @WIRE(mode="straight") {%p51 #"I77":2};
+//   %wire_74 @TEXT("FIR\_DINP", size=1, halign="middle", valign="baseline") => @PLACE(144, -30.3);
+//   %wire_73 @TEXT("FIR\_DINP", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(43.3, -56);
+//   %p52 = (74, -58);
+//   %wire_75 = &"DFIR_P_0" @WIRE(mode="straight") {%p52 #"I54":1};
+//   %wire_75 @TEXT("DFIR\_P\_0", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(73.3, -57);
+//   %p53 = (141, 67);
+//   %wire_76 = &"LF_SI" @WIRE(mode="straight") {#"I74":1 %p53};
+//   %wire_76 @TEXT("LF\_SI", size=1, halign="middle", valign="baseline") => @PLACE(143, 67.7);
+//   %p54 = (-14, 3);
+//   %wire_77 = &"VCMPP" @WIRE(mode="straight") {%p54 #"W13":1};
+//   %p55 = (-14, 11);
+//   %wire_78 = &"VCMPP" @WIRE(mode="straight") {%p55 #"W12":1};
+//   %p56 = (-41, 48);
+//   %wire_79 = &"VCMPP" @WIRE(mode="straight") {#"W9":2 %p56};
+//   %p57 = (-14, 0);
+//   %wire_80 = &"VCMPP" @WIRE(mode="straight") {#"I0":3 %p57};
+//   %wire_81 = &"VCMPP" @WIRE(mode="straight") {%p57 %p54};
+//   %p58 = (-89, -30);
+//   %wire_82 = &"VCMPP" @WIRE(mode="straight") {%p58 #"W4":1};
+//   %wire_83 = &"VCMPP" @WIRE(mode="straight") {%p54 %p55};
+//   %wire_84 = &"VCMPP" @WIRE(mode="straight") {%p57 #"I3":7};
+//   %wire_84 @TEXT("VCMPP", size=1, halign="middle", valign="baseline") => @PLACE(34, 0.7);
+//   %wire_82 @TEXT("VCMPP", size=1, halign="middle", valign="baseline") => @PLACE(-87, -29.3);
+//   %wire_79 @TEXT("VCMPP", size=1, halign="middle", valign="baseline") => @PLACE(-42, 48.7);
+//   %p59 = (146, -4);
+//   %wire_85 = &"CMP_CHOP" @WIRE(mode="straight") {#"I64":1 %p59};
+//   %wire_85 @TEXT("CMP\_CHOP", size=1, halign="middle", valign="baseline") => @PLACE(147, -3.3);
+//   %p60 = (143, 88);
+//   %wire_86 = &"LF_SO" @WIRE(mode="straight") {#"I71":1 %p60};
+//   %wire_86 @TEXT("LF\_SO", size=1, halign="middle", valign="baseline") => @PLACE(145, 88.7);
+//   %p61 = (-14, -4);
+//   %wire_87 = &"VCMPN" @WIRE(mode="straight") {%p61 #"I3":6};
+//   %p62 = (-14, -15);
+//   %wire_88 = &"VCMPN" @WIRE(mode="straight") {%p62 #"W15":1};
+//   %p63 = (-14, -7);
+//   %wire_89 = &"VCMPN" @WIRE(mode="straight") {%p63 #"W14":1};
+//   %wire_90 = &"VCMPN" @WIRE(mode="straight") {%p62 %p63};
+//   %p64 = (-27, -30);
+//   %wire_91 = &"VCMPN" @WIRE(mode="straight") {#"W5":2 %p64};
+//   %p65 = (-41, 38);
+//   %wire_92 = &"VCMPN" @WIRE(mode="straight") {#"W10":2 %p65};
+//   %wire_93 = &"VCMPN" @WIRE(mode="straight") {#"I0":2 %p61};
+//   %wire_94 = &"VCMPN" @WIRE(mode="straight") {%p63 %p61};
+//   %wire_87 @TEXT("VCMPN", size=1, halign="middle", valign="baseline") => @PLACE(34, -3.3);
+//   %wire_92 @TEXT("VCMPN", size=1, halign="middle", valign="baseline") => @PLACE(-42, 38.7);
+//   %wire_91 @TEXT("VCMPN", size=1, halign="middle", valign="baseline") => @PLACE(-29, -29.3);
+//   %wire_95 = &"VREF" @WIRE(mode="straight") {%bundle_11:5 %bundle_12:5};
+//   %p66 = (34, 43);
+//   %wire_96 = &"VREF" @WIRE(mode="straight") {%p66 %bundle_4:5};
+//   %wire_97 = &"VREF" @WIRE(mode="straight") {%bundle_4:5 %bundle_11:5};
+//   %wire_98 = &"VREF" @WIRE(mode="straight") {%bundle_5:5 %bundle_13:5};
+//   %wire_99 = &"VREF" @WIRE(mode="straight") {%bundle_2:5 #"I54":5};
+//   %wire_100 = &"VREF" @WIRE(mode="straight") {%bundle_13:5 %bundle_2:5};
+//   %wire_101 = &"VREF" @WIRE(mode="straight") {%bundle_12:5 #"I56":5};
+//   %p67 = (34, -47);
+//   %wire_102 = &"VREF" @WIRE(mode="straight") {%p67 %bundle_5:5};
+//   %wire_96 @TEXT("VREF", size=1, halign="middle", valign="top") => @PLACE(36, 43.3);
+//   %wire_102 @TEXT("VREF", size=1, halign="middle", valign="baseline") => @PLACE(36, -47.3);
+//   %wire_103 = {&"VFIRP1_1" &"VFIRP1_0"} @WIRE(mode="straight") {%bundle_12:4 %bundle_9:1};
+//   %wire_103 @TEXT("VFIRP1<1:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(63.3, 28);
+//   %p68 = (74, 54);
+//   %wire_104 = &"DFIR_N_0" @WIRE(mode="straight") {%p68 #"I56":1};
+//   %wire_104 @TEXT("DFIR\_N\_0", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(73.3, 53);
+//   %p69 = (26, 11);
+//   %p70 = (44, 11);
+//   %wire_105 = &"VINTP" @WIRE(mode="straight") {%p69 %p70};
+//   %p71 = (74, 11);
+//   %p72 = (85, 11);
+//   %wire_106 = &"VINTP" @WIRE(mode="straight") {%p71 %p72};
+//   %p73 = (64, 11);
+//   %wire_107 = &"VINTP" @WIRE(mode="straight") {%p73 %p71};
+//   %p74 = (54, 11);
+//   %wire_108 = &"VINTP" @WIRE(mode="straight") {%p74 %p73};
+//   %wire_109 = &"VINTP" @WIRE(mode="straight") {%p70 %p74};
+//   %wire_110 = &"VINTP" @WIRE(mode="straight") {%bundle_8:2 %p72};
+//   %wire_111 = &"VINTP" @WIRE(mode="straight") {#"C0":1 %p69};
+//   %wire_112 = &"VINTP" @WIRE(mode="straight") {%bundle_3:2 %p74};
+//   %p75 = (16, 11);
+//   %wire_113 = &"VINTP" @WIRE(mode="straight") {#"W12":2 %p75};
+//   %p76 = (8, -7);
+//   %wire_114 = &"VINTP" @WIRE(mode="straight") {%p76 %p75};
+//   %wire_115 = &"VINTP" @WIRE(mode="straight") {#"W14":2 %p76};
+//   %p77 = (-83, -58);
+//   %wire_116 = &"VINTP" @WIRE(mode="straight") {%p77 #"C1":1};
+//   %p78 = (-83, -67);
+//   %wire_117 = &"VINTP" @WIRE(mode="straight") {%p78 #"W0":1};
+//   %wire_118 = &"VINTP" @WIRE(mode="straight") {%p75 %p69};
+//   %wire_119 = &"VINTP" @WIRE(mode="straight") {%p78 %p77};
+//   %p79 = (-89, -58);
+//   %wire_120 = &"VINTP" @WIRE(mode="straight") {%p79 %p77};
+//   %wire_121 = &"VINTP" @WIRE(mode="straight") {%bundle_0:2 %p70};
+//   %wire_122 = &"VINTP" @WIRE(mode="straight") {%bundle_9:2 %p73};
+//   %wire_123 = &"VINTP" @WIRE(mode="straight") {#"I59":2 %p71};
+//   %wire_118 @TEXT("VINTP", size=1, halign="middle", valign="baseline") => @PLACE(21, 8.7);
+//   %wire_120 @TEXT("VINTP", size=1, halign="middle", valign="baseline") => @PLACE(-87, -57.3);
+//   %p80 = (165, 54);
+//   %wire_124 = &"LF_CHOP" @WIRE(mode="straight") {%p80 #"I66":2};
+//   %p81 = (139, 42);
+//   %wire_125 = &"LF_CHOP" @WIRE(mode="straight") {%p81 #"I68":1};
+//   %wire_125 @TEXT("LF\_CHOP", size=1, halign="middle", valign="baseline") => @PLACE(142, 42.7);
+//   %wire_124 @TEXT("LF\_CHOP", size=1, halign="middle", valign="baseline") => @PLACE(168, 54.7);
+//   %p82 = (143, 77);
+//   %wire_126 = &"LF_RINT" @WIRE(mode="straight") {%p82 #"I72":1};
+//   %wire_126 @TEXT("LF\_RINT", size=1, halign="middle", valign="baseline") => @PLACE(145, 77.7);
+//   %wire_127 = {&"VFIRP2_2" &"VFIRP2_1" &"VFIRP2_0"} @WIRE(mode="straight") {%bundle_11:4 %bundle_3:1};
+//   %wire_127 @TEXT("VFIRP2<2:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(53.3, 28);
+//   %p83 = (187, -58);
+//   %wire_128 = &"FIR_RST" @WIRE(mode="straight") {#"I80":7 %p83};
+//   %wire_128 @TEXT("FIR\_RST", size=1, halign="middle", valign="baseline") => @PLACE(185, -57.3);
+//   %p84 = (178, -2);
+//   %wire_129 = &"CMP_DOUT" @WIRE(mode="straight") {#"I64":3 %p84};
+//   %wire_129 @TEXT("CMP\_DOUT", size=1, halign="middle", valign="baseline") => @PLACE(177, -1.3);
+//   %p85 = (135, -8);
+//   %wire_130 = &"CMP_CLK" @WIRE(mode="straight") {#"I3":1 %p85};
+//   %wire_130 @TEXT("CMP\_CLK", size=1, halign="middle", valign="baseline") => @PLACE(133, -7.3);
+//   %p86 = (85, -28);
+//   %wire_131 = &"GNDA" @WIRE(mode="straight") {%p86 %bundle_1:1};
+//   %wire_132 = &"GNDA" @WIRE(mode="straight") {%bundle_4:2 %bundle_11:2};
+//   %wire_133 = &"GNDA" @WIRE(mode="straight") {%bundle_11:2 %bundle_12:2};
+//   %p87 = (26, 22);
+//   %p88 = (32, 22);
+//   %wire_134 = &"GNDA" @WIRE(mode="straight") {%p87 %p88};
+//   %wire_135 = &"GNDA" @WIRE(mode="straight") {%p87 #"C0":2};
+//   %p89 = (26, -26);
+//   %wire_136 = &"GNDA" @WIRE(mode="straight") {%p89 #"C6":2};
+//   %p90 = (32, -26);
+//   %wire_137 = &"GNDA" @WIRE(mode="straight") {%p89 %p90};
+//   %p91 = (5, 15);
+//   %wire_138 = &"GNDA" @WIRE(mode="straight") {#"W12":4 %p91};
+//   %p92 = (5, 7);
+//   %wire_139 = &"GNDA" @WIRE(mode="straight") {#"W13":4 %p92};
+//   %p93 = (-41, 44);
+//   %wire_140 = &"GNDA" @WIRE(mode="straight") {#"W9":4 %p93};
+//   %p94 = (-41, 52);
+//   %wire_141 = &"GNDA" @WIRE(mode="straight") {#"W8":4 %p94};
+//   %p95 = (-64, 44);
+//   %wire_142 = &"GNDA" @WIRE(mode="straight") {#"W6":4 %p95};
+//   %p96 = (5, -19);
+//   %wire_143 = &"GNDA" @WIRE(mode="straight") {#"W15":4 %p96};
+//   %p97 = (5, -11);
+//   %wire_144 = &"GNDA" @WIRE(mode="straight") {#"W14":4 %p97};
+//   %p98 = (-32, -34);
+//   %wire_145 = &"GNDA" @WIRE(mode="straight") {#"W5":4 %p98};
+//   %p99 = (-41, 34);
+//   %wire_146 = &"GNDA" @WIRE(mode="straight") {#"W10":4 %p99};
+//   %p100 = (-41, 26);
+//   %wire_147 = &"GNDA" @WIRE(mode="straight") {#"W11":4 %p100};
+//   %p101 = (-64, 34);
+//   %wire_148 = &"GNDA" @WIRE(mode="straight") {#"W7":4 %p101};
+//   %p102 = (-70, -34);
+//   %wire_149 = &"GNDA" @WIRE(mode="straight") {#"W4":4 %p102};
+//   %p103 = (-37, -63);
+//   %wire_150 = &"GNDA" @WIRE(mode="straight") {%p103 #"W1":4};
+//   %p104 = (-73, -48);
+//   %wire_151 = &"GNDA" @WIRE(mode="straight") {#"W2":4 %p104};
+//   %p105 = (-65, -63);
+//   %wire_152 = &"GNDA" @WIRE(mode="straight") {#"W0":4 %p105};
+//   %p106 = (-43, -48);
+//   %wire_153 = &"GNDA" @WIRE(mode="straight") {#"W3":4 %p106};
+//   %p107 = (85, 24);
+//   %wire_154 = &"GNDA" @WIRE(mode="straight") {%p107 %bundle_8:1};
+//   %wire_155 = &"GNDA" @WIRE(mode="straight") {%bundle_12:2 #"I56":2};
+//   %wire_156 = &"GNDA" @WIRE(mode="straight") {%bundle_13:2 %bundle_2:2};
+//   %wire_157 = &"GNDA" @WIRE(mode="straight") {%bundle_2:2 #"I54":2};
+//   %p108 = (34, -49);
+//   %wire_158 = &"GNDA" @WIRE(mode="straight") {%p108 %bundle_5:2};
+//   %wire_159 = &"GNDA" @WIRE(mode="straight") {%bundle_5:2 %bundle_13:2};
+//   %p109 = (34, 45);
+//   %wire_160 = &"GNDA" @WIRE(mode="straight") {%p109 %bundle_4:2};
+//   %p110 = (-59, -14);
+//   %p111 = (-57, -14);
+//   %wire_161 = &"GNDA" @WIRE(mode="straight") {%p110 %p111};
+//   %wire_162 = &"GNDA" @WIRE(mode="straight") {%p111 #"I0":1};
+//   %wire_161 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-59, -13.3);
+//   %wire_160 @TEXT("GNDA", size=1, halign="middle", valign="top") => @PLACE(36, 45.3);
+//   %wire_158 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(36, -49.3);
+//   %wire_152 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-67, -62.3);
+//   %wire_151 @TEXT("GNDA", size=1, halign="middle", valign="top") => @PLACE(-72.7, -47);
+//   %wire_150 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-39, -62.3);
+//   %wire_149 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-72, -33.3);
+//   %wire_148 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-66, 34.7);
+//   %wire_147 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-43, 26.7);
+//   %wire_146 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-43, 34.7);
+//   %wire_145 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-34, -33.3);
+//   %wire_144 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(3, -10.3);
+//   %wire_143 @TEXT("GNDA", size=1, halign="middle", valign="top") => @PLACE(3, -19.7);
+//   %wire_142 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-66, 44.7);
+//   %wire_141 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-43, 52.7);
+//   %wire_140 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(-43, 44.7);
+//   %wire_139 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(3, 7.7);
+//   %wire_138 @TEXT("GNDA", size=1, halign="middle", valign="top") => @PLACE(3, 16.3);
+//   %wire_153 @TEXT("GNDA", size=1, halign="middle", valign="top") => @PLACE(-43.3, -47);
+//   %wire_137 @TEXT("GNDA", size=1, halign="middle", valign="baseline") => @PLACE(29, -25.3);
+//   %wire_134 @TEXT("GNDA", size=1, halign="middle", valign="top") => @PLACE(29, 21.3);
+//   %wire_131 @TEXT("GNDA", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(84.3, -26);
+//   %wire_154 @TEXT("GNDA", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(84.3, 22);
+//   %p112 = (54, -58);
+//   %wire_163 = &"DFIR_P_2" @WIRE(mode="straight") {%p112 %bundle_13:1};
+//   %wire_163 @TEXT("DFIR\_P\_2", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(53.3, -57);
+//   %p113 = (165, 38);
+//   %wire_164 = &"LF_CON" @WIRE(mode="straight") {%p113 #"I67":1};
+//   %p114 = (165, 50);
+//   %wire_165 = &"LF_CON" @WIRE(mode="straight") {%p114 #"I66":1};
+//   %wire_164 @TEXT("LF\_CON", size=1, halign="middle", valign="baseline") => @PLACE(168, 38.7);
+//   %wire_165 @TEXT("LF\_CON", size=1, halign="middle", valign="baseline") => @PLACE(168, 50.7);
+//   %p115 = (44, 54);
+//   %wire_166 = &"FIR_DINN" @WIRE(mode="straight") {%p115 %bundle_4:1};
+//   %wire_167 = &"FIR_DINN" @WIRE(mode="straight") {#"I77":1 #"I76":2};
+//   %wire_166 @TEXT("FIR\_DINN", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(43.3, 52);
+//   %wire_167 @TEXT("FIR\_DINN", size=1, halign="middle", valign="baseline") => @PLACE(171, -30.3);
+//   %p116 = (143, 28);
+//   %wire_168 = &"LF_RST" @WIRE(mode="straight") {%p116 #"I79":1};
+//   %wire_168 @TEXT("LF\_RST", size=1, halign="middle", valign="baseline") => @PLACE(145, 28.7);
+//   %p117 = (85, -15);
+//   %wire_169 = &"VINTN" @WIRE(mode="straight") {%bundle_1:2 %p117};
+//   %p118 = (44, -15);
+//   %wire_170 = &"VINTN" @WIRE(mode="straight") {%bundle_10:2 %p118};
+//   %p119 = (26, -15);
+//   %wire_171 = &"VINTN" @WIRE(mode="straight") {%p119 %p118};
+//   %p120 = (16, -15);
+//   %wire_172 = &"VINTN" @WIRE(mode="straight") {%p120 %p119};
+//   %p121 = (54, -15);
+//   %p122 = (64, -15);
+//   %wire_173 = &"VINTN" @WIRE(mode="straight") {%p121 %p122};
+//   %wire_174 = &"VINTN" @WIRE(mode="straight") {%bundle_7:2 %p121};
+//   %wire_175 = &"VINTN" @WIRE(mode="straight") {#"C6":1 %p119};
+//   %wire_176 = &"VINTN" @WIRE(mode="straight") {%bundle_6:2 %p122};
+//   %p123 = (74, -15);
+//   %wire_177 = &"VINTN" @WIRE(mode="straight") {%p122 %p123};
+//   %wire_178 = &"VINTN" @WIRE(mode="straight") {#"I45":2 %p123};
+//   %wire_179 = &"VINTN" @WIRE(mode="straight") {%p123 %p117};
+//   %wire_180 = &"VINTN" @WIRE(mode="straight") {%p118 %p121};
+//   %p124 = (8, 3);
+//   %wire_181 = &"VINTN" @WIRE(mode="straight") {#"W13":2 %p124};
+//   %wire_182 = &"VINTN" @WIRE(mode="straight") {%p124 %p120};
+//   %wire_183 = &"VINTN" @WIRE(mode="straight") {#"W15":2 %p120};
+//   %p125 = (-33, -58);
+//   %p126 = (-27, -58);
+//   %wire_184 = &"VINTN" @WIRE(mode="straight") {%p125 %p126};
+//   %p127 = (-33, -67);
+//   %wire_185 = &"VINTN" @WIRE(mode="straight") {%p127 %p125};
+//   %wire_186 = &"VINTN" @WIRE(mode="straight") {#"C2":1 %p125};
+//   %wire_187 = &"VINTN" @WIRE(mode="straight") {#"W1":2 %p127};
+//   %wire_172 @TEXT("VINTN", size=1, halign="middle", valign="baseline") => @PLACE(21, -14.3);
+//   %wire_184 @TEXT("VINTN", size=1, halign="middle", valign="baseline") => @PLACE(-29, -57.3);
+//   %wire_188 = {&"VFIRN2_2" &"VFIRN2_1" &"VFIRN2_0"} @WIRE(mode="straight") {%bundle_13:4 %bundle_7:1};
+//   %wire_188 @TEXT("VFIRN2<2:0>", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(53.3, -32);
+//   %p128 = (54, 54);
+//   %wire_189 = &"DFIR_N_2" @WIRE(mode="straight") {%p128 %bundle_11:1};
+//   %wire_189 @TEXT("DFIR\_N\_2", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(53.3, 53);
+//   %p129 = (187, -60);
+//   %wire_190 = &"FIR_DIN" @WIRE(mode="straight") {#"I80":2 %p129};
+//   %p130 = (205, -31);
+//   %wire_191 = &"FIR_DIN" @WIRE(mode="straight") {%p130 #"I76":1};
+//   %wire_191 @TEXT("FIR\_DIN", size=1, halign="middle", valign="baseline") => @PLACE(201, -30.3);
+//   %wire_190 @TEXT("FIR\_DIN", size=1, halign="middle", valign="baseline") => @PLACE(185, -59.3);
+//   %p131 = (187, -56);
+//   %wire_192 = &"FIR_SHIFT" @WIRE(mode="straight") {%p131 #"I80":1};
+//   %wire_192 @TEXT("FIR\_SHIFT", size=1, halign="middle", valign="baseline") => @PLACE(185, -55.3);
+//   %p132 = (64, 54);
+//   %wire_193 = &"DFIR_N_1" @WIRE(mode="straight") {%p132 %bundle_12:1};
+//   %wire_193 @TEXT("DFIR\_N\_1", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(63.3, 53);
+//   %p133 = (-57, 10);
+//   %p134 = (-55, 10);
+//   %wire_194 = &"VDDC" @WIRE(mode="straight") {%p133 %p134};
+//   %wire_195 = &"VDDC" @WIRE(mode="straight") {#"I0":10 %p133};
+//   %wire_194 @TEXT("VDDC", size=1, halign="middle", valign="baseline") => @PLACE(-56, 10.7);
+//   %p135 = (-74, 5);
+//   %wire_196 = &"IB" @WIRE(mode="straight") {%p135 #"I0":4};
+//   %wire_196 @TEXT("IB", size=1, halign="middle", valign="baseline") => @PLACE(-73, 5.7);
+//   %p136 = (157, -60);
+//   %wire_197 = &"GNDD" @WIRE(mode="straight") {%p136 #"I80":6};
+//   %p137 = (113, -14);
+//   %p138 = (115, -14);
+//   %wire_198 = &"GNDD" @WIRE(mode="straight") {%p137 %p138};
+//   %wire_199 = &"GNDD" @WIRE(mode="straight") {%p138 #"I3":4};
+//   %wire_198 @TEXT("GNDD", size=1, halign="middle", valign="baseline") => @PLACE(113, -13.3);
+//   %wire_197 @TEXT("GNDD", size=1, halign="middle", valign="baseline") => @PLACE(158, -59.3);
+//   %p139 = (64, -58);
+//   %wire_200 = &"DFIR_P_1" @WIRE(mode="straight") {%p139 %bundle_2:1};
+//   %wire_200 @TEXT("DFIR\_P\_1", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(63.3, -57);
+//   %p140 = (157, -58);
+//   %wire_201 = &"VDDD" @WIRE(mode="straight") {%p140 #"I80":8};
+//   %p141 = (115, 10);
+//   %wire_202 = &"VDDD" @WIRE(mode="straight") {#"I3":5 %p141};
+//   %p142 = (117, 10);
+//   %wire_203 = &"VDDD" @WIRE(mode="straight") {%p141 %p142};
+//   %wire_203 @TEXT("VDDD", size=1, halign="middle", valign="baseline") => @PLACE(116, 10.7);
+//   %wire_201 @TEXT("VDDD", size=1, halign="middle", valign="baseline") => @PLACE(158, -57.3);
+//   %wire_204 = &"VDDA" @WIRE(mode="straight") {%bundle_11:3 %bundle_12:3};
+//   %wire_205 = &"VDDA" @WIRE(mode="straight") {%bundle_4:3 %bundle_11:3};
+//   %wire_206 = &"VDDA" @WIRE(mode="straight") {%bundle_12:3 #"I56":3};
+//   %p143 = (34, -48);
+//   %wire_207 = &"VDDA" @WIRE(mode="straight") {%p143 %bundle_5:3};
+//   %wire_208 = &"VDDA" @WIRE(mode="straight") {%bundle_5:3 %bundle_13:3};
+//   %p144 = (34, 44);
+//   %wire_209 = &"VDDA" @WIRE(mode="straight") {%p144 %bundle_4:3};
+//   %wire_210 = &"VDDA" @WIRE(mode="straight") {%bundle_13:3 %bundle_2:3};
+//   %wire_211 = &"VDDA" @WIRE(mode="straight") {%bundle_2:3 #"I54":3};
+//   %wire_207 @TEXT("VDDA", size=1, halign="middle", valign="baseline") => @PLACE(36, -48.3);
+//   %wire_209 @TEXT("VDDA", size=1, halign="middle", valign="top") => @PLACE(36, 44.3);
+//   %p145 = (-78, 48);
+//   %wire_212 = &"VINN" @WIRE(mode="straight") {%p145 #"W6":1};
+//   %p146 = (-75, -4);
+//   %wire_213 = &"VINN" @WIRE(mode="straight") {%p146 #"I0":11};
+//   %wire_213 @TEXT("VINN", size=1, halign="middle", valign="baseline") => @PLACE(-73, -3.3);
+//   %wire_212 @TEXT("VINN", size=1, halign="middle", valign="baseline") => @PLACE(-77, 48.7);
+//   %p147 = (-78, 38);
+//   %wire_214 = &"VINP" @WIRE(mode="straight") {%p147 #"W7":1};
+//   %p148 = (-75, 0);
+//   %wire_215 = &"VINP" @WIRE(mode="straight") {%p148 #"I0":12};
+//   %wire_215 @TEXT("VINP", size=1, halign="middle", valign="baseline") => @PLACE(-73, 0.7);
+//   %wire_214 @TEXT("VINP", size=1, halign="middle", valign="baseline") => @PLACE(-77, 38.7);
+//   $JUNCTION @ATTACH %p1 => @PLACE(-60, 48);
+//   $JUNCTION @ATTACH %p2 => @PLACE(-58, -39);
+//   $JUNCTION @ATTACH %p3 => @PLACE(-58, -30);
+//   $JUNCTION @ATTACH %p6 => @PLACE(-60, 38);
+//   $JUNCTION @ATTACH %p12 => @PLACE(-58, -51);
+//   $JUNCTION @ATTACH %p13 => @PLACE(-58, -58);
+//   $JUNCTION @ATTACH %p15 => @PLACE(-55, -58);
+//   $JUNCTION @ATTACH %p16 => @PLACE(-61, -58);
+//   $JUNCTION @ATTACH %p54 => @PLACE(-14, 3);
+//   $JUNCTION @ATTACH %p57 => @PLACE(-14, 0);
+//   $JUNCTION @ATTACH %p61 => @PLACE(-14, -4);
+//   $JUNCTION @ATTACH %p63 => @PLACE(-14, -7);
+//   $JUNCTION @ATTACH %p69 => @PLACE(26, 11);
+//   $JUNCTION @ATTACH %p70 => @PLACE(44, 11);
+//   $JUNCTION @ATTACH %p71 => @PLACE(74, 11);
+//   $JUNCTION @ATTACH %p73 => @PLACE(64, 11);
+//   $JUNCTION @ATTACH %p74 => @PLACE(54, 11);
+//   $JUNCTION @ATTACH %p75 => @PLACE(16, 11);
+//   $JUNCTION @ATTACH %p77 => @PLACE(-83, -58);
+//   $JUNCTION @ATTACH %p118 => @PLACE(44, -15);
+//   $JUNCTION @ATTACH %p119 => @PLACE(26, -15);
+//   $JUNCTION @ATTACH %p120 => @PLACE(16, -15);
+//   $JUNCTION @ATTACH %p121 => @PLACE(54, -15);
+//   $JUNCTION @ATTACH %p122 => @PLACE(64, -15);
+//   $JUNCTION @ATTACH %p123 => @PLACE(74, -15);
+//   $JUNCTION @ATTACH %p125 => @PLACE(-33, -58)
+// }
+ends L2_active_part_FV

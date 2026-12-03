@@ -1,0 +1,445 @@
+// The test ZIC_ADC:_tb_L1_ADC_core_FV:1 of the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV, exported by toa-virtuoso: the testbench of the module l1-adc-core-fv.
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @USE-PACKAGE(name="l1-adc-core-fv-sym", version="0.1")
+// }
+simulator lang=spectre
+global 0
+V15 (VDD_DIG3 0) vsource dc=Vdd type=dc
+V14 (VDD_DIG2 0) vsource dc=Vdd type=dc
+V13 (VDD_DIG1 0) vsource dc=Vdd type=dc
+V12 (VDD_AMP 0) vsource dc=Vdd type=dc
+V9 (net7 0) vsource dc=Vcmin-Vosin/2 type=dc
+V6 (net6 0) vsource dc=Vcmin+Vosin/2 type=dc
+V17 (L 0) vsource dc=0 type=dc
+V16 (H 0) vsource dc=1 type=dc
+V5 (VREFN 0) vsource dc=0 type=dc
+V4 (VREFP 0) vsource dc=Vref type=dc
+V3 (GND 0) vsource dc=0 type=dc
+V10 (VREF2 0) vsource dc=Vdd type=dc
+V0 (VDD_ANA 0) vsource dc=Vdd type=dc
+V7 (CLK_SAM 0) vsource type=pulse val0=0 val1=1 period=22u delay=2/Fclk \
+        rise=100p fall=100p width=21.9u
+V8 (net5 net7) vsource dc=0 type=sine sinedc=0 ampl=-Ain/2 sinephase=Phin \
+        freq=Fin
+V2 (net4 net6) vsource dc=0 type=sine sinedc=0 ampl=Ain/2 sinephase=Phin \
+        freq=Fin
+R4 (net8 net2) resistor r=10 isnoisy=yes
+R3 (net3 net1) resistor r=10 isnoisy=yes
+R1 (net8 net5) resistor r=Rs isnoisy=yes
+R0 (net3 net4) resistor r=Rs isnoisy=yes
+I21 (IB_GM 0) isource dc=5u type=dc
+V1 (CLK_HS 0) vsource type=bit delay=0 val0=0 val1=Vdd period=0.5/Fclk \
+        rise=100p fall=100p td01=0 td10=0 data="01" rptstart=1 rpttimes=-1
+I0 (H H H L L L L L L L L L H H H H L H L H CLK_HS CLK_SAM DOUT_C\<13\> \
+        DOUT_C\<12\> DOUT_C\<11\> DOUT_C\<10\> DOUT_C\<9\> DOUT_C\<8\> \
+        DOUT_C\<7\> DOUT_C\<6\> DOUT_C\<5\> DOUT_C\<4\> DOUT_C\<3\> \
+        DOUT_C\<2\> DOUT_C\<1\> DOUT_C\<0\> DOUT_F\<13\> DOUT_F\<12\> \
+        DOUT_F\<11\> DOUT_F\<10\> DOUT_F\<9\> DOUT_F\<8\> DOUT_F\<7\> \
+        DOUT_F\<6\> DOUT_F\<5\> DOUT_F\<4\> DOUT_F\<3\> DOUT_F\<2\> \
+        DOUT_F\<1\> DOUT_F\<0\> GND GND GND GND IB_GM PROB RDY VDD_AMP \
+        VDD_ANA VDD_DIG1 VDD_DIG2 VDD_DIG3 VINN VINP VREFN VREFP VREF2) \
+        L1_ADC_core_FV
+L1 (net2 VINN) inductor l=2n r=200.0m
+L0 (net1 VINP) inductor l=2n r=200.0m
+C6 (net2 0) capacitor c=1p
+C5 (net1 0) capacitor c=1p
+C4 (net8 0) capacitor c=1n
+C3 (net3 0) capacitor c=1n
+C2 (VINN VINP) capacitor c=100f
+C1 (VINP 0) capacitor c=1p
+C0 (VINN 0) capacitor c=1p
+I34 (net9 DOUT_C\<13\> DOUT_C\<12\> DOUT_C\<11\> DOUT_C\<10\> DOUT_C\<9\> \
+        DOUT_C\<8\> DOUT_C\<7\> DOUT_C\<6\> DOUT_C\<5\> DOUT_C\<4\> \
+        DOUT_C\<3\> DOUT_C\<2\> DOUT_C\<1\> DOUT_C\<0\> DOUT_F\<13\> \
+        DOUT_F\<12\> DOUT_F\<11\> DOUT_F\<10\> DOUT_F\<9\> DOUT_F\<8\> \
+        DOUT_F\<7\> DOUT_F\<6\> DOUT_F\<5\> DOUT_F\<4\> DOUT_F\<3\> \
+        DOUT_F\<2\> DOUT_F\<1\> DOUT_F\<0\> DOUT) get_dout vth=0.5 \
+        tr=1e-09 gain_c=128 gain_f=4 scale_power=18
+DELAY0 (net9 GND RDY GND) delay td=1n gain=1.0
+// @RNL(author="rnl-virtuoso") {
+//   #"L1" @SET-SYMBOL(terminals=["p", "n"]) $INDUCTOR;
+//   #"L1" @PLACE(-131, 0) => @ORIENT("R90");
+//   #"C5" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C5" @PLACE(-140, -7) => @ORIENT("R0");
+//   #"V12" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V12" @PLACE(-72, 23) => @ORIENT("R0");
+//   #"C1" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C1" @PLACE(-118, -5) => @ORIENT("R0");
+//   #"C0" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C0" @PLACE(-124, -5) => @ORIENT("R0");
+//   #"V6" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V6" @PLACE(-176, -23) => @ORIENT("R0");
+//   #"C6" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C6" @PLACE(-134, -7) => @ORIENT("R0");
+//   #"V8" @SET-SYMBOL(terminals=["p", "n"]) $VSIN;
+//   #"V8" @PLACE(-170, -15) => @ORIENT("R0");
+//   #"C3" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C3" @PLACE(-157, -5) => @ORIENT("R0");
+//   #"V15" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V15" @PLACE(-54, 23) => @ORIENT("R0");
+//   #"V9" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V9" @PLACE(-170, -23) => @ORIENT("R0");
+//   #"V14" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V14" @PLACE(-60, 23) => @ORIENT("R0");
+//   #"R4" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R4" @PLACE(-144, 0) => @ORIENT("R90");
+//   #"I21" @SET-SYMBOL(terminals=["p", "n"]) $CURRENT_SOURCE;
+//   #"I21" @PLACE(-42, -3) => @ORIENT("R0");
+//   #"L0" @SET-SYMBOL(terminals=["p", "n"]) $INDUCTOR;
+//   #"L0" @PLACE(-131, 4) => @ORIENT("R90");
+//   #"V10" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V10" @PLACE(-78, 23) => @ORIENT("R0");
+//   #"V4" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V4" @PLACE(-48, 23) => @ORIENT("R0");
+//   #"I0" @PLACE(-16, 1) => @ORIENT("R0");
+//   #"V3" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V3" @PLACE(-90, 23) => @ORIENT("R0");
+//   #"V5" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V5" @PLACE(-42, 23) => @ORIENT("R0");
+//   #"V7" @SET-SYMBOL(terminals=["p", "n"]) $VPULSE;
+//   #"V7" @PLACE(-80, -3) => @ORIENT("R0");
+//   #"V2" @SET-SYMBOL(terminals=["p", "n"]) $VSIN;
+//   #"V2" @PLACE(-176, -15) => @ORIENT("R0");
+//   #"C4" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C4" @PLACE(-151, -5) => @ORIENT("R0");
+//   #"V1" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V1" @PLACE(-88, -3) => @ORIENT("R0");
+//   %symbol_0 = @DEFINE-SYMBOL(box=[-4, -4.5, 3, 0]) {
+//     @LINE {(-4, -1) (-3, -1)};
+//     @LINE {(-4, -3) (-3, -3)};
+//     @LINE {(3, -3) (2, -3)};
+//     @LINE {(3, -1) (2, -1)};
+//     @RECTANGLE {(-3, -4.5) (2, 0)};
+//     (1, -2.5) @TEXT("out", size=0.5, halign="middle", valign="baseline");
+//     (-2.5, -2.5) @TEXT("in", size=0.5, halign="middle", valign="baseline");
+//     (1.5, -3.5) @TEXT("-", size=0.5, halign="middle", valign="baseline");
+//     (-2.5, -3.5) @TEXT("-", size=0.5, halign="middle", valign="baseline");
+//     (1.5, -1.5) @TEXT("+", size=0.5, halign="middle", valign="baseline");
+//     (-2.5, -1.5) @TEXT("+", size=0.5, halign="middle", valign="baseline");
+//     (-0.5, -1) @TEXT("DELAY", size=0.5, halign="middle", valign="baseline");
+//     ? @TEXT("${name}", size=0.8, halign="middle", valign="middle", key="name") => @PLACE(-0.5, 0.5);
+//     (-4, -1) @PIN(terminal=3);
+//     (3, -1) @PIN(terminal=1);
+//     (-4, -3) @PIN(terminal=4);
+//     (3, -3) @PIN(terminal=2)
+//   };
+//   #"DELAY0" @SET-SYMBOL %symbol_0;
+//   #"DELAY0" @PLACE(45, 0) => @ORIENT("R0");
+//   #"R0" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R0" @PLACE(-176, -6) => @ORIENT("R0");
+//   #"C2" @SET-SYMBOL(terminals=["p", "n"]) $CAPACITOR;
+//   #"C2" @PLACE(-121, 8) => @ORIENT("R90");
+//   #"V13" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V13" @PLACE(-66, 23) => @ORIENT("R0");
+//   #"R1" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R1" @PLACE(-170, -6) => @ORIENT("R0");
+//   #"V0" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V0" @PLACE(-84, 23) => @ORIENT("R0");
+//   %symbol_1 = @DEFINE-SYMBOL(box=[0, -6, 36, 2]) {
+//     @LINE {(0, -4) (4, -4)};
+//     @LINE {(0, -2) (4, -2)};
+//     @LINE {(0, 0) (4, 0)};
+//     @LINE {(36, 0) (32, 0)};
+//     @RECTANGLE {(4, -6) (32, 2)};
+//     ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(32, 2);
+//     ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(18, -2);
+//     (0, -4) @PIN(terminal=[16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]);
+//     (4.6, -4) @TEXT("DIN\_F<13:0>", size=1, halign="start", valign="middle");
+//     (0, -2) @PIN(terminal=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]);
+//     (4.6, -2) @TEXT("DIN\_C<13:0>", size=1, halign="start", valign="middle");
+//     (0, 0) @PIN(terminal=1);
+//     (4.6, 0) @TEXT("CLK", size=1, halign="start", valign="middle");
+//     (36, 0) @PIN(terminal=30);
+//     (31.4, 0) @TEXT("DOUT", size=1, halign="end", valign="middle")
+//   };
+//   #"I34" @SET-SYMBOL %symbol_1;
+//   #"I34" @PLACE(63, -1) => @ORIENT("R0");
+//   #"R3" @SET-SYMBOL(terminals=["p", "n"]) $RESISTOR;
+//   #"R3" @PLACE(-144, 4) => @ORIENT("R90");
+//   #"V17" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V17" @PLACE(-98, 23) => @ORIENT("R0");
+//   #"V16" @SET-SYMBOL(terminals=["p", "n"]) $VOLTAGE_SOURCE;
+//   #"V16" @PLACE(-104, 23) => @ORIENT("R0");
+//   %marker_1 = $GROUND @ATTACH &"0" => @PLACE(-104, 18) => @ORIENT("R0");
+//   %marker_3 = $GROUND @ATTACH &"0" => @PLACE(-48, 18) => @ORIENT("R0");
+//   %marker_4 = $GROUND @ATTACH &"0" => @PLACE(-151, -11) => @ORIENT("R0");
+//   %marker_5 = $GROUND @ATTACH &"0" => @PLACE(-170, -28) => @ORIENT("R0");
+//   %marker_8 = $GROUND @ATTACH &"0" => @PLACE(-90, 18) => @ORIENT("R0");
+//   %marker_11 = $GROUND @ATTACH &"0" => @PLACE(-124, -11) => @ORIENT("R0");
+//   %marker_13 = $GROUND @ATTACH &"0" => @PLACE(-42, 18) => @ORIENT("R0");
+//   %marker_17 = $GROUND @ATTACH &"0" => @PLACE(-60, 18) => @ORIENT("R0");
+//   %marker_22 = $GROUND @ATTACH &"0" => @PLACE(-157, -11) => @ORIENT("R0");
+//   %marker_23 = $GROUND @ATTACH &"0" => @PLACE(-80, -8) => @ORIENT("R0");
+//   %marker_24 = $GROUND @ATTACH &"0" => @PLACE(-118, -11) => @ORIENT("R0");
+//   %marker_26 = $GROUND @ATTACH &"0" => @PLACE(-84, 18) => @ORIENT("R0");
+//   %marker_28 = $GROUND @ATTACH &"0" => @PLACE(-176, -28) => @ORIENT("R0");
+//   %marker_29 = (33, 9);
+//   $FIGURE @ATTACH %marker_29 => @SET-SYMBOL $NO_CONNECT_SYMBOL => @PLACE(33, 9) => @ORIENT("R90");
+//   %marker_31 = $GROUND @ATTACH &"0" => @PLACE(-98, 18) => @ORIENT("R0");
+//   %marker_38 = $GROUND @ATTACH &"0" => @PLACE(-78, 18) => @ORIENT("R0");
+//   %marker_39 = $GROUND @ATTACH &"0" => @PLACE(-66, 18) => @ORIENT("R0");
+//   %marker_40 = $GROUND @ATTACH &"0" => @PLACE(-54, 18) => @ORIENT("R0");
+//   %marker_41 = $GROUND @ATTACH &"0" => @PLACE(-72, 18) => @ORIENT("R0");
+//   %marker_47 = $GROUND @ATTACH &"0" => @PLACE(-42, -8) => @ORIENT("R0");
+//   %marker_50 = (106, -1);
+//   $FIGURE @ATTACH %marker_50 => @SET-SYMBOL $NO_CONNECT_SYMBOL => @PLACE(106, -1) => @ORIENT("R90");
+//   %marker_51 = $GROUND @ATTACH &"0" => @PLACE(-140, -13) => @ORIENT("R0");
+//   %marker_52 = $GROUND @ATTACH &"0" => @PLACE(-134, -13) => @ORIENT("R0");
+//   %marker_56 = $GROUND @ATTACH &"0" => @PLACE(-88, -8) => @ORIENT("R0");
+//   %wire_0 = &"net9" @WIRE(mode="straight") {#"DELAY0":1 #"I34":1};
+//   %wire_1 = &"net2" @WIRE(mode="straight") {#"C6":1 #"L1":1};
+//   %wire_2 = &"net2" @WIRE(mode="straight") {#"R4":2 #"L1":1};
+//   %wire_3 = &"PROB" @WIRE(mode="straight") {#"I0":56 %marker_29};
+//   %wire_3 @TEXT("PROB", size=1, halign="middle", valign="baseline") => @PLACE(27, 9.7);
+//   %wire_4 = &"DOUT" @WIRE(mode="straight") {#"I34":30 %marker_50};
+//   %wire_4 @TEXT("DOUT", size=1, halign="middle", valign="baseline") => @PLACE(103, -0.3);
+//   %p0 = (-151, 0);
+//   %wire_5 = &"net8" @WIRE(mode="straight") {#"C4":1 %p0};
+//   %wire_6 = &"net8" @WIRE(mode="straight") {%p0 #"R4":1};
+//   %p1 = (-170, 0);
+//   %wire_7 = &"net8" @WIRE(mode="straight") {#"R1":1 %p1};
+//   %wire_8 = &"net8" @WIRE(mode="straight") {%p1 %p0};
+//   %p2 = (-78, 34);
+//   %wire_9 = &"VREF2" @WIRE(mode="straight") {#"V10":1 %p2};
+//   %p3 = (2, 20);
+//   %wire_10 = &"VREF2" @WIRE(mode="straight") {#"I0":67 %p3};
+//   %wire_10 @TEXT("VREF2", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(1.3, 16);
+//   %wire_9 @TEXT("VREF2", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-78.7, 30);
+//   %p4 = (-140, 4);
+//   %wire_11 = &"net1" @WIRE(mode="straight") {#"C5":1 %p4};
+//   %wire_12 = &"net1" @WIRE(mode="straight") {%p4 #"L0":1};
+//   %wire_13 = &"net1" @WIRE(mode="straight") {#"R3":2 %p4};
+//   %p5 = (-84, 34);
+//   %wire_14 = &"VDD_ANA" @WIRE(mode="straight") {#"V0":1 %p5};
+//   %p6 = (0, 20);
+//   %wire_15 = &"VDD_ANA" @WIRE(mode="straight") {#"I0":59 %p6};
+//   %wire_15 @TEXT("VDD\_ANA", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-0.7, 16);
+//   %wire_14 @TEXT("VDD\_ANA", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-84.7, 30.3);
+//   %p7 = (-104, 34);
+//   %wire_16 = &"H" @WIRE(mode="straight") {#"V16":1 %p7};
+//   %p8 = (30, 15);
+//   %wire_17 = &"H" @WIRE(mode="straight") {#"I0":20 %p8};
+//   %wire_17 @TEXT("H", size=1, halign="middle", valign="baseline") => @PLACE(26, 15.7);
+//   %wire_16 @TEXT("H", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-104.7, 30.3);
+//   %p9 = (30, 21);
+//   %wire_18 = &"L" @WIRE(mode="straight") {#"I0":8 %p9};
+//   %p10 = (30, 23);
+//   %wire_19 = &"L" @WIRE(mode="straight") {#"I0":6 %p10};
+//   %p11 = (30, 25);
+//   %wire_20 = &"L" @WIRE(mode="straight") {#"I0":4 %p11};
+//   %p12 = (30, 19);
+//   %wire_21 = &"L" @WIRE(mode="straight") {#"I0":10 %p12};
+//   %wire_20 @TEXT("<*2>L", size=1, halign="middle", valign="baseline") => @PLACE(26, 25.7);
+//   %wire_19 @TEXT("<*2>L", size=1, halign="middle", valign="baseline") => @PLACE(26, 23.7);
+//   %wire_18 @TEXT("<*2>L", size=1, halign="middle", valign="baseline") => @PLACE(26, 21.7);
+//   %wire_21 @TEXT("<*2>L", size=1, halign="middle", valign="baseline") => @PLACE(26, 19.7);
+//   %p13 = (30, 29);
+//   %wire_22 = &"H" @WIRE(mode="straight") {#"I0":13 %p13};
+//   %p14 = (30, 27);
+//   %wire_23 = &"H" @WIRE(mode="straight") {#"I0":1 %p14};
+//   %wire_22 @TEXT("<*3>H", size=1, halign="middle", valign="baseline") => @PLACE(26, 29.7);
+//   %wire_23 @TEXT("<*3>H", size=1, halign="middle", valign="baseline") => @PLACE(26, 27.7);
+//   %p15 = (-54, 34);
+//   %wire_24 = &"VDD_DIG3" @WIRE(mode="straight") {#"V15":1 %p15};
+//   %p16 = (8, 20);
+//   %wire_25 = &"VDD_DIG3" @WIRE(mode="straight") {#"I0":62 %p16};
+//   %wire_25 @TEXT("VDD\_DIG3", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(7.3, 16);
+//   %wire_24 @TEXT("VDD\_DIG3", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-54.7, 30);
+//   %p17 = (-60, 34);
+//   %wire_26 = &"VDD_DIG2" @WIRE(mode="straight") {#"V14":1 %p17};
+//   %p18 = (6, 20);
+//   %wire_27 = &"VDD_DIG2" @WIRE(mode="straight") {#"I0":61 %p18};
+//   %wire_27 @TEXT("VDD\_DIG2", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(5.3, 16);
+//   %wire_26 @TEXT("VDD\_DIG2", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-60.7, 30);
+//   %p19 = (-66, 34);
+//   %wire_28 = &"VDD_DIG1" @WIRE(mode="straight") {#"V13":1 %p19};
+//   %p20 = (4, 20);
+//   %wire_29 = &"VDD_DIG1" @WIRE(mode="straight") {#"I0":60 %p20};
+//   %wire_29 @TEXT("VDD\_DIG1", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(3.3, 16);
+//   %wire_28 @TEXT("VDD\_DIG1", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-66.7, 30);
+//   %wire_30 = &"net7" @WIRE(mode="straight") {#"V9":1 #"V8":2};
+//   %wire_31 = &"net6" @WIRE(mode="straight") {#"V6":1 #"V2":2};
+//   %wire_32 = &"net5" @WIRE(mode="straight") {#"V8":1 #"R1":2};
+//   %wire_33 = &"net4" @WIRE(mode="straight") {#"V2":1 #"R0":2};
+//   %p21 = (30, 13);
+//   %wire_34 = &"L" @WIRE(mode="straight") {#"I0":19 %p21};
+//   %p22 = (-98, 34);
+//   %wire_35 = &"L" @WIRE(mode="straight") {#"V17":1 %p22};
+//   %p23 = (30, 17);
+//   %wire_36 = &"L" @WIRE(mode="straight") {#"I0":12 %p23};
+//   %wire_36 @TEXT("L", size=1, halign="middle", valign="baseline") => @PLACE(26, 17.7);
+//   %wire_35 @TEXT("L", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-98.7, 30.3);
+//   %wire_34 @TEXT("L", size=1, halign="middle", valign="baseline") => @PLACE(26, 13.7);
+//   %p24 = (0, -26);
+//   %wire_37 = &"IB_GM" @WIRE(mode="straight") {%p24 #"I0":55};
+//   %p25 = (-42, 6);
+//   %wire_38 = &"IB_GM" @WIRE(mode="straight") {#"I21":1 %p25};
+//   %wire_37 @TEXT("IB\_GM", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-0.7, -24);
+//   %wire_38 @TEXT("IB\_GM", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-42.7, 3);
+//   %p26 = (-72, 34);
+//   %wire_39 = &"VDD_AMP" @WIRE(mode="straight") {#"V12":1 %p26};
+//   %p27 = (-2, 20);
+//   %wire_40 = &"VDD_AMP" @WIRE(mode="straight") {#"I0":58 %p27};
+//   %wire_40 @TEXT("VDD\_AMP", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-2.7, 16);
+//   %wire_39 @TEXT("VDD\_AMP", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-72.7, 30);
+//   %wire_41 = &"0" @WIRE(mode="straight") {%marker_52::pin #"C6":2};
+//   %wire_42 = &"0" @WIRE(mode="straight") {%marker_51::pin #"C5":2};
+//   %wire_43 = &"0" @WIRE(mode="straight") {%marker_4::pin #"C4":2};
+//   %wire_44 = &"0" @WIRE(mode="straight") {%marker_22::pin #"C3":2};
+//   %wire_45 = &"0" @WIRE(mode="straight") {%marker_24::pin #"C1":2};
+//   %wire_46 = &"0" @WIRE(mode="straight") {%marker_11::pin #"C0":2};
+//   %wire_47 = &"0" @WIRE(mode="straight") {%marker_31::pin #"V17":2};
+//   %wire_48 = &"0" @WIRE(mode="straight") {%marker_1::pin #"V16":2};
+//   %wire_49 = &"0" @WIRE(mode="straight") {%marker_40::pin #"V15":2};
+//   %wire_50 = &"0" @WIRE(mode="straight") {%marker_17::pin #"V14":2};
+//   %wire_51 = &"0" @WIRE(mode="straight") {%marker_39::pin #"V13":2};
+//   %wire_52 = &"0" @WIRE(mode="straight") {%marker_41::pin #"V12":2};
+//   %wire_53 = &"0" @WIRE(mode="straight") {%marker_38::pin #"V10":2};
+//   %wire_54 = &"0" @WIRE(mode="straight") {%marker_5::pin #"V9":2};
+//   %wire_55 = &"0" @WIRE(mode="straight") {%marker_28::pin #"V6":2};
+//   %wire_56 = &"0" @WIRE(mode="straight") {%marker_23::pin #"V7":2};
+//   %wire_57 = &"0" @WIRE(mode="straight") {%marker_56::pin #"V1":2};
+//   %wire_58 = &"0" @WIRE(mode="straight") {%marker_47::pin #"I21":2};
+//   %wire_59 = &"0" @WIRE(mode="straight") {%marker_13::pin #"V5":2};
+//   %wire_60 = &"0" @WIRE(mode="straight") {%marker_3::pin #"V4":2};
+//   %wire_61 = &"0" @WIRE(mode="straight") {%marker_8::pin #"V3":2};
+//   %wire_62 = &"0" @WIRE(mode="straight") {%marker_26::pin #"V0":2};
+//   %p28 = (-21, 3);
+//   %wire_63 = &"VREFP" @WIRE(mode="straight") {%p28 #"I0":66};
+//   %p29 = (-48, 34);
+//   %wire_64 = &"VREFP" @WIRE(mode="straight") {#"V4":1 %p29};
+//   %wire_63 @TEXT("VREFP", size=1, halign="end", valign="baseline") => @PLACE(-16.4, 3.7);
+//   %wire_64 @TEXT("VREFP", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-48.7, 30.3);
+//   %p30 = (-42, 34);
+//   %wire_65 = &"VREFN" @WIRE(mode="straight") {#"V5":1 %p30};
+//   %p31 = (-20, -13);
+//   %wire_66 = &"VREFN" @WIRE(mode="straight") {%p31 #"I0":65};
+//   %wire_66 @TEXT("VREFN", size=1, halign="end", valign="baseline") => @PLACE(-16.4, -12.3);
+//   %wire_65 @TEXT("VREFN", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-42.7, 30.3);
+//   %p32 = (-118, 4);
+//   %wire_67 = &"VINP" @WIRE(mode="straight") {%p32 #"C2":2};
+//   %wire_68 = &"VINP" @WIRE(mode="straight") {#"C1":1 %p32};
+//   %wire_69 = &"VINP" @WIRE(mode="straight") {#"L0":2 %p32};
+//   %p33 = (-118, 16);
+//   %p34 = (-120, 16);
+//   %wire_70 = &"VINP" @WIRE(mode="straight") {%p33 %p34};
+//   %wire_71 = &"VINP" @WIRE(mode="straight") {#"C2":2 %p33};
+//   %p35 = (-20, -1);
+//   %wire_72 = &"VINP" @WIRE(mode="straight") {%p35 #"I0":64};
+//   %wire_72 @TEXT("VINP", size=1, halign="end", valign="baseline") => @PLACE(-16.4, -0.3);
+//   %wire_70 @TEXT("VINP", size=1, halign="middle", valign="baseline") => @PLACE(-119, 16.7);
+//   %p36 = (-124, 0);
+//   %wire_73 = &"VINN" @WIRE(mode="straight") {%p36 #"C2":1};
+//   %wire_74 = &"VINN" @WIRE(mode="straight") {#"L1":2 %p36};
+//   %wire_75 = &"VINN" @WIRE(mode="straight") {#"C0":1 %p36};
+//   %p37 = (-124, 16);
+//   %wire_76 = &"VINN" @WIRE(mode="straight") {#"C2":1 %p37};
+//   %p38 = (-126, 16);
+//   %wire_77 = &"VINN" @WIRE(mode="straight") {%p37 %p38};
+//   %p39 = (-20, -9);
+//   %wire_78 = &"VINN" @WIRE(mode="straight") {%p39 #"I0":63};
+//   %wire_78 @TEXT("VINN", size=1, halign="end", valign="baseline") => @PLACE(-16.4, -8.3);
+//   %wire_77 @TEXT("VINN", size=1, halign="middle", valign="baseline") => @PLACE(-125, 16.7);
+//   %p40 = (30, 31);
+//   %wire_79 = {&"H" &"L"} @WIRE(mode="straight") {#"I0":16 %p40};
+//   %wire_79 @TEXT("H,L,H", size=1, halign="middle", valign="baseline") => @PLACE(26, 31.7);
+//   %p41 = (-157, 4);
+//   %wire_80 = &"net3" @WIRE(mode="straight") {%p41 #"R3":1};
+//   %wire_81 = &"net3" @WIRE(mode="straight") {#"C3":1 %p41};
+//   %p42 = (-176, 4);
+//   %wire_82 = &"net3" @WIRE(mode="straight") {%p42 %p41};
+//   %wire_83 = &"net3" @WIRE(mode="straight") {#"R0":1 %p42};
+//   %p43 = (37, -1);
+//   %wire_84 = &"RDY" @WIRE(mode="straight") {%p43 #"DELAY0":3};
+//   %p44 = (33, -5);
+//   %wire_85 = &"RDY" @WIRE(mode="straight") {#"I0":57 %p44};
+//   %wire_85 @TEXT("RDY", size=1, halign="middle", valign="baseline") => @PLACE(24, -4.3);
+//   %wire_84 @TEXT("RDY", size=1, halign="middle", valign="baseline") => @PLACE(39, -0.3);
+//   %p45 = (41, -6);
+//   %wire_86 = &"GND" @WIRE(mode="straight") {%p45 #"DELAY0":4};
+//   %p46 = (48, -6);
+//   %wire_87 = &"GND" @WIRE(mode="straight") {%p45 %p46};
+//   %p47 = (37, -3);
+//   %wire_88 = &"GND" @WIRE(mode="straight") {%p47 #"DELAY0":4};
+//   %wire_89 = &"GND" @WIRE(mode="straight") {%p46 #"DELAY0":2};
+//   %p48 = (12, -26);
+//   %wire_90 = &"GND" @WIRE(mode="straight") {%p48 #"I0":54};
+//   %p49 = (10, -26);
+//   %wire_91 = &"GND" @WIRE(mode="straight") {%p49 #"I0":53};
+//   %p50 = (8, -26);
+//   %wire_92 = &"GND" @WIRE(mode="straight") {%p50 #"I0":52};
+//   %p51 = (-90, 34);
+//   %wire_93 = &"GND" @WIRE(mode="straight") {#"V3":1 %p51};
+//   %p52 = (6, -26);
+//   %wire_94 = &"GND" @WIRE(mode="straight") {%p52 #"I0":51};
+//   %wire_94 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(5.3, -23.7);
+//   %wire_93 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-90.7, 30.3);
+//   %wire_92 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(7.3, -23.7);
+//   %wire_91 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(9.3, -23.7);
+//   %wire_90 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(11.3, -23.7);
+//   %wire_88 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(38.7, -2.3);
+//   %p53 = (33, -7);
+//   %wire_95 = &"CLK_SAM" @WIRE(mode="straight") {#"I0":22 %p53};
+//   %p54 = (-80, 3);
+//   %p55 = (-78, 3);
+//   %wire_96 = &"CLK_SAM" @WIRE(mode="straight") {%p54 %p55};
+//   %wire_97 = &"CLK_SAM" @WIRE(mode="straight") {#"V7":1 %p54};
+//   %wire_95 @TEXT("CLK\_SAM", size=1, halign="start", valign="baseline") => @PLACE(22.4, -6.3);
+//   %wire_96 @TEXT("CLK\_SAM", size=1, halign="middle", valign="baseline") => @PLACE(-77, 3.7);
+//   %p56 = (33, -9);
+//   %wire_98 = &"CLK_HS" @WIRE(mode="straight") {#"I0":21 %p56};
+//   %p57 = (-88, 3);
+//   %p58 = (-86, 3);
+//   %wire_99 = &"CLK_HS" @WIRE(mode="straight") {%p57 %p58};
+//   %wire_100 = &"CLK_HS" @WIRE(mode="straight") {#"V1":1 %p57};
+//   %wire_98 @TEXT("CLK\_HS", size=1, halign="start", valign="baseline") => @PLACE(22.4, -8.3);
+//   %wire_99 @TEXT("CLK\_HS", size=1, halign="middle", valign="baseline") => @PLACE(-87, 3.7);
+//   %p59 = (52, -5);
+//   %wire_101 = {&"DOUT_F<13>" &"DOUT_F<12>" &"DOUT_F<11>" &"DOUT_F<10>" &"DOUT_F<9>" &"DOUT_F<8>" &"DOUT_F<7>" &"DOUT_F<6>" &"DOUT_F<5>" &"DOUT_F<4>" &"DOUT_F<3>" &"DOUT_F<2>" &"DOUT_F<1>" &"DOUT_F<0>"} @WIRE(mode="straight") {%p59 #"I34":16};
+//   %p60 = (33, -3);
+//   %wire_102 = {&"DOUT_F<13>" &"DOUT_F<12>" &"DOUT_F<11>" &"DOUT_F<10>" &"DOUT_F<9>" &"DOUT_F<8>" &"DOUT_F<7>" &"DOUT_F<6>" &"DOUT_F<5>" &"DOUT_F<4>" &"DOUT_F<3>" &"DOUT_F<2>" &"DOUT_F<1>" &"DOUT_F<0>"} @WIRE(mode="straight") {#"I0":37 %p60};
+//   %wire_102 @TEXT("DOUT\_F<13:0>", size=1, halign="middle", valign="baseline") => @PLACE(28, -2.3);
+//   %wire_101 @TEXT("DOUT\_F<13:0>", size=1, halign="middle", valign="baseline") => @PLACE(58, -4.3);
+//   %p61 = (52, -3);
+//   %wire_103 = {&"DOUT_C<13>" &"DOUT_C<12>" &"DOUT_C<11>" &"DOUT_C<10>" &"DOUT_C<9>" &"DOUT_C<8>" &"DOUT_C<7>" &"DOUT_C<6>" &"DOUT_C<5>" &"DOUT_C<4>" &"DOUT_C<3>" &"DOUT_C<2>" &"DOUT_C<1>" &"DOUT_C<0>"} @WIRE(mode="straight") {%p61 #"I34":2};
+//   %p62 = (33, -1);
+//   %wire_104 = {&"DOUT_C<13>" &"DOUT_C<12>" &"DOUT_C<11>" &"DOUT_C<10>" &"DOUT_C<9>" &"DOUT_C<8>" &"DOUT_C<7>" &"DOUT_C<6>" &"DOUT_C<5>" &"DOUT_C<4>" &"DOUT_C<3>" &"DOUT_C<2>" &"DOUT_C<1>" &"DOUT_C<0>"} @WIRE(mode="straight") {#"I0":23 %p62};
+//   %wire_104 @TEXT("DOUT\_C<13:0>", size=1, halign="middle", valign="baseline") => @PLACE(28, -0.3);
+//   %wire_103 @TEXT("DOUT\_C<13:0>", size=1, halign="middle", valign="baseline") => @PLACE(58, -2.3);
+//   $JUNCTION @ATTACH %p0 => @PLACE(-151, 0);
+//   $JUNCTION @ATTACH %p4 => @PLACE(-140, 4);
+//   $JUNCTION @ATTACH %p32 => @PLACE(-118, 4);
+//   $JUNCTION @ATTACH %p36 => @PLACE(-124, 0);
+//   $JUNCTION @ATTACH %p41 => @PLACE(-157, 4)
+// }
+simulatorOptions options psfversion="1.4.0" reltol=1e-4 vabstol=1e-6 \
+    iabstol=1e-12  tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+     checklimitdest=psf 
+tran tran stop=22u errpreset=conservative write="spectre.ic" \
+    writefinal="spectre.fc" annotate=status strobeperiod=100p maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save VINP VINN I0.VCAPP I0.VCAPN I0.I2_VCMPP I0.I2_VCMPN I0.I2_VINTP \
+    I0.I2_VINTN CLK_HS CLK_SAM I0.CMP_CLK I0.CMP_DOUT I0.COM_RST \
+    I0.FIR_DIN I0.FIR_SHIFT I0.LF_SI I0.LF_SO I0.LF_CON I0.LF_RINT \
+    I0.DAC_RLST I0.DAC_LOOP I0.DAC_SHIFT I0.DAC_SET I0.SAM_CONV I0.SAM_RST \
+    RDY I0.COM_CHOP I0.CMP_CHOP DOUT_C\<13\> DOUT_C\<12\> DOUT_C\<11\> \
+    DOUT_C\<10\> DOUT_C\<9\> DOUT_C\<8\> DOUT_C\<7\> DOUT_C\<6\> \
+    DOUT_C\<5\> DOUT_C\<4\> DOUT_C\<3\> DOUT_C\<2\> DOUT_C\<1\> \
+    DOUT_C\<0\> DOUT_F\<13\> DOUT_F\<12\> DOUT_F\<11\> DOUT_F\<10\> \
+    DOUT_F\<9\> DOUT_F\<8\> DOUT_F\<7\> DOUT_F\<6\> DOUT_F\<5\> \
+    DOUT_F\<4\> DOUT_F\<3\> DOUT_F\<2\> DOUT_F\<1\> DOUT_F\<0\> \
+    I0.I1_DFIR_3 I0.I1_DFIR_2 I0.I1_DFIR_1 I0.I1_DFIR_0 DOUT 
+saveOptions options save=selected
+ahdl_include "veriloga/get_dout.va"

@@ -1,0 +1,366 @@
+// RNL cell ZIC_ADC/LB_dff_light
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl");
+//   @DEVICE(model="nch*", terminals=["d", "g", "s", "b"], type="nmos");
+//   @DEVICE(model="pch*", terminals=["d", "g", "s", "b"], type="pmos")
+// }
+subckt LB_dff_light CK D GND Q RB S VDD
+    M17 (Q net1 GND GND) nch_ulvt_mac l=50n w=300n multi=1 nf=1 sd=100n \
+        ad=2.25e-14 as=2.25e-14 pd=750.0n ps=750.0n nrd=1.414438 \
+        nrs=1.414438 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=121.244n \
+        spba1=123.39n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M4 (net1 CK net6 GND) nch_ulvt_mac l=30n w=150.0n multi=1 nf=1 sd=100n \
+        ad=1.125e-14 as=1.125e-14 pd=450.0n ps=450.0n nrd=2.702751 \
+        nrs=2.702751 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=114.444n spba=115.715n \
+        spba1=117.043n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M16 (net3 net6 GND GND) nch_ulvt_mac l=300n w=150.0n multi=1 nf=1 \
+        sd=120.0n ad=1.425e-14 as=1.425e-14 pd=490.0n ps=490.0n \
+        nrd=2.623093 nrs=2.623093 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=144.914n spba1=159.687n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M15 (net1 Q VDD VDD) pch_ulvt_mac l=300n w=150.0n multi=1 nf=1 \
+        sd=120.0n ad=1.425e-14 as=1.425e-14 pd=490.0n ps=490.0n \
+        nrd=1.050991 nrs=1.050991 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=144.914n spba1=159.687n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M9 (net3 CK D VDD) pch_ulvt_mac l=30n w=150.0n multi=1 nf=1 sd=100n \
+        ad=1.125e-14 as=1.125e-14 pd=450.0n ps=450.0n nrd=1.577776 \
+        nrs=1.577776 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=114.444n spba=115.715n \
+        spba1=117.043n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M18 (net6 net3 VDD VDD) pch_ulvt_mac l=50n w=300n multi=1 nf=1 sd=100n \
+        ad=2.25e-14 as=2.25e-14 pd=750.0n ps=750.0n nrd=0.844444 \
+        nrs=0.844444 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=121.244n \
+        spba1=123.39n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M8 (net1 S GND GND) nch_ehvt_mac l=50n w=150.0n multi=1 nf=1 sd=100n \
+        ad=1.125e-14 as=1.125e-14 pd=450.0n ps=450.0n nrd=2.702751 \
+        nrs=2.702751 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=121.244n \
+        spba1=123.39n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M5 (net6 net3 GND GND) nch_ehvt_mac l=50n w=300n multi=1 nf=1 sd=100n \
+        ad=2.25e-14 as=2.25e-14 pd=750.0n ps=750.0n nrd=1.414438 \
+        nrs=1.414438 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=121.244n \
+        spba1=123.39n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M13 (net1 Q GND GND) nch_ehvt_mac l=300n w=150.0n multi=1 nf=1 \
+        sd=120.0n ad=1.425e-14 as=1.425e-14 pd=490.0n ps=490.0n \
+        nrd=2.623093 nrs=2.623093 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=144.914n spba1=159.687n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M7 (net1 RB VDD VDD) pch_ehvt_mac l=50n w=150.0n multi=1 nf=1 sd=100n \
+        ad=1.125e-14 as=1.125e-14 pd=450.0n ps=450.0n nrd=1.577776 \
+        nrs=1.577776 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=121.244n \
+        spba1=123.39n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M3 (net3 net6 VDD VDD) pch_ehvt_mac l=300n w=150.0n multi=1 nf=1 \
+        sd=120.0n ad=1.425e-14 as=1.425e-14 pd=490.0n ps=490.0n \
+        nrd=1.050991 nrs=1.050991 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=144.914n spba1=159.687n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M10 (Q net1 VDD VDD) pch_ehvt_mac l=50n w=300n multi=1 nf=1 sd=100n \
+        ad=2.25e-14 as=2.25e-14 pd=750.0n ps=750.0n nrd=0.844444 \
+        nrs=0.844444 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=121.244n \
+        spba1=123.39n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+// @RNL(author="rnl-virtuoso") {
+//   %symbol_0 = @DEFINE-SYMBOL(box=[-0.1, -2.8, 3.8, 2.8]) {
+//     @LINE {(0, 0) (0.7, 0)};
+//     @LINE {(1.5, 1.5) (1.5, -1.5)};
+//     @LINE {(2, -1.5) (4, -1.5) (4, -3)};
+//     @LINE {(2, 1.5) (4, 1.5) (4, 3)};
+//     (1.1, 0) @CIRCLE(radius=0.4);
+//     @LINE {(3.7, 2) (2.7, 1.5) (3.7, 1)};
+//     @LINE {(2, -1.5) (2, 1.5)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="baseline", key="name") => @PLACE(4.9, 3.4);
+//     ? @TEXT("${model}", size=0.8, halign="end", valign="baseline", key="model") => @PLACE(3.3, 3.2);
+//     (4, 3) @PIN(terminal=3);
+//     (4, 1) @PIN(terminal=4);
+//     (0, 0) @PIN(terminal=2);
+//     (4, -3) @PIN(terminal=1)
+//   };
+//   #"M3" @SET-SYMBOL %symbol_0;
+//   #"M3" @PLACE(17, -9) => @ORIENT("R0");
+//   %symbol_1 = @DEFINE-SYMBOL(box=[-0.1, -2.8, 3.8, 2.8]) {
+//     @LINE {(2, 1.5) (4, 1.5) (4, 3)};
+//     @LINE {(2, -1.5) (2, 1.5)};
+//     @LINE {(3, -1) (4, -1.5) (3, -2)};
+//     @LINE {(0, 0) (1.5, 0)};
+//     @LINE {(1.5, 1.5) (1.5, -1.5)};
+//     @LINE {(2, -1.5) (4, -1.5) (4, -3)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="baseline", key="name") => @PLACE(5, 3.5);
+//     ? @TEXT("${model}", size=0.8, halign="end", valign="baseline", key="model") => @PLACE(3.2, 3.2);
+//     (4, -1) @PIN(terminal=4);
+//     (4, -3) @PIN(terminal=3);
+//     (4, 3) @PIN(terminal=1);
+//     (0, 0) @PIN(terminal=2)
+//   };
+//   #"M16" @SET-SYMBOL %symbol_1;
+//   #"M16" @PLACE(17, -19) => @ORIENT("R0");
+//   #"M10" @SET-SYMBOL %symbol_0;
+//   #"M10" @PLACE(-20, 13) => @ORIENT("MY");
+//   %symbol_2 = @DEFINE-SYMBOL(box=[-0.1, -2.8, 3.8, 2.8]) {
+//     @LINE {(0, 0) (0.7, 0)};
+//     @LINE {(1.5, 1.5) (1.5, -1.5)};
+//     @LINE {(2, -1.5) (4, -1.5) (4, -3)};
+//     @LINE {(2, 1.5) (4, 1.5) (4, 3)};
+//     (1.1, 0) @CIRCLE(radius=0.4);
+//     @LINE {(3.7, 2) (2.7, 1.5) (3.7, 1)};
+//     @LINE {(2, -1.5) (2, 1.5)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="baseline", key="name") => @PLACE(4.9, 3.4);
+//     ? @TEXT("${model}", size=0.8, halign="end", valign="baseline", key="model") => @PLACE(3.3, 3.2);
+//     (4, 3) @PIN(terminal=3);
+//     (4, 1) @PIN(terminal=4);
+//     (0, 0) @PIN(terminal=2);
+//     (4, -3) @PIN(terminal=1)
+//   };
+//   #"M9" @SET-SYMBOL %symbol_2;
+//   #"M9" @PLACE(37, 12) => @ORIENT("R270");
+//   #"M4" @SET-SYMBOL %symbol_1;
+//   #"M4" @PLACE(6, 12) => @ORIENT("MYR90");
+//   %symbol_3 = @DEFINE-SYMBOL(box=[-0.1, -2.8, 3.8, 2.8]) {
+//     @LINE {(2, 1.5) (4, 1.5) (4, 3)};
+//     @LINE {(2, -1.5) (2, 1.5)};
+//     @LINE {(3, -1) (4, -1.5) (3, -2)};
+//     @LINE {(0, 0) (1.5, 0)};
+//     @LINE {(1.5, 1.5) (1.5, -1.5)};
+//     @LINE {(2, -1.5) (4, -1.5) (4, -3)};
+//     ? @TEXT("${name}", size=0.8, halign="start", valign="baseline", key="name") => @PLACE(5, 3.5);
+//     ? @TEXT("${model}", size=0.8, halign="end", valign="baseline", key="model") => @PLACE(3.2, 3.2);
+//     (4, -1) @PIN(terminal=4);
+//     (4, -3) @PIN(terminal=3);
+//     (4, 3) @PIN(terminal=1);
+//     (0, 0) @PIN(terminal=2)
+//   };
+//   #"M13" @SET-SYMBOL %symbol_3;
+//   #"M13" @PLACE(-28, -19) => @ORIENT("R0");
+//   #"M18" @SET-SYMBOL %symbol_2;
+//   #"M18" @PLACE(25, 13) => @ORIENT("MY");
+//   #"M7" @SET-SYMBOL %symbol_0;
+//   #"M7" @PLACE(-2, 21) => @ORIENT("MY");
+//   #"M17" @SET-SYMBOL %symbol_1;
+//   #"M17" @PLACE(-20, 3) => @ORIENT("MY");
+//   #"M8" @SET-SYMBOL %symbol_3;
+//   #"M8" @PLACE(-2, -5) => @ORIENT("MY");
+//   #"M5" @SET-SYMBOL %symbol_3;
+//   #"M5" @PLACE(25, 3) => @ORIENT("MY");
+//   #"M15" @SET-SYMBOL %symbol_2;
+//   #"M15" @PLACE(-28, -9) => @ORIENT("R0");
+//   %port_0 = $IO_PORT @ATTACH &"VDD" => @PLACE(-51, 20) => @ORIENT("R0");
+//   %port_1 = $IO_PORT @ATTACH &"GND" => @PLACE(-51, 16) => @ORIENT("R0");
+//   %input_port_symbol = @DEFINE-SYMBOL(box=[-2, -1, 0, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(-2, -0.9) (-2, 0.9) (-0.9, 0.9) (0, 0) (-0.9, -0.9) (-2, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="right");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(-1, 1.6)
+//     };
+//   %port_2 = $IO_PORT @ATTACH &"D" => @PLACE(-51, 12) => @ORIENT("R0");
+//   %port_2 @SET-SYMBOL %input_port_symbol;
+//   %port_2 @TEXT("D", key="netname");
+//   %output_port_symbol = @DEFINE-SYMBOL(box=[0, -1, 2, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(0, -0.9) (0, 0.9) (1.1, 0.9) (2, 0) (1.1, -0.9) (0, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="left");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(1, 1.6)
+//     };
+//   %port_3 = $IO_PORT @ATTACH &"Q" => @PLACE(-53, -4) => @ORIENT("R0");
+//   %port_3 @SET-SYMBOL %output_port_symbol;
+//   %port_3 @TEXT("Q", key="netname");
+//   %port_4 = $IO_PORT @ATTACH &"RB" => @PLACE(-51, 4) => @ORIENT("R0");
+//   %port_4 @SET-SYMBOL %input_port_symbol;
+//   %port_4 @TEXT("RB", key="netname");
+//   %port_5 = $IO_PORT @ATTACH &"CK" => @PLACE(-51, 0) => @ORIENT("R0");
+//   %port_5 @SET-SYMBOL %input_port_symbol;
+//   %port_5 @TEXT("CK", key="netname");
+//   %port_6 = $IO_PORT @ATTACH &"S" => @PLACE(-51, 8) => @ORIENT("R0");
+//   %port_6 @SET-SYMBOL %input_port_symbol;
+//   %port_6 @TEXT("S", key="netname");
+//   %p0 = (12, 8);
+//   %wire_0 = &"net6" @WIRE(mode="straight") {#"M4":3 %p0};
+//   %p1 = (21, 8);
+//   %wire_1 = &"net6" @WIRE(mode="straight") {%p1 #"M18":1};
+//   %wire_2 = &"net6" @WIRE(mode="straight") {#"M5":1 %p1};
+//   %wire_3 = &"net6" @WIRE(mode="straight") {%p0 %p1};
+//   %p2 = (12, -14);
+//   %wire_4 = &"net6" @WIRE(mode="straight") {%p2 %p0};
+//   %p3 = (17, -14);
+//   %wire_5 = &"net6" @WIRE(mode="straight") {%p2 %p3};
+//   %wire_6 = &"net6" @WIRE(mode="straight") {#"M16":2 %p3};
+//   %wire_7 = &"net6" @WIRE(mode="straight") {%p3 #"M3":2};
+//   %p4 = (4, 21);
+//   %wire_8 = &"RB" @WIRE(mode="straight") {#"M7":2 %p4};
+//   %wire_8 @TEXT("RB", size=1, halign="middle", valign="baseline") => @PLACE(1, 21.7);
+//   %p5 = (37, 15);
+//   %p6 = (39, 15);
+//   %wire_9 = &"CK" @WIRE(mode="straight") {%p5 %p6};
+//   %wire_10 = &"CK" @WIRE(mode="straight") {#"M9":2 %p5};
+//   %p7 = (6, 15);
+//   %p8 = (8, 15);
+//   %wire_11 = &"CK" @WIRE(mode="straight") {%p7 %p8};
+//   %wire_12 = &"CK" @WIRE(mode="straight") {#"M4":2 %p7};
+//   %wire_11 @TEXT("CK", size=1, halign="middle", valign="baseline") => @PLACE(7, 15.7);
+//   %wire_9 @TEXT("CK", size=1, halign="middle", valign="baseline") => @PLACE(38, 15.7);
+//   %p9 = (25, 8);
+//   %p10 = (30, 8);
+//   %wire_13 = &"net3" @WIRE(mode="straight") {%p9 %p10};
+//   %wire_14 = &"net3" @WIRE(mode="straight") {%p9 #"M18":2};
+//   %p11 = (30, -14);
+//   %wire_15 = &"net3" @WIRE(mode="straight") {%p11 %p10};
+//   %wire_16 = &"net3" @WIRE(mode="straight") {%p10 #"M9":1};
+//   %p12 = (21, -14);
+//   %wire_17 = &"net3" @WIRE(mode="straight") {%p12 %p11};
+//   %wire_18 = &"net3" @WIRE(mode="straight") {%p12 #"M3":1};
+//   %wire_19 = &"net3" @WIRE(mode="straight") {#"M16":1 %p12};
+//   %wire_20 = &"net3" @WIRE(mode="straight") {#"M5":2 %p9};
+//   %p13 = (-24, -14);
+//   %p14 = (-15, -14);
+//   %wire_21 = &"net1" @WIRE(mode="straight") {%p13 %p14};
+//   %p15 = (-20, 8);
+//   %p16 = (-15, 8);
+//   %wire_22 = &"net1" @WIRE(mode="straight") {%p15 %p16};
+//   %p17 = (-5, 6);
+//   %p18 = (-5, 8);
+//   %wire_23 = &"net1" @WIRE(mode="straight") {%p17 %p18};
+//   %p19 = (-6, 6);
+//   %wire_24 = &"net1" @WIRE(mode="straight") {%p19 %p17};
+//   %wire_25 = &"net1" @WIRE(mode="straight") {#"M8":1 %p19};
+//   %p20 = (-6, 8);
+//   %wire_26 = &"net1" @WIRE(mode="straight") {%p20 #"M7":1};
+//   %wire_27 = &"net1" @WIRE(mode="straight") {%p20 %p18};
+//   %wire_28 = &"net1" @WIRE(mode="straight") {%p15 #"M10":2};
+//   %wire_29 = &"net1" @WIRE(mode="straight") {%p14 %p16};
+//   %wire_30 = &"net1" @WIRE(mode="straight") {#"M13":1 %p13};
+//   %wire_31 = &"net1" @WIRE(mode="straight") {%p13 #"M15":1};
+//   %wire_32 = &"net1" @WIRE(mode="straight") {%p18 #"M4":1};
+//   %wire_33 = &"net1" @WIRE(mode="straight") {%p16 %p20};
+//   %wire_34 = &"net1" @WIRE(mode="straight") {#"M17":2 %p15};
+//   %p21 = (-22, -6);
+//   %wire_35 = &"VDD" @WIRE(mode="straight") {%p21 #"M15":3};
+//   %p22 = (-8, 24);
+//   %wire_36 = &"VDD" @WIRE(mode="straight") {%p22 #"M7":3};
+//   %p23 = (-8, 22);
+//   %wire_37 = &"VDD" @WIRE(mode="straight") {%p23 %p22};
+//   %wire_38 = &"VDD" @WIRE(mode="straight") {%p23 #"M7":4};
+//   %p24 = (38, 6);
+//   %wire_39 = &"VDD" @WIRE(mode="straight") {%p24 #"M9":4};
+//   %p25 = (23, -6);
+//   %wire_40 = &"VDD" @WIRE(mode="straight") {%p25 #"M3":3};
+//   %p26 = (23, -8);
+//   %wire_41 = &"VDD" @WIRE(mode="straight") {%p26 %p25};
+//   %wire_42 = &"VDD" @WIRE(mode="straight") {%p26 #"M3":4};
+//   %p27 = (19, 16);
+//   %wire_43 = &"VDD" @WIRE(mode="straight") {%p27 #"M18":3};
+//   %p28 = (19, 14);
+//   %wire_44 = &"VDD" @WIRE(mode="straight") {%p28 %p27};
+//   %wire_45 = &"VDD" @WIRE(mode="straight") {%p28 #"M18":4};
+//   %p29 = (-22, -8);
+//   %wire_46 = &"VDD" @WIRE(mode="straight") {%p29 %p21};
+//   %wire_47 = &"VDD" @WIRE(mode="straight") {%p29 #"M15":4};
+//   %p30 = (-26, 16);
+//   %wire_48 = &"VDD" @WIRE(mode="straight") {%p30 #"M10":3};
+//   %p31 = (-26, 14);
+//   %wire_49 = &"VDD" @WIRE(mode="straight") {%p31 %p30};
+//   %wire_50 = &"VDD" @WIRE(mode="straight") {%p31 #"M10":4};
+//   %wire_48 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(-25, 16.7);
+//   %wire_35 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(-23, -5.3);
+//   %wire_43 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(20, 16.7);
+//   %wire_40 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(22, -5.3);
+//   %wire_39 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(37, 6.7);
+//   %wire_36 @TEXT("VDD", size=1, halign="middle", valign="baseline") => @PLACE(-7, 24.7);
+//   %p32 = (-33, -14);
+//   %p33 = (-28, -14);
+//   %wire_51 = &"Q" @WIRE(mode="straight") {%p32 %p33};
+//   %p34 = (-33, 8);
+//   %p35 = (-24, 8);
+//   %wire_52 = &"Q" @WIRE(mode="straight") {%p34 %p35};
+//   %p36 = (-39, 8);
+//   %wire_53 = &"Q" @WIRE(mode="straight") {%p36 %p34};
+//   %wire_54 = &"Q" @WIRE(mode="straight") {%p35 #"M10":1};
+//   %wire_55 = &"Q" @WIRE(mode="straight") {#"M13":2 %p33};
+//   %wire_56 = &"Q" @WIRE(mode="straight") {%p33 #"M15":2};
+//   %wire_57 = &"Q" @WIRE(mode="straight") {%p32 %p34};
+//   %wire_58 = &"Q" @WIRE(mode="straight") {#"M17":1 %p35};
+//   %wire_53 @TEXT("Q", size=1, halign="middle", valign="baseline") => @PLACE(-38, 8.7);
+//   %p37 = (-8, -6);
+//   %wire_59 = &"GND" @WIRE(mode="straight") {%p37 #"M8":4};
+//   %p38 = (-8, -8);
+//   %wire_60 = &"GND" @WIRE(mode="straight") {%p38 %p37};
+//   %wire_61 = &"GND" @WIRE(mode="straight") {%p38 #"M8":3};
+//   %p39 = (23, -20);
+//   %wire_62 = &"GND" @WIRE(mode="straight") {%p39 #"M16":4};
+//   %p40 = (23, -22);
+//   %wire_63 = &"GND" @WIRE(mode="straight") {%p40 %p39};
+//   %wire_64 = &"GND" @WIRE(mode="straight") {%p40 #"M16":3};
+//   %p41 = (19, 2);
+//   %wire_65 = &"GND" @WIRE(mode="straight") {%p41 #"M5":4};
+//   %p42 = (19, 0);
+//   %wire_66 = &"GND" @WIRE(mode="straight") {%p42 %p41};
+//   %wire_67 = &"GND" @WIRE(mode="straight") {%p42 #"M5":3};
+//   %p43 = (7, 6);
+//   %wire_68 = &"GND" @WIRE(mode="straight") {%p43 #"M4":4};
+//   %p44 = (-22, -22);
+//   %p45 = (-22, -20);
+//   %wire_69 = &"GND" @WIRE(mode="straight") {%p44 %p45};
+//   %wire_70 = &"GND" @WIRE(mode="straight") {%p44 #"M13":3};
+//   %wire_71 = &"GND" @WIRE(mode="straight") {%p45 #"M13":4};
+//   %p46 = (-26, 2);
+//   %wire_72 = &"GND" @WIRE(mode="straight") {%p46 #"M17":4};
+//   %p47 = (-26, 0);
+//   %wire_73 = &"GND" @WIRE(mode="straight") {%p47 %p46};
+//   %wire_74 = &"GND" @WIRE(mode="straight") {%p47 #"M17":3};
+//   %wire_74 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(-25, -1.3);
+//   %wire_68 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(6, 6.7);
+//   %wire_67 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(20, -1.3);
+//   %wire_64 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(22, -23.3);
+//   %wire_61 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(-7, -9.3);
+//   %wire_70 @TEXT("GND", size=1, halign="middle", valign="baseline") => @PLACE(-23, -23.3);
+//   %p48 = (46, 8);
+//   %wire_75 = &"D" @WIRE(mode="straight") {#"M9":3 %p48};
+//   %wire_75 @TEXT("D", size=1, halign="middle", valign="baseline") => @PLACE(44, 8.7);
+//   %p49 = (4, -5);
+//   %wire_76 = &"S" @WIRE(mode="straight") {#"M8":2 %p49};
+//   %wire_76 @TEXT("S", size=1, halign="middle", valign="baseline") => @PLACE(1, -4.3);
+//   $JUNCTION @ATTACH %p0 => @PLACE(12, 8);
+//   $JUNCTION @ATTACH %p1 => @PLACE(21, 8);
+//   $JUNCTION @ATTACH %p3 => @PLACE(17, -14);
+//   $JUNCTION @ATTACH %p9 => @PLACE(25, 8);
+//   $JUNCTION @ATTACH %p10 => @PLACE(30, 8);
+//   $JUNCTION @ATTACH %p12 => @PLACE(21, -14);
+//   $JUNCTION @ATTACH %p13 => @PLACE(-24, -14);
+//   $JUNCTION @ATTACH %p15 => @PLACE(-20, 8);
+//   $JUNCTION @ATTACH %p16 => @PLACE(-15, 8);
+//   $JUNCTION @ATTACH %p18 => @PLACE(-5, 8);
+//   $JUNCTION @ATTACH %p20 => @PLACE(-6, 8);
+//   $JUNCTION @ATTACH %p33 => @PLACE(-28, -14);
+//   $JUNCTION @ATTACH %p34 => @PLACE(-33, 8);
+//   $JUNCTION @ATTACH %p35 => @PLACE(-24, 8)
+// }
+ends LB_dff_light

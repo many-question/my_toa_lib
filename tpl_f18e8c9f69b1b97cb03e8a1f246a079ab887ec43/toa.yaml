@@ -1,0 +1,16 @@
+toa: 1
+type: tpl
+title: Tests of l1-adc-core-fv from the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV
+description: The tests, corners and sweeps of the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV, exported by toa-virtuoso.
+license: CC-BY-4.0
+dependencies:
+  toa:
+  - tbn_f0cc53acb27d7ee38a5eed9230d102efae01b47b
+  - ckt_5a2afcc8ca90aa8afee38ef9f350bceffe9713fc
+  file:
+  - {file: xnor_gate.va, match: [module xnor_gate]}
+  - {file: or_gate.va, match: [module or_gate]}
+  - {file: not_gate.va, match: [module not_gate]}
+  - {file: and_gate.va, match: [module and_gate]}
+  - {file: amp.va, match: [module amp]}
+  - {file: xor_gate.va, match: [module xor_gate]}

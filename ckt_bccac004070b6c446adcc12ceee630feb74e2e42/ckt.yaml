@@ -1,0 +1,7 @@
+ifc: ifc_6161f090cfee22ace6e8b60c21f79986f4d651a0
+subckt: L3_cap_array_FV
+form: composition
+files:
+  netlist: [L3_cap_array_FV.scs]
+uses:
+  LB_unit_cap: ckt_c8c599e801130d45a3c9d42b96f97ed2595b8c7b

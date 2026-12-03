@@ -1,0 +1,11 @@
+toa: 1
+type: ckt
+title: L1_clk_src_FV from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/L1_clk_src_FV (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_a83b780618fbba37cfc5ef85f80fc031ac67f327
+  - ckt_3d96c8dec9ef5e576b244fbf86b0569ea1d2a561
+  file:
+  - {file: zic-adc-devices.scs, sha256: d0692bf2705c79553d4dc5d0cc1225b26a61de74000fee23982d91d2ecc22a69}

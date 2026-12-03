@@ -1,0 +1,42 @@
+/* Symbol of the Virtuoso cell ZIC_ADC/L3_cap_array_FV, exported by rnl-virtuoso. */
+@RNL(type="header") {
+  @VERSION("0.4");
+  @PACKAGE(name="l3-cap-array-fv-sym", version="0.1")
+}
+@RNL {
+  $L3_CAP_ARRAY_FV_BLOCK = @DEFINE-SYMBOL(box=[0, -13, 34, 2]) {
+    @LINE {(0, -4) (6, -4)};
+    @LINE {(0, 0) (6, 0)};
+    @LINE {(34, -4) (10, -4)};
+    @LINE {(6, 1) (6, -1)};
+    @LINE {(7, 1) (7, -1)};
+    @LINE {(6, -3) (6, -5)};
+    @LINE {(7, -3) (7, -5)};
+    @LINE {(7, 0) (10, 0)};
+    @LINE {(7, -4) (10, -4)};
+    @LINE {(10, 0) (10, -4)};
+    @LINE {(13, -8) (15, -8)};
+    @LINE {(13, -9) (15, -9)};
+    @LINE {(14, -9) (14, -13)};
+    @LINE {(14, -8) (14, -4)};
+    @LINE {(29, -8) (31, -8)};
+    @LINE {(29, -9) (31, -9)};
+    @LINE {(30, -9) (30, -13)};
+    @LINE {(30, -8) (30, -4)};
+    ? @TEXT("${name}", size=1, halign="start", valign="middle", key="name") => @PLACE(30, 1);
+    ? @TEXT("${model}", size=1, halign="middle", valign="middle", key="model") => @PLACE(18, -1);
+    (0, -4) @PIN(terminal="VS2");
+    (1.6, -3) @TEXT("VS2", size=1, halign="start", valign="middle");
+    (0, 0) @PIN(terminal="VS1");
+    (1.6, 1) @TEXT("VS1", size=1, halign="start", valign="middle");
+    (34, -4) @PIN(terminal="VCOM");
+    (33.4, -3) @TEXT("VCOM", size=1, halign="end", valign="middle");
+    (14, -13) @PIN(terminal=["VDAC_127", "VDAC_126", "VDAC_125", "VDAC_124", "VDAC_123", "VDAC_122", "VDAC_121", "VDAC_120", "VDAC_119", "VDAC_118", "VDAC_117", "VDAC_116", "VDAC_115", "VDAC_114", "VDAC_113", "VDAC_112", "VDAC_111", "VDAC_110", "VDAC_109", "VDAC_108", "VDAC_107", "VDAC_106", "VDAC_105", "VDAC_104", "VDAC_103", "VDAC_102", "VDAC_101", "VDAC_100", "VDAC_99", "VDAC_98", "VDAC_97", "VDAC_96", "VDAC_95", "VDAC_94", "VDAC_93", "VDAC_92", "VDAC_91", "VDAC_90", "VDAC_89", "VDAC_88", "VDAC_87", "VDAC_86", "VDAC_85", "VDAC_84", "VDAC_83", "VDAC_82", "VDAC_81", "VDAC_80", "VDAC_79", "VDAC_78", "VDAC_77", "VDAC_76", "VDAC_75", "VDAC_74", "VDAC_73", "VDAC_72", "VDAC_71", "VDAC_70", "VDAC_69", "VDAC_68", "VDAC_67", "VDAC_66", "VDAC_65", "VDAC_64", "VDAC_63", "VDAC_62", "VDAC_61", "VDAC_60", "VDAC_59", "VDAC_58", "VDAC_57", "VDAC_56", "VDAC_55", "VDAC_54", "VDAC_53", "VDAC_52", "VDAC_51", "VDAC_50", "VDAC_49", "VDAC_48", "VDAC_47", "VDAC_46", "VDAC_45", "VDAC_44", "VDAC_43", "VDAC_42", "VDAC_41", "VDAC_40", "VDAC_39", "VDAC_38", "VDAC_37", "VDAC_36", "VDAC_35", "VDAC_34", "VDAC_33", "VDAC_32", "VDAC_31", "VDAC_30", "VDAC_29", "VDAC_28", "VDAC_27", "VDAC_26", "VDAC_25", "VDAC_24", "VDAC_23", "VDAC_22", "VDAC_21", "VDAC_20", "VDAC_19", "VDAC_18", "VDAC_17", "VDAC_16", "VDAC_15", "VDAC_14", "VDAC_13", "VDAC_12", "VDAC_11", "VDAC_10", "VDAC_9", "VDAC_8", "VDAC_7", "VDAC_6", "VDAC_5", "VDAC_4", "VDAC_3", "VDAC_2", "VDAC_1", "VDAC_0"]);
+    (13.4, -11) @TEXT("VDAC<127:0>", size=1, halign="end", valign="middle");
+    (0, -8) @PIN(terminal="VREFN");
+    (6.4, -8) @TEXT("VREFN", size=1, halign="end", valign="middle");
+    (30, -13) @PIN(terminal=["VFIR_3", "VFIR_2", "VFIR_1", "VFIR_0"]);
+    (29.4, -11) @TEXT("VFIR<3:0>", size=1, halign="end", valign="middle")
+  };
+  # @SELECT-INSTANCE(model="L3_cap_array_FV", recursive=true) => @SET-SYMBOL(terminals=["VCOM", "VDAC_127", "VDAC_126", "VDAC_125", "VDAC_124", "VDAC_123", "VDAC_122", "VDAC_121", "VDAC_120", "VDAC_119", "VDAC_118", "VDAC_117", "VDAC_116", "VDAC_115", "VDAC_114", "VDAC_113", "VDAC_112", "VDAC_111", "VDAC_110", "VDAC_109", "VDAC_108", "VDAC_107", "VDAC_106", "VDAC_105", "VDAC_104", "VDAC_103", "VDAC_102", "VDAC_101", "VDAC_100", "VDAC_99", "VDAC_98", "VDAC_97", "VDAC_96", "VDAC_95", "VDAC_94", "VDAC_93", "VDAC_92", "VDAC_91", "VDAC_90", "VDAC_89", "VDAC_88", "VDAC_87", "VDAC_86", "VDAC_85", "VDAC_84", "VDAC_83", "VDAC_82", "VDAC_81", "VDAC_80", "VDAC_79", "VDAC_78", "VDAC_77", "VDAC_76", "VDAC_75", "VDAC_74", "VDAC_73", "VDAC_72", "VDAC_71", "VDAC_70", "VDAC_69", "VDAC_68", "VDAC_67", "VDAC_66", "VDAC_65", "VDAC_64", "VDAC_63", "VDAC_62", "VDAC_61", "VDAC_60", "VDAC_59", "VDAC_58", "VDAC_57", "VDAC_56", "VDAC_55", "VDAC_54", "VDAC_53", "VDAC_52", "VDAC_51", "VDAC_50", "VDAC_49", "VDAC_48", "VDAC_47", "VDAC_46", "VDAC_45", "VDAC_44", "VDAC_43", "VDAC_42", "VDAC_41", "VDAC_40", "VDAC_39", "VDAC_38", "VDAC_37", "VDAC_36", "VDAC_35", "VDAC_34", "VDAC_33", "VDAC_32", "VDAC_31", "VDAC_30", "VDAC_29", "VDAC_28", "VDAC_27", "VDAC_26", "VDAC_25", "VDAC_24", "VDAC_23", "VDAC_22", "VDAC_21", "VDAC_20", "VDAC_19", "VDAC_18", "VDAC_17", "VDAC_16", "VDAC_15", "VDAC_14", "VDAC_13", "VDAC_12", "VDAC_11", "VDAC_10", "VDAC_9", "VDAC_8", "VDAC_7", "VDAC_6", "VDAC_5", "VDAC_4", "VDAC_3", "VDAC_2", "VDAC_1", "VDAC_0", "VFIR_3", "VFIR_2", "VFIR_1", "VFIR_0", "VREFN", "VS1", "VS2"]) $L3_CAP_ARRAY_FV_BLOCK
+}

@@ -1,0 +1,6 @@
+module: lb-gnd-swi
+pins:
+- {name: GNDM}
+- {name: GNDS}
+- {name: "ON"}
+- {name: VDD}

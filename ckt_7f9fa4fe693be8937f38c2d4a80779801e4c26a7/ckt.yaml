@@ -1,0 +1,6 @@
+ifc: ifc_b7ec237a465cacc4b4d7510bf5b6f4efdfdcb0d5
+subckt: L1_IO_interface_FV
+form: gates
+process: tsmc28
+files:
+  netlist: [L1_IO_interface_FV.scs]

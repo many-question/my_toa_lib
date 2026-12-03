@@ -1,0 +1,157 @@
+// RNL cell ZIC_ADC/LB_tff_dual
+// @RNL(type="header") {
+//   @VERSION("0.4");
+//   @USE-PACKAGE(name="rnl-std-all", version="0.4");
+//   @USE-PACKAGE(name="rnl-std-fill") {};
+//   @USE-PACKAGE(name="eda-symbol", version="0.2", path="eda-symbol.rnl");
+//   @USE-PACKAGE(name="eda-style", version="0.2", path="eda-style.rnl")
+// }
+subckt LB_tff_dual CK GND Q RB VDD EN NT XNR
+    I11 (net1 CK RB Q QN VDD GND) DFCND1BWP40P140HVT
+    I13 (QN Q EN net1 VDD GND) MUX2ND0BWP40P140HVT
+    I12 (Q QN XNR NT VDD GND) MUX2ND0BWP40P140HVT
+// @RNL(author="rnl-virtuoso") {
+//   %symbol_0 = @DEFINE-SYMBOL(box=[11, -3, 19, 7]) {
+//     @LINE {(15, -3) (15, -1)};
+//     @LINE {(11, 0) (13, 0)};
+//     @LINE {(13, 4) (11, 4)};
+//     @LINE {(13, -3) (13, -1)};
+//     @LINE {(18, 2) (19, 2)};
+//     @LINE {(13, 7) (13, 5)};
+//     @LINE {(18, 2) (19, 2)};
+//     @LINE {(13, 6) (13, 0)};
+//     @LINE {(17, 4) (17, 0)};
+//     @LINE {(13, 0) (13, -2)};
+//     @LINE {(13, 6) (17, 4)};
+//     @LINE {(17, 0) (13, -2)};
+//     (17.5, 2) @CIRCLE(radius=0.5);
+//     ? @TEXT("${model}", size=0.4, halign="end", valign="baseline", key="model") => @PLACE(19, -3);
+//     ? @TEXT("${name}", size=0.4, halign="end", valign="top", key="name") => @PLACE(19, 7);
+//     (13, -3) @PIN(terminal=6);
+//     (11.4, -3) @TEXT("VSS", size=0.4, halign="start", valign="middle");
+//     (13, 7) @PIN(terminal=5);
+//     (11.4, 7) @TEXT("VDD", size=0.4, halign="start", valign="middle");
+//     (19, 2) @PIN(terminal=4);
+//     (16.9, 2) @TEXT("ZN", size=0.4, halign="end", valign="middle");
+//     (11, 4) @PIN(terminal=1);
+//     (13.4, 4) @TEXT("I0", size=0.4, halign="start", valign="middle");
+//     (11, 0) @PIN(terminal=2);
+//     (13.4, 0) @TEXT("I1", size=0.4, halign="start", valign="middle");
+//     (15, -3) @PIN(terminal=3);
+//     (14.8, -0.4) @TEXT("S", size=0.4, halign="start", valign="middle")
+//   };
+//   #"I12" @SET-SYMBOL %symbol_0;
+//   #"I12" @PLACE(-19, 12) => @ORIENT("R0");
+//   #"I13" @SET-SYMBOL %symbol_0;
+//   #"I13" @PLACE(-52, 14) => @ORIENT("R0");
+//   %symbol_1 = @DEFINE-SYMBOL(box=[9, -3, 19, 10]) {
+//     @RECTANGLE {(11, -1) (17, 9)};
+//     @LINE {(9, 6) (11, 6)};
+//     @LINE {(12, 10) (12, 9)};
+//     (15, -1.5) @CIRCLE(radius=0.5);
+//     @LINE {(9, 1) (11, 1)};
+//     @LINE {(18, 1) (19, 1)};
+//     @LINE {(17, 6) (19, 6)};
+//     @LINE {(12, -3) (12, -1)};
+//     @LINE {(15, -3) (15, -2)};
+//     @LINE {(11, 2) (12, 1) (11, 0)};
+//     (17.5, 1) @CIRCLE(radius=0.5);
+//     ? @TEXT("${model}", size=0.4, halign="end", valign="baseline", key="model") => @PLACE(19, -3);
+//     ? @TEXT("${name}", size=0.4, halign="end", valign="top", key="name") => @PLACE(19, 10);
+//     (12, -3) @PIN(terminal=7);
+//     (12.5, -2) @TEXT("VSS", size=0.4, halign="start", valign="middle");
+//     (12, 10) @PIN(terminal=6);
+//     (12.9, 10) @TEXT("VDD", size=0.4, halign="start", valign="middle");
+//     (19, 6) @PIN(terminal=4);
+//     (16.6, 6) @TEXT("Q", size=0.4, halign="end", valign="middle");
+//     (19, 1) @PIN(terminal=5);
+//     (16.6, 1) @TEXT("QN", size=0.4, halign="end", valign="middle");
+//     (9, 6) @PIN(terminal=1);
+//     (11.4, 6) @TEXT("D", size=0.4, halign="start", valign="middle");
+//     (9, 1) @PIN(terminal=2);
+//     (12.4, 1) @TEXT("CP", size=0.4, halign="start", valign="middle");
+//     (15, -3) @PIN(terminal=3);
+//     (15.4, -2) @TEXT("CDN", size=0.4, halign="start", valign="middle")
+//   };
+//   #"I11" @SET-SYMBOL %symbol_1;
+//   #"I11" @PLACE(-36, 10) => @ORIENT("R0");
+//   %port_0 = $IO_PORT @ATTACH &"VDD" => @PLACE(-73, 28) => @ORIENT("R0");
+//   %port_1 = $IO_PORT @ATTACH &"GND" => @PLACE(-73, 24) => @ORIENT("R0");
+//   %input_port_symbol = @DEFINE-SYMBOL(box=[-2, -1, 0, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(-2, -0.9) (-2, 0.9) (-0.9, 0.9) (0, 0) (-0.9, -0.9) (-2, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="right");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(-1, 1.6)
+//     };
+//   %port_2 = $IO_PORT @ATTACH &"RB" => @PLACE(-73, 12) => @ORIENT("R0");
+//   %port_2 @SET-SYMBOL %input_port_symbol;
+//   %port_2 @TEXT("RB", key="netname");
+//   %output_port_symbol = @DEFINE-SYMBOL(box=[0, -1, 2, 1]) {
+//       @LINE(fill="linecolor", linestyle="none") {(0, -0.9) (0, 0.9) (1.1, 0.9) (2, 0) (1.1, -0.9) (0, -0.9)};
+//       %pin = (0, 0) @PIN(terminal="p", direction="left");
+//       ? @TEXT("${p}", key="netname", halign="middle") => @PLACE(1, 1.6)
+//     };
+//   %port_3 = $IO_PORT @ATTACH &"Q" => @PLACE(-75, 4) => @ORIENT("R0");
+//   %port_3 @SET-SYMBOL %output_port_symbol;
+//   %port_3 @TEXT("Q", key="netname");
+//   %port_4 = $IO_PORT @ATTACH &"CK" => @PLACE(-73, 20) => @ORIENT("R0");
+//   %port_4 @SET-SYMBOL %input_port_symbol;
+//   %port_4 @TEXT("CK", key="netname");
+//   %port_5 = $IO_PORT @ATTACH &"XNR" => @PLACE(-73, 8) => @ORIENT("R0");
+//   %port_5 @SET-SYMBOL %input_port_symbol;
+//   %port_5 @TEXT("XNR", key="netname");
+//   %port_6 = $IO_PORT @ATTACH &"EN" => @PLACE(-73, 16) => @ORIENT("R0");
+//   %port_6 @SET-SYMBOL %input_port_symbol;
+//   %port_6 @TEXT("EN", key="netname");
+//   %port_7 = $IO_PORT @ATTACH &"NT" => @PLACE(-75, 0) => @ORIENT("R0");
+//   %port_7 @SET-SYMBOL %output_port_symbol;
+//   %port_7 @TEXT("NT", key="netname");
+//   %p0 = (-37, 9);
+//   %wire_0 = &"EN" @WIRE(mode="straight") {%p0 #"I13":3};
+//   %wire_0 @TEXT("EN", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-37.7, 9);
+//   %p1 = (4, 14);
+//   %wire_1 = &"NT" @WIRE(mode="straight") {#"I12":4 %p1};
+//   %wire_1 @TEXT("NT", size=1, halign="middle", valign="baseline") => @PLACE(3, 14.7);
+//   %p2 = (-31, 11);
+//   %wire_2 = &"CK" @WIRE(mode="straight") {%p2 #"I11":2};
+//   %wire_2 @TEXT("CK", size=1, halign="middle", valign="baseline") => @PLACE(-29, 11.7);
+//   %p3 = (-45, 18);
+//   %wire_3 = &"QN" @WIRE(mode="straight") {%p3 #"I13":1};
+//   %p4 = (-10, 11);
+//   %wire_4 = &"QN" @WIRE(mode="straight") {#"I11":5 %p4};
+//   %p5 = (-10, 12);
+//   %wire_5 = &"QN" @WIRE(mode="straight") {%p4 %p5};
+//   %wire_6 = &"QN" @WIRE(mode="straight") {%p5 #"I12":2};
+//   %wire_4 @TEXT("QN", size=1, halign="middle", valign="baseline") => @PLACE(-13, 11.7);
+//   %wire_3 @TEXT("QN", size=1, halign="middle", valign="baseline") => @PLACE(-43, 18.7);
+//   %wire_7 = &"net1" @WIRE(mode="straight") {#"I13":4 #"I11":1};
+//   %p6 = (-39, 23);
+//   %wire_8 = &"VDD" @WIRE(mode="straight") {#"I13":5 %p6};
+//   %p7 = (-6, 21);
+//   %wire_9 = &"VDD" @WIRE(mode="straight") {#"I12":5 %p7};
+//   %p8 = (-24, 22);
+//   %wire_10 = &"VDD" @WIRE(mode="straight") {#"I11":6 %p8};
+//   %wire_10 @TEXT("VDD", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-24.7, 22);
+//   %wire_9 @TEXT("VDD", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-6.7, 21);
+//   %wire_8 @TEXT("VDD", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-39.7, 23);
+//   %p9 = (-45, 14);
+//   %wire_11 = &"Q" @WIRE(mode="straight") {%p9 #"I13":2};
+//   %wire_12 = &"Q" @WIRE(mode="straight") {#"I11":4 #"I12":1};
+//   %wire_12 @TEXT("Q", size=1, halign="middle", valign="baseline") => @PLACE(-13, 16.7);
+//   %wire_11 @TEXT("Q", size=1, halign="middle", valign="baseline") => @PLACE(-43, 14.7);
+//   %p10 = (-4, 7);
+//   %wire_13 = &"XNR" @WIRE(mode="straight") {%p10 #"I12":3};
+//   %wire_13 @TEXT("XNR", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-4.7, 7);
+//   %p11 = (-39, 9);
+//   %wire_14 = &"GND" @WIRE(mode="straight") {%p11 #"I13":6};
+//   %p12 = (-6, 7);
+//   %wire_15 = &"GND" @WIRE(mode="straight") {%p12 #"I12":6};
+//   %p13 = (-24, 5);
+//   %wire_16 = &"GND" @WIRE(mode="straight") {%p13 #"I11":7};
+//   %wire_16 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-24.7, 5);
+//   %wire_15 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-6.7, 7);
+//   %wire_14 @TEXT("GND", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-39.7, 9);
+//   %p14 = (-21, 5);
+//   %wire_17 = &"RB" @WIRE(mode="straight") {#"I11":3 %p14};
+//   %wire_17 @TEXT("RB", size=1, halign="middle", valign="baseline", rotate=90) => @PLACE(-21.7, 5)
+// }
+ends LB_tff_dual

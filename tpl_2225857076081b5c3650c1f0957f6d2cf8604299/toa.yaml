@@ -1,0 +1,12 @@
+toa: 1
+type: tpl
+title: Tests of l3-gm-cell-fv from the Maestro view ZIC_ADC/_tb_L3_gm_cell_FV
+description: The tests, corners and sweeps of the Maestro view ZIC_ADC/_tb_L3_gm_cell_FV, exported by toa-virtuoso.
+license: CC-BY-4.0
+dependencies:
+  toa:
+  - tbn_ee141e554c47b8535e37816d3ea19b6f83d0bab7
+  - ckt_8517c5abd440f2c3d73d3837ab7c2053cefe7fc1
+  file:
+  - {file: crn28ull_1d8_elk_v1d8_2p2_shrink0d9_embedded_usage.scs, sha256: "0861d3d08ec8a7884bc1f7c45f72bc9ab3df7c860ff8098f76abf1185fd97b96"}
+  - {file: tcbn28hpcplusbwp12t30p140_170a_lpe_typical.spi, sha256: "56ea719860a758db1059d10226b8f34e22e4fd830cfbc1e4feeb41ddbecbb71d"}

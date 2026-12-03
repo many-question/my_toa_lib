@@ -1,0 +1,8 @@
+toa: 1
+type: tbn
+title: ZIC_ADC:_tb_L1_ADC_core_FV:1 of l1-adc-core-fv
+description: "The test ZIC_ADC:_tb_L1_ADC_core_FV:1 of the Maestro view ZIC_ADC/_tb_L1_ADC_core_FV, exported by toa-virtuoso: stimuli, loads, analyses and outputs."
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_703df159d21cb0184772487924ec947c6f4a0529

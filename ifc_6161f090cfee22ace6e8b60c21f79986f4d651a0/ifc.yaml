@@ -1,0 +1,8 @@
+module: l3-cap-array-fv
+pins:
+- {name: VCOM}
+- {name: VDAC, width: 128}
+- {name: VFIR, width: 4}
+- {name: VREFN}
+- {name: VS1}
+- {name: VS2}

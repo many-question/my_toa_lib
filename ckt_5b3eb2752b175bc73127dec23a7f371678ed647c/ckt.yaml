@@ -1,0 +1,6 @@
+ifc: ifc_059f77a8987f69e9f8148f1f7af0bd11f98b9a76
+subckt: L3_bs_swi_FV
+form: transistor
+process: tsmc28
+files:
+  netlist: [L3_bs_swi_FV.scs]

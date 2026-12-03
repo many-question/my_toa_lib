@@ -1,0 +1,6 @@
+ifc: ifc_55cfdabdb84e12d9d40ce7acac14ce3c705ad5dc
+subckt: L1_clk_buff_FV
+form: transistor
+process: tsmc28
+files:
+  netlist: [L1_clk_buff_FV.scs]

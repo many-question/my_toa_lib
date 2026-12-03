@@ -1,0 +1,8 @@
+toa: 1
+type: tbn
+title: ZIC_ADC__tb_L3_comparator_1 of l3-comparator-fv
+description: "The test ZIC_ADC__tb_L3_comparator_1 of the Maestro view ZIC_ADC/_tb_L3_comparator, exported by toa-virtuoso: stimuli, loads, analyses and outputs."
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_9795d4090200e782b239739fb42697bc1e58d1e8

@@ -1,0 +1,4 @@
+module: lb-unit-cap
+pins:
+- {name: BOT}
+- {name: TOP}

@@ -1,0 +1,8 @@
+ifc: ifc_22f4f3ac81a05c82edf3bcab3db6a1a102fb6c99
+subckt: L2_passive_part_FV
+form: mixed
+files:
+  netlist: [L2_passive_part_FV.scs, L2_passive_part_FV_pins.scs, veriloga/L3_shift_reg_FV.va, veriloga/L3_FIR_reg_FV.va]
+uses:
+  L3_cap_array_FV: ckt_bccac004070b6c446adcc12ceee630feb74e2e42
+  L3_dac_swi_FV: ckt_1df5e90fb312899307a20ed7319e48006a8e8329

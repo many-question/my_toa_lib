@@ -1,0 +1,8 @@
+toa: 1
+type: ckt
+title: LB_unit_cap from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/LB_unit_cap (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_4290c829643407602ac1d60b3d3f6a740ae92237

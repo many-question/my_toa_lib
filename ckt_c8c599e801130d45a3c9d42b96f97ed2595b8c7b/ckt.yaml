@@ -1,0 +1,6 @@
+ifc: ifc_4290c829643407602ac1d60b3d3f6a740ae92237
+subckt: LB_unit_cap
+form: ideal
+process: tsmc28
+files:
+  netlist: [LB_unit_cap.scs]

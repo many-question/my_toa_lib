@@ -1,0 +1,5 @@
+ifc: ifc_9795d4090200e782b239739fb42697bc1e58d1e8
+subckt: L3_comparator_FV_pins
+form: va
+files:
+  netlist: [L3_comparator_FV_pins.scs, L3_comparator_FV.va]

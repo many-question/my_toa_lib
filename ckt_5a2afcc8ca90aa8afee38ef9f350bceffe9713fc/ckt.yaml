@@ -1,0 +1,9 @@
+ifc: ifc_703df159d21cb0184772487924ec947c6f4a0529
+subckt: L1_ADC_core_FV
+form: composition
+files:
+  netlist: [L1_ADC_core_FV.scs]
+uses:
+  L2_active_part_FV: ckt_65362547e51aa4c8da0ff3f1a524dcde44decc53
+  L2_digital_part_FV: ckt_5367fc3f0289b1e27bf8028e875f7c30aaf6b9ab
+  L2_passive_part_FV: ckt_70aa52addb99e6e0dc3412ca5b1158846c1f75de

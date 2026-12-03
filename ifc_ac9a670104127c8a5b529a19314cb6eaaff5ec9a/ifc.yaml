@@ -1,0 +1,8 @@
+module: l3-dac-swi-fv
+pins:
+- {name: DIN}
+- {name: GND}
+- {name: VDD}
+- {name: VOUT}
+- {name: VREFN}
+- {name: VREFP}

@@ -1,0 +1,6 @@
+module: lb-pwr-swi
+pins:
+- {name: GND}
+- {name: "ON"}
+- {name: VDDM}
+- {name: VDDS}

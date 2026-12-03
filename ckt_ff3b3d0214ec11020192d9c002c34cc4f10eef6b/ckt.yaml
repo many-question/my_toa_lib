@@ -1,0 +1,6 @@
+ifc: ifc_8b1f62b1986bc8fcd984e8910a09433507fd00e1
+subckt: LB_tff_dual
+form: gates
+process: tsmc28
+files:
+  netlist: [LB_tff_dual.scs]

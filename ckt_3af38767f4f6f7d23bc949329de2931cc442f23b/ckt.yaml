@@ -1,0 +1,6 @@
+ifc: ifc_14b1fafc78c9bd3519af125a1cc88980c5590633
+subckt: L1_IO_ring_FV
+form: mixed
+process: tsmc28
+files:
+  netlist: [L1_IO_ring_FV.scs]

@@ -1,0 +1,10 @@
+toa: 1
+type: ckt
+title: LB_decap_notap from ZIC_ADC
+description: Schematic of the Virtuoso cell ZIC_ADC/LB_decap_notap (view schematic).
+license: CC-BY-4.0 AND CC0-1.0
+dependencies:
+  toa:
+  - ifc_cc7b34fe0f0da2bf104f841980830ea53d923575
+  file:
+  - {file: zic-adc-devices.scs, sha256: d0692bf2705c79553d4dc5d0cc1225b26a61de74000fee23982d91d2ecc22a69}
